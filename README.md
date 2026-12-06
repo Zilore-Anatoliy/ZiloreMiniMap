@@ -1,0 +1,113 @@
+# ZiloreMiniMap — Тактическая миникарта, навигатор и отряд для SCUM
+
+[![Версия](https://img.shields.io/badge/версия-v0.0.10-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app)
+[![Языки](https://img.shields.io/badge/языки-9%20языков-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
+[![Сайт](https://img.shields.io/badge/сайт-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app)
+
+> **Русский** | [English](README_EN.md) | [Официальный сайт](https://minimap.zilore.app) | [Руководство пользователя](https://minimap.zilore.app/guide/) | [Discord-сообщество](https://discord.gg/xbWXKahvS)
+
+**ZiloreMiniMap** — внешняя миникарта, тактическая карта острова, голосовой навигатор и система координации отряда для **SCUM**. Программа работает поверх игры без вмешательства в файлы и память SCUM.
+
+---
+
+## Основные возможности
+
+- **Миникарта и полная тактическая карта (`M`)** — круглая или квадратная миникарта с вращением по курсу, плавным зумом, умными подписями, пользовательскими зонами, метками (`Insert`) и историей перемещений.
+- **Навигация по дорогам и прямой курс** — автоматическое построение маршрутов с учётом транспорта (пешком, автомобиль, мотоцикл, велосипед, лодка, самолёт), пересчёт при отклонении от дороги и объезд опасных зон.
+- **Объекты острова (POI) и свой транспорт** — удобные фильтры бункеров, торговцев, баз и водоёмов, таймеры респавна и автоматическое отображение личного транспорта по команде `!инфо`.
+- **Игровое время, погода и ветер** — калибровка игровых часов по наручным часам, отображение светлого/тёмного времени суток, погоды, температуры и ветра.
+- **Отряд и приватные группы** — зашифрованный обмен позициями, тактическими пингами, метками и общими маршрутами с друзьями через приватные группы или прямое P2P/LAN-подключение.
+- **Голосовой помощник и озвучка маршрута (`F4`, `V`)** — голосовые подсказки поворотов, предупреждения о зонах и интерактивный помощник по механикам SCUM.
+- **Оформление и 9 языков** — светлая, тёмная, OLED и системная темы Windows 10/11, аккуратное масштабирование на экранах от 1366×768 до 4K, полная локализация на 9 языков (`RU`, `EN`, `DE`, `ES`, `FR`, `IT`, `JA`, `KO`, `ZH`).
+
+---
+
+## Скриншоты интерфейса
+
+Актуальные скриншоты **ZiloreMiniMap v0.0.10** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/01-hud-minimap.webp"><img src="website/img/screenshots/01-hud-minimap.webp" alt="Круглая HUD-миникарта поверх SCUM" width="420"/></a><br/><sub><b>Круглая HUD-миникарта поверх SCUM</b> · HUD 60–144+ Гц</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/02-tray-flyout.webp"><img src="website/img/screenshots/02-tray-flyout.webp" alt="Fluent-меню системного трея" width="420"/></a><br/><sub><b>Fluent-меню системного трея</b> · Windows 11 Tray</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/07-settings-appearance.webp"><img src="website/img/screenshots/07-settings-appearance.webp" alt="Внешний вид, темы и живое превью HUD" width="420"/></a><br/><sub><b>Внешний вид, темы и живое превью HUD</b> · Настройки · 2/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/08-settings-gps.webp"><img src="website/img/screenshots/08-settings-gps.webp" alt="Точный GPS, авиация и анализ ветра" width="420"/></a><br/><sub><b>Точный GPS, авиация и анализ ветра</b> · Настройки · 3/10</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/11-settings-transport-voice.webp"><img src="website/img/screenshots/11-settings-transport-voice.webp" alt="Студия озвучки транспорта v2" width="420"/></a><br/><sub><b>Студия озвучки транспорта v2</b> · Настройки · 5/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/13-settings-squad-groups.webp"><img src="website/img/screenshots/13-settings-squad-groups.webp" alt="Отряд — Группы и Discord-инвайты" width="420"/></a><br/><sub><b>Отряд — Группы и Discord-инвайты</b> · Настройки · 7/10</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Смотреть все 18 скриншотов программы (мастер настройки, EULA, все 10 разделов настроек)</b></summary>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/03-onboarding-step1.webp"><img src="website/img/screenshots/03-onboarding-step1.webp" alt="Мастер первичной настройки — Старт" width="420"/></a><br/><sub><b>Мастер первичной настройки — Старт</b> · Быстрый старт</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/04-onboarding-step2.webp"><img src="website/img/screenshots/04-onboarding-step2.webp" alt="Мастер настройки — Клавиши и проверка" width="420"/></a><br/><sub><b>Мастер настройки — Клавиши и проверка</b> · Быстрый старт</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/05-eula-security.webp"><img src="website/img/screenshots/05-eula-security.webp" alt="Соглашение и политика EAC-Safe" width="420"/></a><br/><sub><b>Соглашение и политика EAC-Safe</b> · Безопасность</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/06-settings-general.webp"><img src="website/img/screenshots/06-settings-general.webp" alt="Общие настройки и профиль" width="420"/></a><br/><sub><b>Общие настройки и профиль</b> · Настройки · 1/10</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/12-settings-hotkeys.webp"><img src="website/img/screenshots/12-settings-hotkeys.webp" alt="Горячие клавиши и слои Alt+1..5" width="420"/></a><br/><sub><b>Горячие клавиши и слои Alt+1..5</b> · Настройки · 6/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/09-settings-audio-tts.webp"><img src="website/img/screenshots/09-settings-audio-tts.webp" alt="Аудио навигация и нейро-TTS" width="420"/></a><br/><sub><b>Аудио навигация и нейро-TTS</b> · Настройки · 4/10</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/10-settings-audio-packs.webp"><img src="website/img/screenshots/10-settings-audio-packs.webp" alt="Голосовые пакеты и студийный DSP" width="420"/></a><br/><sub><b>Голосовые пакеты и студийный DSP</b> · Настройки · 4/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/14-settings-squad-relay.webp"><img src="website/img/screenshots/14-settings-squad-relay.webp" alt="Отряд — NAT, P2P и свой Relay-сервер" width="420"/></a><br/><sub><b>Отряд — NAT, P2P и свой Relay-сервер</b> · Настройки · 7/10</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/15-settings-tools-cloud.webp"><img src="website/img/screenshots/15-settings-tools-cloud.webp" alt="Инструменты — Обновления и Облачный бэкап" width="420"/></a><br/><sub><b>Инструменты — Обновления и Облачный бэкап</b> · Настройки · 8/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/16-settings-tools-admin.webp"><img src="website/img/screenshots/16-settings-tools-admin.webp" alt="Инструменты — Режим админа и кэши" width="420"/></a><br/><sub><b>Инструменты — Режим админа и кэши</b> · Настройки · 8/10</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="website/img/screenshots/17-settings-logs-security.webp"><img src="website/img/screenshots/17-settings-logs-security.webp" alt="Журнал диагностики и целостность" width="420"/></a><br/><sub><b>Журнал диагностики и целостность</b> · Настройки · 9/10</sub></td>
+    <td align="center" width="50%"><a href="website/img/screenshots/18-settings-user-guide.webp"><img src="website/img/screenshots/18-settings-user-guide.webp" alt="Встроенное руководство пользователя" width="420"/></a><br/><sub><b>Встроенное руководство пользователя</b> · Настройки · 10/10</sub></td>
+  </tr>
+</table>
+
+</details>
+
+## Что нового
+
+<!-- RELEASE_NOTES_START -->
+### ZiloreMiniMap v0.0.10
+- **Карта и миникарта:** исправлена плавность масштабирования и прокрутки полной карты, улучшено отображение меток, кластеров POI и вращающейся миникарты поверх игры в светлой, тёмной и OLED-темах.
+- **Навигация и GPS:** устранено залипание обновления координат после чата и при высокой скорости, исправлено ложное переключение в авиарежим на быстром транспорте, улучшен автоматический пересчёт маршрута по дорогам.
+- **Время, погода и транспорт:** улучшена калибровка игрового времени по наручным часам, уточнён прогноз погоды и ветра, а также распознавание личного транспорта по команде `!инфо`.
+- **Отряд и интерфейс:** ускорен обмен позициями, пингами и маршрутами в группах, улучшено автоматическое переподключение и переведены ключевые окна настроек, обучения и групп на все 9 языков интерфейса.
+<!-- RELEASE_NOTES_END -->
+
+---
+
+## Установка и быстрый старт
+
+1. Скачайте установщик **`ZiloreMiniMap-Setup-v0.0.10.exe`** (или портативный архив **`ZiloreMiniMap.zip`**) со страницы [Релизов](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) или сайта [minimap.zilore.app](https://minimap.zilore.app).
+2. Запустите `ZiloreMiniMap` и пройдите короткий мастер первого запуска (выбор темы, языка и клавиши копирования координат).
+3. В настройках управления **SCUM** оставьте стандартную клавишу копирования координат (`Ctrl+C`) или укажите удобную вам — программа синхронизируется автоматически.
+
+### Основные горячие клавиши
+
+| Действие | Клавиша по умолчанию |
+|---|---|
+| Открыть / скрыть полную карту | `M` |
+| Показать / скрыть миникарту | `Ctrl + Shift + M` |
+| Поставить быструю метку | `Insert` |
+| Поиск по карте и объектам | `Delete` |
+| Открыть настройки | `Home` |
+| Голосовой помощник SCUM | `F4` |
+| Включить / выключить голосовые подсказки | `V` |
+
+---
+
+## Поддержка и обратная связь
+
+- **Сайт и документация:** [minimap.zilore.app](https://minimap.zilore.app) · [Руководство пользователя](https://minimap.zilore.app/guide/)
+- **Discord:** [Присоединиться к серверу](https://discord.gg/xbWXKahvS)
+- **Почта:** support@zilore.app
