@@ -4,7 +4,7 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.10",
-  "patch": "v0.0.10-r47",
+  "patch": "v0.0.10-r48",
   "generatedUtc": "2026-12-06T05:45:00Z",
   "privacy": {
     "zeroJs": true,
@@ -17,8 +17,8 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 107,
-    "xunitTests": "828+",
+    "defensiveGates": 108,
+    "xunitTests": "829+",
     "zeroAllocBenchmarks": 466
   },
   "relay": {

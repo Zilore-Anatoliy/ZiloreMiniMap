@@ -1,4 +1,4 @@
-/* ZiloreMiniMap — Tier-1 Enterprise Multi-Device Design System (v0.0.10 r46 · Mobile / Tablet / PC / 4K & TV)
+/* ZiloreMiniMap — Tier-1 Enterprise Multi-Device Design System (v0.0.10 r48 · Mobile / Tablet / PC / 4K & TV)
  * Zero-JS 4-Theme Engine (Auto / Dark / OLED / Light), Filterable Gallery, Pure-CSS Lightbox & WCAG 2.2 AA */
 :root{
   --bg:#0b111a;--bg-alt:#101826;--surface:#151f30;--surface-2:#1b283d;--border:#26364f;--border-hi:#385075;
@@ -275,6 +275,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
   .gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
   .nav-wrap{min-height:74px}
   .btn{padding:13px 24px;font-size:1rem}
+  .btn-sm{padding:8px 15px;font-size:.86rem}
 }
 @media (min-width:2400px){
   :root{--max-w:1760px}

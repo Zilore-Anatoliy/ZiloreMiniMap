@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="ZiloreMiniMap Tactical Map and Circular HUD Preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a1220"/><stop offset="100%" stop-color="#132238"/></linearGradient>
+    <linearGradient id="rt" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <radialGradient id="cone" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#38bdf8" stop-opacity=".42"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="460" rx="16" fill="url(#bg)"/>
+  <!-- Top Window Chrome -->
+  <rect x="16" y="16" width="608" height="36" rx="10" fill="#131f33" stroke="#283d5c"/>
+  <circle cx="36" cy="34" r="6" fill="#22c55e"/>
+  <text x="52" y="39" fill="#eef3f9" font-family="Segoe UI,system-ui,sans-serif" font-size="13" font-weight="700">ZiloreMiniMap — Tactical Map (M)</text>
+  <rect x="276" y="24" width="54" height="20" rx="10" fill="#f59e0b" fill-opacity=".18" stroke="#f59e0b" stroke-opacity=".5"/>
+  <text x="303" y="38" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">v0.0.10</text>
+  <text x="580" y="38" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="13">—  □  ✕</text>
+
+  <!-- Tactical Map Canvas (Left) -->
+  <rect x="16" y="64" width="364" height="332" rx="12" fill="#0c1726" stroke="#253a57"/>
+  <g stroke="#1b2d47" stroke-width="1">
+    <line x1="16" y1="147" x2="380" y2="147"/><line x1="16" y1="230" x2="380" y2="230"/><line x1="16" y1="313" x2="380" y2="313"/>
+    <line x1="107" y1="64" x2="107" y2="396"/><line x1="198" y1="64" x2="198" y2="396"/><line x1="289" y1="64" x2="289" y2="396"/>
+  </g>
+  <text x="28" y="84" fill="#64748b" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">C2</text>
+  <text x="352" y="84" fill="#64748b" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">B3</text>
+  <!-- Danger Zone -->
+  <circle cx="242" cy="212" r="46" fill="#ef4444" fill-opacity=".15" stroke="#f87171" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="242" y="216" text-anchor="middle" fill="#fca5a5" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700">PvP / C0 Zone</text>
+  <!-- Road Route avoiding danger zone -->
+  <path d="M72 346 Q128 296 146 218 T214 134 T324 106" fill="none" stroke="url(#rt)" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="72" cy="346" r="7" fill="#22c55e" stroke="#0b1220" stroke-width="2"/>
+  <circle cx="146" cy="218" r="5" fill="#f59e0b"/>
+  <circle cx="324" cy="106" r="7" fill="#38bdf8" stroke="#0b1220" stroke-width="2"/>
+  <!-- POI Pill -->
+  <rect x="194" y="82" width="114" height="22" rx="6" fill="#132238" stroke="#385075"/>
+  <text x="251" y="97" text-anchor="middle" fill="#eef3f9" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700">B3 Bunker · 1.4 km</text>
+  <rect x="26" y="362" width="170" height="24" rx="6" fill="#111d30" stroke="#283d5c"/>
+  <text x="36" y="378" fill="#38bdf8" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">● Sector C2 · ETA 01:42 · 64 km/h</text>
+
+  <!-- Right Panel: Telemetry Chips + Circular HUD Radar -->
+  <rect x="394" y="64" width="230" height="332" rx="12" fill="#0d1829" stroke="#253a57"/>
+  <rect x="408" y="78" width="98" height="24" rx="8" fill="#16263e" stroke="#2e486d"/>
+  <text x="457" y="94" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">19:05 · +18°C</text>
+  <rect x="514" y="78" width="96" height="24" rx="8" fill="#16263e" stroke="#22c55e" stroke-opacity=".5"/>
+  <text x="562" y="94" text-anchor="middle" fill="#4ade80" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">● Squad: 4</text>
+
+  <!-- Circular HUD Minimap -->
+  <g transform="translate(509,238)">
+    <circle r="102" fill="#08101c" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle r="72" fill="none" stroke="#1e3452" stroke-dasharray="4 4"/>
+    <circle r="40" fill="none" stroke="#1e3452"/>
+    <path d="M0 0 L-36 -82 A90 90 0 0 1 36 -82 Z" fill="url(#cone)"/>
+    <path d="M-46 58 Q-6 8 42 -48" fill="none" stroke="url(#rt)" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="0,-16 10,12 0,6 -10,12" fill="#f59e0b"/>
+    <circle cx="42" cy="-48" r="5" fill="#22c55e"/>
+    <circle cx="-38" cy="-26" r="4.5" fill="#38bdf8"/>
+    <text x="0" y="-86" text-anchor="middle" fill="#f87171" font-family="Segoe UI,sans-serif" font-size="11" font-weight="800">N</text>
+    <text x="0" y="95" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700">S</text>
+    <text x="-90" y="4" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700">W</text>
+    <text x="90" y="4" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="10" font-weight="700">E</text>
+  </g>
+
+  <!-- Bottom Status Strip -->
+  <rect x="16" y="408" width="608" height="36" rx="10" fill="#131f33" stroke="#283d5c"/>
+  <rect x="30" y="416" width="112" height="20" rx="10" fill="#22c55e" fill-opacity=".16" stroke="#22c55e" stroke-opacity=".5"/>
+  <text x="86" y="430" text-anchor="middle" fill="#4ade80" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">100% EAC-Safe</text>
+  <rect x="152" y="416" width="144" height="20" rx="10" fill="#38bdf8" fill-opacity=".14" stroke="#38bdf8" stroke-opacity=".45"/>
+  <text x="224" y="430" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">144 Hz · Pure WPF HUD</text>
+  <text x="608" y="430" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,sans-serif" font-size="11" font-weight="600">minimap.zilore.app</text>
+</svg>
