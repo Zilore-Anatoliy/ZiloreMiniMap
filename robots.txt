@@ -1,0 +1,105 @@
+# ZiloreMiniMap Official Site (https://minimap.zilore.app)
+# Tier-1 Enterprise Bot, Scraper & AI-Crawler Policy (v0.0.10 r40)
+
+# --- Strictly Block AI Training & Content Scrapers ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+# --- Strictly Block Aggressive SEO / Cloning / Scraping Spiders ---
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: DuckAssistBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: TimpiBot
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
+
+# --- Allow Legitimate Search Engines (Public Pages Only) ---
+User-agent: *
+Allow: /
+Disallow: /deploy/
+Disallow: /.git/
+Disallow: /.well-known/acme-challenge/
+Disallow: /scripts/
+Disallow: /secrets/
+
+Sitemap: https://minimap.zilore.app/sitemap.xml

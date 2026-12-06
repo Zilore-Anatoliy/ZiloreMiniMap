@@ -1,0 +1,5 @@
+Contact: mailto:support@zilore.app
+Canonical: https://minimap.zilore.app/.well-known/security.txt
+Policy: https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/SECURITY.md
+Preferred-Languages: ru, en
+Expires: 2027-12-31T23:59:59.000Z

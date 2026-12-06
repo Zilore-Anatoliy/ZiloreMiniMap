@@ -1,0 +1,11 @@
+{
+  "name": "ZiloreMiniMap — Tactical Minimap & GPS for SCUM",
+  "short_name": "ZiloreMiniMap",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b111a",
+  "theme_color": "#0b111a",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}

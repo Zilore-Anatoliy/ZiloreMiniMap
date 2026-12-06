@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="ru" data-version="v0.0.10" data-build="62957" data-release-date="2026-12-04">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; object-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; connect-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests;">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow, noai, noimageai, noarchive">
+  <meta name="GPTBot" content="noindex, nofollow">
+  <meta name="CCBot" content="noindex, nofollow">
+  <meta name="ClaudeBot" content="noindex, nofollow">
+  <meta name="Bytespider" content="noindex, nofollow">
+  <meta name="AhrefsBot" content="noindex, nofollow">
+  <meta name="SemrushBot" content="noindex, nofollow">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+  <title>ZiloreMiniMap — Миникарта и навигатор для SCUM</title>
+  <meta name="description" content="ZiloreMiniMap для SCUM — тактическая миникарта 144 Гц, офлайн-навигатор по дорогам, радар отряда и часы сервера для Windows 10/11. 100% EAC-Safe, бесплатно.">
+  <meta name="theme-color" content="#0B1322" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F3F6FA" media="(prefers-color-scheme: light)">
+
+  <link rel="canonical" href="https://minimap.zilore.app/">
+  <link rel="alternate" hreflang="ru" href="https://minimap.zilore.app/">
+  <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/">
+  <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
+
+  <!-- Preload critical render assets -->
+  <link rel="preload" href="/css/style.css?v=0010r47" as="style">
+  <link rel="preload" href="/img/tactical-preview.svg?v=0010r47" as="image" type="image/svg+xml">
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" href="/favicon.ico?v=0010r47" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest?v=0010r47">
+
+  <!-- Open Graph / Discord / Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZiloreMiniMap">
+  <meta property="og:title" content="ZiloreMiniMap — Тактическая миникарта и навигатор для SCUM">
+  <meta property="og:description" content="60–144+ Гц Windows 11 Fluent UI (Segoe UI Variable ClearType), офлайн-маршруты по дорогам, командный радар, серверные часы и 100% EAC-Safe.">
+  <meta property="og:url" content="https://minimap.zilore.app/">
+  <meta property="og:image" content="https://minimap.zilore.app/img/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Интерфейс тактической карты и круглой миникарты ZiloreMiniMap для SCUM">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZiloreMiniMap — Тактическая миникарта для SCUM">
+  <meta name="twitter:description" content="Windows 10/11 Fluent UI, .NET 10, 100% EAC-Safe, цифровая подпись SHA-256 + CMS .p7s.">
+  <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
+  <meta name="twitter:image:alt" content="Тактическая миникарта ZiloreMiniMap для SCUM">
+
+  <link rel="stylesheet" href="/css/style.css?v=0010r47">
+</head>
+<body itemscope itemtype="https://schema.org/SoftwareApplication">
+  <!-- Zero-JS 4-Theme State Radios -->
+  <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
+  <input type="radio" name="theme" id="theme-dark" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-oled" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-light" class="sr-only-radio" aria-hidden="true">
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <meta itemprop="name" content="ZiloreMiniMap">
+  <meta itemprop="alternateName" content="Zilore MiniMap SCUM">
+  <meta itemprop="softwareVersion" content="0.0.10">
+  <meta itemprop="dateModified" content="2026-12-04">
+  <meta itemprop="inLanguage" content="ru">
+  <meta itemprop="operatingSystem" content="Windows 10, Windows 11 (x64)">
+  <meta itemprop="softwareRequirements" content="Windows 10 / 11 x64">
+  <meta itemprop="applicationCategory" content="GameApplication">
+  <meta itemprop="applicationSubCategory" content="Tactical Minimap &amp; Offline Navigator">
+  <meta itemprop="url" content="https://minimap.zilore.app/">
+  <meta itemprop="downloadUrl" content="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/ZiloreMiniMap-Setup-v0.0.10.exe">
+  <meta itemprop="image" content="https://minimap.zilore.app/img/og-preview.png">
+  <meta itemprop="screenshot" content="https://minimap.zilore.app/img/og-preview.png">
+  <span itemprop="author" itemscope itemtype="https://schema.org/Organization" hidden>
+    <meta itemprop="name" content="Zilore">
+    <meta itemprop="url" content="https://minimap.zilore.app/">
+  </span>
+  <span itemprop="offers" itemscope itemtype="https://schema.org/Offer" hidden>
+    <meta itemprop="price" content="0">
+    <meta itemprop="priceCurrency" content="USD">
+    <meta itemprop="availability" content="https://schema.org/InStock">
+  </span>
+
+  <!-- Sticky Translucent Fluent Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="ZiloreMiniMap — На главную">
+        <picture>
+          <source srcset="/img/icon-day.webp" type="image/webp" media="(prefers-color-scheme: light)">
+          <source srcset="/img/icon-day.png" type="image/png" media="(prefers-color-scheme: light)">
+          <source srcset="/img/icon-night.webp" type="image/webp">
+          <img class="brand-icon" src="/img/icon-night.png" alt="Логотип ZiloreMiniMap" width="34" height="34" decoding="async">
+        </picture>
+        <span>ZiloreMiniMap</span>
+        <span class="version-tag">v0.0.10</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Открыть меню навигации">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-panel" aria-label="Основная навигация">
+        <ul class="nav-links">
+          <li><a href="#changelog">Что нового</a></li>
+          <li><a href="#features">Возможности</a></li>
+          <li><a href="#screenshots">Скриншоты</a></li>
+          <li><a href="#download">Скачать</a></li>
+          <li><a href="#security">Безопасность</a></li>
+          <li><a href="/guide/">Руководство</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#support">Поддержка</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="theme-switch" role="group" aria-label="Тема оформления">
+            <label for="theme-auto" title="Системная тема">Авто</label>
+            <label for="theme-dark" title="Тёмная тема">🌙</label>
+            <label for="theme-oled" title="OLED Чёрная">OLED</label>
+            <label for="theme-light" title="Светлая тема">☀</label>
+          </div>
+          <div class="lang-switch" aria-label="Выбор языка">
+            <span class="is-active" aria-current="page">RU</span>
+            <a href="/en/" hreflang="en" lang="en">EN</a>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#download">Скачать</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile 1-Tap Quick-Jump Bar -->
+    <nav class="mobile-quickbar" aria-label="Быстрые переходы">
+      <a class="is-primary" href="#download">⬇ Скачать v0.0.10</a>
+      <a href="#changelog">Что нового</a>
+      <a href="#features">Возможности</a>
+      <a href="#screenshots">Скриншоты</a>
+      <a href="#security">Безопасность</a>
+      <a href="/guide/">Руководство</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support">Поддержка</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>v0.0.10 build (62957) · 100% EAC-Safe · Windows 10/11 x64</span>
+          </div>
+          <h1 class="hero-title">
+            Тактическая миникарта и <span class="text-gradient">офлайн-навигатор</span> для SCUM
+          </h1>
+          <p class="hero-lead">
+            Плавный оверлей 60–144+ Гц в стиле Windows 11 с системным шрифтом Segoe UI Variable ClearType: дорожные маршруты с обходом опасных зон, командный радар отряда, серверные часы, климат и адаптивные иконки День/Ночь — без чтения памяти игры и без инъекций DLL.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/ZiloreMiniMap-Setup-v0.0.10.exe" target="_blank" rel="noopener noreferrer external">
+              Скачать установщик v0.0.10
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.10" target="_blank" rel="noopener noreferrer external">
+              Все файлы релиза на GitHub
+            </a>
+          </div>
+          <ul class="hero-trust">
+            <li><span class="check-mark" aria-hidden="true">✓</span> Цифровая подпись SHA-256 + TSA</li>
+            <li><span class="check-mark" aria-hidden="true">✓</span> Не требует установки .NET</li>
+            <li><span class="check-mark" aria-hidden="true">✓</span> Бесплатная основа</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <img src="/img/tactical-preview.svg?v=0010r47" alt="Интерфейс тактической карты и круглой миникарты ZiloreMiniMap поверх SCUM" width="640" height="460" fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Metrics Strip -->
+    <section class="metrics" aria-label="Ключевые характеристики">
+      <div class="container metrics-grid">
+        <div class="metric-card">
+          <span class="metric-value">60–144+ Гц</span>
+          <span class="metric-label">Чистый WPF-рендер карты, плавный автозум и GPU-режим для 2K / 4K</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">100% EAC-Safe</span>
+          <span class="metric-label">Ноль чтения памяти игры, ноль DLL-инъекций и хуков</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">SHA-256 + .p7s</span>
+          <span class="metric-label">Цифровая подпись EXE/ZIP, 828+ xUnit-тестов, 107 гейтов и 466 бенчмарков</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-value">День / Ночь</span>
+          <span class="metric-label">4 темы Windows 11, Segoe UI Variable ClearType и HD/4K иконки</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's New & Release History Section -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Актуальный релиз · 04.12.2026</span>
+          <h2 class="section-title">Что нового в ZiloreMiniMap v0.0.10</h2>
+          <p class="section-desc">
+            Накопительное обновление с фокусом на плавность в игре, нативную типографику Windows 11 и стабильность на любых экранах.
+          </p>
+        </div>
+
+        <div class="changelog-grid">
+          <article class="card card-highlight">
+            <div class="release-meta-row">
+              <span class="pill-badge">Актуально · v0.0.10 build (62957)</span>
+              <span class="release-date">2026-12-04</span>
+            </div>
+            <h3 class="card-title">Основные изменения последнего обновления</h3>
+            <ul id="release-notes-ru" class="changelog-list">
+              <!-- RELEASE_NOTES_RU_START -->
+            <li><strong>Карта и миникарта:</strong> плавный зум и прокрутка полной карты, улучшенные кластеры POI и читаемые подписи поверх игры в светлой, тёмной и OLED-темах.</li>
+            <li><strong>Навигация и GPS:</strong> исправлено залипание координат после игрового чата и на высокой скорости, устранено ложное включение авиарежима в быстрых авто, улучшен пересчёт маршрутов.</li>
+            <li><strong>Игровое время, погода и транспорт:</strong> более точная калибровка игровых часов по наручным часам, прогноз погоды и ветра, а также определение своего транспорта по команде <code>!инфо</code>.</li>
+            <li><strong>Отряд и интерфейс:</strong> ускорен обмен позициями, пингами и маршрутами в группах, улучшено переподключение и расширена поддержка всех 9 языков интерфейса.</li>
+          <!-- RELEASE_NOTES_RU_END -->
+            </ul>
+          </article>
+
+          <aside class="card" aria-label="История версий">
+            <h3 class="card-title">История обновлений</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <div class="timeline-ver">v0.0.10 build (62957) <span>04.12.2026</span></div>
+                <p>Нативный шрифт Segoe UI Variable ClearType, окно профиля игрока Windows 11, исправление FPS авто-зума, HiDPI подписей, пул захвата экрана и ускоренный старт.</p>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-ver">v0.0.4 <span>2026-11</span></div>
+                <p>Полный переход ядра на чистый WPF, ускоренный трекинг длинных маршрутов и голосового штурмана, поддержка winget и улучшенный установщик с мастером очистки.</p>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-ver">v0.0.3 <span>2026-11</span></div>
+                <p>Умная телеметрия отряда, адаптивный ETA, бэкап профиля в 1 клик, шифрование настроек и защита обновлений цифровой подписью.</p>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-ver">v0.0.1 <span>2026-10</span></div>
+                <p>Первый публичный релиз ZiloreMiniMap: круглый HUD-радар, офлайн-навигатор по дорогам, командный радар, серверные часы и климат.</p>
+              </li>
+            </ul>
+            <div class="btn-stack">
+              <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer external">
+                Полная история (CHANGELOG.md)
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Функциональность v0.0.10</span>
+          <h2 class="section-title">Всё необходимое для выживания на острове</h2>
+          <p class="section-desc">
+            Продуманная архитектура — лёгкая в работе, не перегружает экран и не снижает FPS в SCUM.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🧭</div>
+            <h3 class="card-title">Миникарта (HUD) и тактическая карта</h3>
+            <p class="card-text">Круглый радар с градуировкой компаса или квадратная миникарта с гибким размером, положением и прозрачностью.</p>
+            <ul class="card-list">
+              <li>Плавный автозум по скорости (пешком / авто / полёт) без просадок FPS</li>
+              <li>Аппаратное ускорение GPU (DirectTerrain) для 2K / 4K мониторов</li>
+              <li>Линейка расстояний + азимут, сетка, трек и метки смерти</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🛣️</div>
+            <h3 class="card-title">Офлайн-навигатор, авиация и голос</h3>
+            <p class="card-text">Построение реальных маршрутов по дорожной сети острова без интернета с обходом опасных зон.</p>
+            <ul class="card-list">
+              <li>Многоточечные маршруты до 16 остановок + автооптимизация</li>
+              <li>Мгновенный обмен маршрутом через код <code>ZLR-ROUTE</code> в Discord</li>
+              <li>Авиационный режим (&gt; 110 км/ч), ВПП и голосовой штурман</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">👥</div>
+            <h3 class="card-title">Командный радар отряда</h3>
+            <p class="card-text">Координация группы в реальном времени через шифрованные релей-группы по коду или прямое P2P-соединение.</p>
+            <ul class="card-list">
+              <li>Живой индикатор связи каждого бойца: онлайн / задержка / офлайн</li>
+              <li>Общие GPS-цели, метки смерти, маршруты и тактические пинги с таймером</li>
+              <li>Назначение лидера, следование и индивидуальные фильтры</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🕒</div>
+            <h3 class="card-title">Серверные часы, климат и Zilore AI</h3>
+            <p class="card-text">Синхронизация с циклом любого сервера SCUM и оценка условий окружающей среды прямо на HUD.</p>
+            <ul class="card-list">
+              <li>Пресеты скорости суток (1x, 3.84x Official, 4x, 6x, 8x, свой)</li>
+              <li>Температура по высоте/координатам, риск переохлаждения и детектор неба</li>
+              <li>Пассивный трекер выживания (здоровье, энергия, вода) и адаптивный ETA</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <h3 class="card-title">Windows 11 Fluent UI и типографика</h3>
+            <p class="card-text">Системный шрифт Segoe UI Variable с ClearType выглядит кристально чётко на любом масштабе 100–200% DPI.</p>
+            <ul class="card-list">
+              <li>4 живые темы (Системная, Тёмная, OLED, Светлая) без перезапуска</li>
+              <li>Адаптивные HD/4K иконки День/Ночь в трее, окнах и панели задач</li>
+              <li>Бэкап и восстановление всего профиля в 1 клик (ZIP) + автообновление</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🧩</div>
+            <h3 class="card-title">Зоны и инструменты администратора</h3>
+            <p class="card-text">Удобная работа с пользовательскими картами зон серверов и современный модуль в стиле Windows 11 для админов SCUM.</p>
+            <ul class="card-list">
+              <li>Импорт зон из <code>.tsv</code> и скриншотов, быстрые слои <kbd>Alt+1–5</kbd></li>
+              <li>Умная кластеризация POI, лёгкие окна-фильтры, <code>!инфо</code> v2 и ночной OCR часов</li>
+              <li>Окно профиля игрока, админ-консоль, база игроков и <code>Spawn Cart</code></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Hub -->
+    
+    <!-- Interactive Zero-JS 18-Screenshot Showcase -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Живой интерфейс · 18 реальных скриншотов</span>
+          <h2 class="section-title">Скриншоты ZiloreMiniMap v0.0.10</h2>
+          <p class="section-desc">Реальные кадры работы программы в Windows 11: HUD-миникарта, системный трей, мастер запуска и все 10 разделов настроек. Нажмите на любой скриншот для просмотра в полном размере — работает мгновенно без JavaScript.</p>
+        </div>
+
+        <input type="radio" name="gal-filter" id="gal-all" class="sr-only-radio" checked>
+        <input type="radio" name="gal-filter" id="gal-hud" class="sr-only-radio">
+        <input type="radio" name="gal-filter" id="gal-map" class="sr-only-radio">
+        <input type="radio" name="gal-filter" id="gal-audio" class="sr-only-radio">
+        <input type="radio" name="gal-filter" id="gal-squad" class="sr-only-radio">
+        <input type="radio" name="gal-filter" id="gal-ui" class="sr-only-radio">
+
+        <div class="gallery-tabs" id="screenshots-grid" role="tablist" aria-label="Фильтр скриншотов">
+          <label for="gal-all">Все (18)</label>
+          <label for="gal-hud">HUD, Трей и Старт (5)</label>
+          <label for="gal-map">Вид, GPS и Клавиши (4)</label>
+          <label for="gal-audio">Голос и Транспорт (3)</label>
+          <label for="gal-squad">Отряд и Relay (2)</label>
+          <label for="gal-ui">Облако, Логи и Справка (4)</label>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-hud" aria-label="🔍 Увеличить: Круглая HUD-миникарта поверх SCUM">
+              <img src="/img/screenshots/01-hud-minimap.webp?v=0010r47" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">HUD 60–144+ Гц</span><span class="pill-badge pill-badge-neutral">100% EAC-Safe</span></div>
+              <h3 class="shot-title">Круглая HUD-миникарта поверх SCUM</h3>
+              <p class="shot-desc">Компактный игровой оверлей с вращающимся компасом N/S/E/W, сектором, телеметрией скорости и строкой состояния.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-tray" aria-label="🔍 Увеличить: Fluent-меню системного трея">
+              <img src="/img/screenshots/02-tray-flyout.webp?v=0010r47" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Windows 11 Tray</span><span class="pill-badge pill-badge-neutral">Быстрый доступ</span></div>
+              <h3 class="shot-title">Fluent-меню системного трея</h3>
+              <p class="shot-desc">Мгновенное управление картой, оверлеем, темами оформления, отрядом, голосовым штурманом и обновлениями в 1 клик.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-wizard-1" aria-label="🔍 Увеличить: Мастер первичной настройки — Старт">
+              <img src="/img/screenshots/03-onboarding-step1.webp?v=0010r47" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Быстрый старт</span><span class="pill-badge pill-badge-neutral">Шаг 1</span></div>
+              <h3 class="shot-title">Мастер первичной настройки — Старт</h3>
+              <p class="shot-desc">Пошаговая настройка ZiloreMiniMap при первом запуске: выбор языка, режима Borderless в SCUM и базовых параметров.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-wizard-2" aria-label="🔍 Увеличить: Мастер настройки — Клавиши и проверка">
+              <img src="/img/screenshots/04-onboarding-step2.webp?v=0010r47" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Быстрый старт</span><span class="pill-badge pill-badge-neutral">Шаг 2</span></div>
+              <h3 class="shot-title">Мастер настройки — Клавиши и проверка</h3>
+              <p class="shot-desc">Настройка клавиши Copy Location (включая TKL-пресеты без Numpad) и проверка захвата координат перед игрой.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-eula" aria-label="🔍 Увеличить: Соглашение и политика EAC-Safe">
+              <img src="/img/screenshots/05-eula-security.webp?v=0010r47" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Безопасность</span><span class="pill-badge pill-badge-neutral">EULA</span></div>
+              <h3 class="shot-title">Соглашение и политика EAC-Safe</h3>
+              <p class="shot-desc">Прозрачные условия использования, гарантия нулевого чтения памяти игры и защита локальных данных пользователя.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-general" aria-label="🔍 Увеличить: Общие настройки и профиль">
+              <img src="/img/screenshots/06-settings-general.webp?v=0010r47" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 1/10</span><span class="pill-badge pill-badge-neutral">9 языков</span></div>
+              <h3 class="shot-title">Общие настройки и профиль</h3>
+              <p class="shot-desc">Выбор любого из 9 языков интерфейса (1 068 ключей), автозапуск вместе с SCUM, мастер настройки и сброс профиля.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-appearance" aria-label="🔍 Увеличить: Внешний вид, темы и живое превью HUD">
+              <img src="/img/screenshots/07-settings-appearance.webp?v=0010r47" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 2/10</span><span class="pill-badge pill-badge-neutral">4 темы Mica/OLED</span></div>
+              <h3 class="shot-title">Внешний вид, темы и живое превью HUD</h3>
+              <p class="shot-desc">Переключение Светлой, Тёмной, OLED и Системной тем без перезапуска, настройка размера радара, сетки 5×5, GPU и часов.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-gps" aria-label="🔍 Увеличить: Точный GPS, авиация и анализ ветра">
+              <img src="/img/screenshots/08-settings-gps.webp?v=0010r47" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 3/10</span><span class="pill-badge pill-badge-neutral">60–144 FPS DR</span></div>
+              <h3 class="shot-title">Точный GPS, авиация и анализ ветра</h3>
+              <p class="shot-desc">Движок Dead-Reckoning, привязка к дорогам, автозум по скорости, авиационный режим ВПП и баллистика ветра.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-hotkeys" aria-label="🔍 Увеличить: Горячие клавиши и слои Alt+1..5">
+              <img src="/img/screenshots/12-settings-hotkeys.webp?v=0010r47" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 6/10</span><span class="pill-badge pill-badge-neutral">TKL + Сканер INI</span></div>
+              <h3 class="shot-title">Горячие клавиши и слои Alt+1..5</h3>
+              <p class="shot-desc">Настройка биндов карты, быстрые слои, автопроверка конфликтов с Input.ini SCUM и безопасные пресеты для TKL.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="audio">
+            <a class="shot-link" href="#shot-audio-1" aria-label="🔍 Увеличить: Аудио навигация и нейро-TTS">
+              <img src="/img/screenshots/09-settings-audio-tts.webp?v=0010r47" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 4/10</span><span class="pill-badge pill-badge-neutral">WASAPI 48 кГц</span></div>
+              <h3 class="shot-title">Аудио навигация и нейро-TTS</h3>
+              <p class="shot-desc">Выбор аудиоустройства WASAPI/WaveOut, управление громкостью, переключение Windows OneCore и офлайн-нейроголоса Piper.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="audio">
+            <a class="shot-link" href="#shot-audio-2" aria-label="🔍 Увеличить: Голосовые пакеты и студийный DSP">
+              <img src="/img/screenshots/10-settings-audio-packs.webp?v=0010r47" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 4/10</span><span class="pill-badge pill-badge-neutral">DSP-мастеринг</span></div>
+              <h3 class="shot-title">Голосовые пакеты и студийный DSP</h3>
+              <p class="shot-desc">Выбор профиля звучания (Студийная чёткость / Рация / Тёплый), классические MP3-пакеты и проверка озвучки.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="audio">
+            <a class="shot-link" href="#shot-transport" aria-label="🔍 Увеличить: Студия озвучки транспорта v2">
+              <img src="/img/screenshots/11-settings-transport-voice.webp?v=0010r47" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 5/10</span><span class="pill-badge pill-badge-neutral">5 профилей</span></div>
+              <h3 class="shot-title">Студия озвучки транспорта v2</h3>
+              <p class="shot-desc">Отдельные голосовые профили для авто, мотоцикла, самолёта, лодки и пешего хода с режимом тишины в бою.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-squad-1" aria-label="🔍 Увеличить: Отряд — Группы и Discord-инвайты">
+              <img src="/img/screenshots/13-settings-squad-groups.webp?v=0010r47" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 7/10</span><span class="pill-badge pill-badge-neutral">AES-256-GCM</span></div>
+              <h3 class="shot-title">Отряд — Группы и Discord-инвайты</h3>
+              <p class="shot-desc">Создание шифрованных групп по коду MM1-..., приглашения в Discord, частота обновления 45 мс и 60 FPS предиктор.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-squad-2" aria-label="🔍 Увеличить: Отряд — NAT, P2P и свой Relay-сервер">
+              <img src="/img/screenshots/14-settings-squad-relay.webp?v=0010r47" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 7/10</span><span class="pill-badge pill-badge-neutral">Relay + Anti-DPI</span></div>
+              <h3 class="shot-title">Отряд — NAT, P2P и свой Relay-сервер</h3>
+              <p class="shot-desc">Dual-Stack IPv4/IPv6, диагностика CGNAT/UPnP, прямой P2P и подключение к собственному Relay-серверу с обходом DPI.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="ui">
+            <a class="shot-link" href="#shot-tools-1" aria-label="🔍 Увеличить: Инструменты — Обновления и Облачный бэкап">
+              <img src="/img/screenshots/15-settings-tools-cloud.webp?v=0010r47" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 8/10</span><span class="pill-badge pill-badge-neutral">6 облаков</span></div>
+              <h3 class="shot-title">Инструменты — Обновления и Облачный бэкап</h3>
+              <p class="shot-desc">Проверка подписанных обновлений, локальный ZIP-бэкап и синхронизация с Google Drive, Яндекс Диском, Mail.ru, MEGA и Dropbox.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="ui">
+            <a class="shot-link" href="#shot-tools-2" aria-label="🔍 Увеличить: Инструменты — Режим админа и кэши">
+              <img src="/img/screenshots/16-settings-tools-admin.webp?v=0010r47" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 8/10</span><span class="pill-badge pill-badge-neutral">Админ + FPS</span></div>
+              <h3 class="shot-title">Инструменты — Режим админа и кэши</h3>
+              <p class="shot-desc">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка кэшей DNS, иконок и I/O.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="ui">
+            <a class="shot-link" href="#shot-logs" aria-label="🔍 Увеличить: Журнал диагностики и целостность">
+              <img src="/img/screenshots/17-settings-logs-security.webp?v=0010r47" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 9/10</span><span class="pill-badge pill-badge-neutral">Anti-Tamper v3</span></div>
+              <h3 class="shot-title">Журнал диагностики и целостность</h3>
+              <p class="shot-desc">Фильтрация событий по 7 подсистемам, автоматическая маскировка личных данных, выгрузка ZIP-отчёта и проверка подписи.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="ui">
+            <a class="shot-link" href="#shot-guide" aria-label="🔍 Увеличить: Встроенное руководство пользователя">
+              <img src="/img/screenshots/18-settings-user-guide.webp?v=0010r47" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <div class="shot-meta"><span class="pill-badge">Настройки · 10/10</span><span class="pill-badge pill-badge-neutral">10 глав</span></div>
+              <h3 class="shot-title">Встроенное руководство пользователя</h3>
+              <p class="shot-desc">Интерактивная справка прямо внутри настроек: 10 глав с поиском, горячими клавишами и советами по настройке SCUM.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Zero-JS Pure-CSS Fullscreen Lightbox Modals (18 screens) -->
+        <div class="lightbox" id="shot-hud" role="dialog" aria-label="Круглая HUD-миникарта поверх SCUM">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">1 / 18 — Круглая HUD-миникарта поверх SCUM</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-guide" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tray" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/01-hud-minimap.webp?v=0010r47" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Компактный игровой оверлей с вращающимся компасом N/S/E/W, сектором, телеметрией скорости и строкой состояния.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-tray" role="dialog" aria-label="Fluent-меню системного трея">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">2 / 18 — Fluent-меню системного трея</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-hud" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-wizard-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/02-tray-flyout.webp?v=0010r47" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Мгновенное управление картой, оверлеем, темами оформления, отрядом, голосовым штурманом и обновлениями в 1 клик.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-wizard-1" role="dialog" aria-label="Мастер первичной настройки — Старт">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">3 / 18 — Мастер первичной настройки — Старт</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tray" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-wizard-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/03-onboarding-step1.webp?v=0010r47" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Пошаговая настройка ZiloreMiniMap при первом запуске: выбор языка, режима Borderless в SCUM и базовых параметров.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-wizard-2" role="dialog" aria-label="Мастер настройки — Клавиши и проверка">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">4 / 18 — Мастер настройки — Клавиши и проверка</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-wizard-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-eula" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/04-onboarding-step2.webp?v=0010r47" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Настройка клавиши Copy Location (включая TKL-пресеты без Numpad) и проверка захвата координат перед игрой.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-eula" role="dialog" aria-label="Соглашение и политика EAC-Safe">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">5 / 18 — Соглашение и политика EAC-Safe</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-wizard-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-general" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/05-eula-security.webp?v=0010r47" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Прозрачные условия использования, гарантия нулевого чтения памяти игры и защита локальных данных пользователя.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-general" role="dialog" aria-label="Общие настройки и профиль">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">6 / 18 — Общие настройки и профиль</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-eula" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-appearance" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/06-settings-general.webp?v=0010r47" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Выбор любого из 9 языков интерфейса (1 068 ключей), автозапуск вместе с SCUM, мастер настройки и сброс профиля.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-appearance" role="dialog" aria-label="Внешний вид, темы и живое превью HUD">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">7 / 18 — Внешний вид, темы и живое превью HUD</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-general" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-gps" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/07-settings-appearance.webp?v=0010r47" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Переключение Светлой, Тёмной, OLED и Системной тем без перезапуска, настройка размера радара, сетки 5×5, GPU и часов.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-gps" role="dialog" aria-label="Точный GPS, авиация и анализ ветра">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">8 / 18 — Точный GPS, авиация и анализ ветра</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-appearance" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-hotkeys" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/08-settings-gps.webp?v=0010r47" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Движок Dead-Reckoning, привязка к дорогам, автозум по скорости, авиационный режим ВПП и баллистика ветра.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-hotkeys" role="dialog" aria-label="Горячие клавиши и слои Alt+1..5">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">9 / 18 — Горячие клавиши и слои Alt+1..5</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-gps" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-audio-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/12-settings-hotkeys.webp?v=0010r47" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Настройка биндов карты, быстрые слои, автопроверка конфликтов с Input.ini SCUM и безопасные пресеты для TKL.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-audio-1" role="dialog" aria-label="Аудио навигация и нейро-TTS">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">10 / 18 — Аудио навигация и нейро-TTS</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-hotkeys" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-audio-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/09-settings-audio-tts.webp?v=0010r47" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Выбор аудиоустройства WASAPI/WaveOut, управление громкостью, переключение Windows OneCore и офлайн-нейроголоса Piper.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-audio-2" role="dialog" aria-label="Голосовые пакеты и студийный DSP">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">11 / 18 — Голосовые пакеты и студийный DSP</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-audio-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-transport" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/10-settings-audio-packs.webp?v=0010r47" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Выбор профиля звучания (Студийная чёткость / Рация / Тёплый), классические MP3-пакеты и проверка озвучки.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-transport" role="dialog" aria-label="Студия озвучки транспорта v2">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">12 / 18 — Студия озвучки транспорта v2</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-audio-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-squad-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/11-settings-transport-voice.webp?v=0010r47" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Отдельные голосовые профили для авто, мотоцикла, самолёта, лодки и пешего хода с режимом тишины в бою.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-squad-1" role="dialog" aria-label="Отряд — Группы и Discord-инвайты">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">13 / 18 — Отряд — Группы и Discord-инвайты</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-transport" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-squad-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/13-settings-squad-groups.webp?v=0010r47" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Создание шифрованных групп по коду MM1-..., приглашения в Discord, частота обновления 45 мс и 60 FPS предиктор.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-squad-2" role="dialog" aria-label="Отряд — NAT, P2P и свой Relay-сервер">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">14 / 18 — Отряд — NAT, P2P и свой Relay-сервер</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-squad-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tools-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/14-settings-squad-relay.webp?v=0010r47" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Dual-Stack IPv4/IPv6, диагностика CGNAT/UPnP, прямой P2P и подключение к собственному Relay-серверу с обходом DPI.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-tools-1" role="dialog" aria-label="Инструменты — Обновления и Облачный бэкап">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">15 / 18 — Инструменты — Обновления и Облачный бэкап</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-squad-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tools-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/15-settings-tools-cloud.webp?v=0010r47" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Проверка подписанных обновлений, локальный ZIP-бэкап и синхронизация с Google Drive, Яндекс Диском, Mail.ru, MEGA и Dropbox.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-tools-2" role="dialog" aria-label="Инструменты — Режим админа и кэши">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">16 / 18 — Инструменты — Режим админа и кэши</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tools-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-logs" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/16-settings-tools-admin.webp?v=0010r47" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка кэшей DNS, иконок и I/O.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-logs" role="dialog" aria-label="Журнал диагностики и целостность">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">17 / 18 — Журнал диагностики и целостность</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tools-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-guide" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/17-settings-logs-security.webp?v=0010r47" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Фильтрация событий по 7 подсистемам, автоматическая маскировка личных данных, выгрузка ZIP-отчёта и проверка подписи.</div>
+          </div>
+        </div>
+        <div class="lightbox" id="shot-guide" role="dialog" aria-label="Встроенное руководство пользователя">
+          <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
+          <div class="lightbox-dialog">
+            <div class="lightbox-bar"><span class="lightbox-title">18 / 18 — Встроенное руководство пользователя</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-logs" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-hud" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
+            <div class="lightbox-media"><img src="/img/screenshots/18-settings-user-guide.webp?v=0010r47" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-caption">Интерактивная справка прямо внутри настроек: 10 глав с поиском, горячими клавишами и советами по настройке SCUM.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Официальная загрузка</span>
+          <h2 class="section-title">Скачать ZiloreMiniMap v0.0.10</h2>
+          <p class="section-desc">
+            Все файлы распространяются исключительно через официальный репозиторий GitHub. Установка .NET не требуется.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <div class="card card-highlight">
+            <div class="download-header">
+              <picture>
+                <source srcset="/img/icon-setup.webp" type="image/webp">
+                <img class="download-app-icon" src="/img/icon-setup.png" alt="Установщик ZiloreMiniMap Setup" width="54" height="54" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <span class="pill-badge">Рекомендуется</span>
+                <h3 class="card-title">Установщик Windows (Setup)</h3>
+              </div>
+            </div>
+            <p class="card-text">
+              Устанавливается в профиль пользователя без прав администратора. При обновлении поверх старой версии автоматически сохраняет все ваши точки, маршруты, зоны и настройки.
+            </p>
+            <div class="download-actions">
+              <a class="btn btn-primary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/ZiloreMiniMap-Setup-v0.0.10.exe" target="_blank" rel="noopener noreferrer external">
+                Скачать ZiloreMiniMap-Setup-v0.0.10.exe
+              </a>
+              <span class="download-meta">Windows 10/11 x64 · .NET 10 Self-Contained · Подписан SHA-256 + TSA</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="download-header">
+              <picture>
+                <source srcset="/img/icon-app.webp" type="image/webp">
+                <img class="download-app-icon" src="/img/icon-app.png" alt="Портативная версия ZiloreMiniMap" width="54" height="54" loading="lazy" decoding="async">
+              </picture>
+              <div>
+                <span class="pill-badge pill-badge-neutral">Portable</span>
+                <h3 class="card-title">Портативный архив (ZIP)</h3>
+              </div>
+            </div>
+            <p class="card-text">
+              Не требует установки в систему: распакуйте архив в любую удобную папку и запустите <code>ZiloreMiniMap.exe</code>. Сопровождается криптографической подписью <code>.p7s</code>.
+            </p>
+            <div class="download-actions">
+              <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/ZiloreMiniMap-Portable-v0.0.10.zip" target="_blank" rel="noopener noreferrer external">
+                Скачать ZiloreMiniMap-Portable-v0.0.10.zip
+              </a>
+              <span class="download-meta">Совместим со встроенным автообновлятором · Подпись внутри и .p7s</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Winget Quick Install -->
+        <div class="winget-bar">
+          <div>
+            <h3 class="github-files-title">Быстрая установка через Windows Package Manager (winget)</h3>
+            <p class="card-text">Установите или обновите ZiloreMiniMap одной командой в PowerShell или Терминале Windows:</p>
+          </div>
+          <pre class="code-block"><code>winget install Zilore.ZiloreMiniMap</code></pre>
+        </div>
+
+        <!-- Direct GitHub Files & Docs Bar -->
+        <div class="github-files-bar">
+          <h3 class="github-files-title">Прямые ссылки на файлы релиза и документацию GitHub</h3>
+          <div class="file-pills">
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.10" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.10</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer external">SHA256SUMS.txt</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/update.txt" target="_blank" rel="noopener noreferrer external">update.txt</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.10/update.txt.p7s" target="_blank" rel="noopener noreferrer external">update.txt.p7s</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest/download/ZiloreCodeSigning.cer" target="_blank" rel="noopener noreferrer external">ZiloreCodeSigning.cer</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer external">CHANGELOG.md</a>
+            <a class="file-pill" href="/guide/">Руководство пользователя</a>
+          </div>
+        </div>
+
+        <!-- 1-Minute Setup Steps -->
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Включите Borderless в SCUM</h3>
+            <p>В игре откройте <em>Настройки → Видео</em> и выберите режим экрана <strong>«Окно без рамки»</strong>, чтобы оверлей отображался поверх игры.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Проверьте клавишу координат</h3>
+            <p>В <em>Управление</em> SCUM проверьте <strong>Copy Location</strong> (<kbd>Num /</kbd>). Для клавиатур без Numpad выберите любую клавишу в Мастере настройки.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Откройте карту клавишей M</h3>
+            <p>Запустите <strong>ZiloreMiniMap</strong> — миникарта подхватит позицию автоматически. Клавиша <kbd>M</kbd> открывает полную тактическую карту.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Anti-Fraud Section -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Защита и проверка подлинности</span>
+          <h2 class="section-title">Безопасность EAC и защита от мошенников</h2>
+          <p class="section-desc">
+            Проверяйте официальные источники и цифровую подпись перед запуском. Этот сайт работает без JavaScript, без сторонних скриптов, трекеров и cookies, с блокировкой AI-скраперов и вредоносных ботов.
+          </p>
+        </div>
+
+        <div class="security-grid">
+          <div class="card">
+            <h3 class="card-title">🛡️ Почему ZiloreMiniMap на 100% EAC-Safe</h3>
+            <p class="card-text">
+              Архитектура программы полностью исключает любое взаимодействие с процессом или файлами игры SCUM:
+            </p>
+            <ul class="card-list">
+              <li>Отсутствуют вызовы чтения/записи памяти (<code>ReadProcessMemory</code>, <code>WriteProcessMemory</code>) и любые отладочные API.</li>
+              <li>Отсутствуют DLL-инъекции и графические перехватчики DirectX / Vulkan.</li>
+              <li>Координаты поступают только через штатную, разрешённую разработчиками кнопку <strong>Copy Location</strong>.</li>
+              <li>Каждая сборка проходит 828+ xUnit-тестов, 107 защитных гейтов безопасности и 466 микро-бенчмарков перед публикацией.</li>
+            </ul>
+            <div class="btn-stack">
+              <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer external">
+                Полная политика безопасности (SECURITY.md)
+              </a>
+            </div>
+          </div>
+
+          <div class="card card-highlight">
+            <h3 class="card-title">🔐 Как отличить оригинал от подделки</h3>
+            <div class="alert-box">
+              <strong>Внимание:</strong> скачивайте ZiloreMiniMap <strong>только</strong> с <code>minimap.zilore.app</code> и официального GitHub <code>github.com/Zilore-Anatoliy/ZiloreMiniMap</code>. Остерегайтесь переупакованных файлов на сторонних сайтах и фейковых каналах.
+            </div>
+            <div class="cert-box">
+              <strong>Официальный сертификат подписи кода:</strong><br>
+              Subject: CN=Zilore Code Signing, O=Zilore, C=BY<br>
+              SHA-1 Thumbprint: 4472F4A6AA98A20262C9D33E93E6CFBFCF25BE80
+            </div>
+            <p class="card-text">Проверка контрольной суммы файла в Windows PowerShell (сравните с <code>SHA256SUMS.txt</code> из релиза):</p>
+            <pre class="code-block"><code>Get-FileHash .\ZiloreMiniMap-Setup-v0.0.10.exe -Algorithm SHA256</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Pure HTML5 Details/Summary) -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Ответы на вопросы</span>
+          <h2 class="section-title">Частые вопросы (FAQ)</h2>
+          <p class="section-desc">
+            Быстрые решения самых популярных вопросов. Ещё больше ответов — в <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/docs/FAQ.md" target="_blank" rel="noopener noreferrer external">расширенном FAQ на GitHub</a>.
+          </p>
+        </div>
+
+        <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
+          <details class="faq-item" open itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Можно ли получить бан Easy Anti-Cheat (EAC) за использование ZiloreMiniMap?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Нет. Программа работает как обычное внешнее окно поверх SCUM, не читает память игры, не модифицирует файлы и не внедряет DLL. Координаты передаются через штатную игровую функцию Copy Location.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Почему миникарта не отображается поверх игры SCUM?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Откройте в SCUM <strong>Настройки → Видео</strong> и переключите режим экрана с «Полный экран» на <strong>«Окно без рамки» (Borderless / Windowed Fullscreen)</strong>. В эксклюзивном полноэкранном режиме Windows скрывает любые внешние оверлеи.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Windows SmartScreen показал предупреждение при запуске Setup — это безопасно?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Да, если файл скачан с официального GitHub и его подпись/SHA-256 совпадают с <code>SHA256SUMS.txt</code>. SmartScreen показывает предупреждение новым сборкам независимых разработчиков до накопления репутации. Нажмите «Подробнее» → «Выполнить в любом случае».</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">У меня монитор 2K / 4K 144 Гц — как включить максимальную плавность?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Откройте <strong>Настройки → Внешний вид</strong> и включите пункт <strong>«Аппаратное ускорение карты M (GPU)»</strong>, после чего перезапустите программу. Это активирует прямой GPU-рендеринг DirectTerrain и чёткий вывод ClearType на масштабах 125–200%.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Сохранятся ли мои точки, маршруты и зоны при обновлении?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Да, все пользовательские данные хранятся отдельно в профиле Windows и сохраняются при любом обновлении. Также в разделе <strong>О программе → Поддержка</strong> доступен полный бэкап и восстановление профиля в 1 клик (ZIP).</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Какие функции бесплатны, а для чего нужен ключ доступа POI / Zilore AI?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Миникарта, тактическая карта, дорожные маршруты, отряд, серверные часы, климат, авиация, зоны, голос, бэкап и все 4 темы оформления <strong>полностью бесплатны</strong>. Расширенные фильтры базы POI и AI-модуль активируются офлайн-ключом (1–24 часа или 30/90/180/365 дней) за добровольную поддержку развития проекта.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">У меня клавиатура без цифрового блока (TKL / ноутбук) — как настроить без Num /?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">Откройте <strong>Настройки → Горячие клавиши</strong>, выберите 1-клик пресет (<code>F9</code>, <code>F10</code>, <code>\</code>, <code>Alt + C</code>, <code>Ctrl + Shift + C</code>), назначьте ту же клавишу в SCUM на «Скопировать координаты» и нажмите <strong>«Проверить в SCUM (6 с)»</strong> для проверки отклика и прав Windows (UIPI).</p>
+            </div>
+          </details>
+
+          <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+            <summary itemprop="name">Как включить живой офлайн-нейроголос и проверить связь Отряда?</summary>
+            <div class="faq-body" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+              <p itemprop="text">В <strong>Настройки → Аудио навигация</strong> нажмите <strong>«Установить живой нейроголос»</strong> (Piper VITS ONNX, Дмитрий/Ирина RU и Lessac EN). Для диагностики Отряда в <strong>Настройки → Отряд</strong> доступны 3 проверки (<strong>LAN IP</strong>, <strong>Внешний IP провайдера</strong> и <strong>Любой IP / Домен</strong>) и подробный журнал <code>squad-network.log</code>.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community & Support -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Сообщество и помощь</span>
+          <h2 class="section-title">Поддержка и обратная связь</h2>
+          <p class="section-desc">
+            Официальные каналы связи с разработчиком и сообщество игроков SCUM GRAND.
+          </p>
+        </div>
+
+        <div class="community-grid">
+          <div class="card">
+            <div class="feature-icon" aria-hidden="true">💬</div>
+            <h3 class="card-title">Discord — SCUM GRAND</h3>
+            <p class="card-text">
+              Живое общение с игроками, новости обновлений, обмен маршрутами <code>ZLR-ROUTE</code> и быстрая помощь в настройке.
+            </p>
+            <div class="btn-stack">
+              <a class="btn btn-discord btn-full" href="https://discord.gg/xbWXKahvS" target="_blank" rel="noopener noreferrer external">
+                Присоединиться к Discord
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="feature-icon" aria-hidden="true">🛠️</div>
+            <h3 class="card-title">Обратная связь и баги</h3>
+            <p class="card-text">
+              В программе откройте <em>О программе → Выгрузить лог</em> — создастся безопасный архив диагностики без личных ключей и имени пользователя Windows. Отправьте его на почту или в GitHub Issues.
+            </p>
+            <div class="btn-stack">
+              <a class="btn btn-secondary btn-full" href="mailto:support@zilore.app">
+                Написать: support@zilore.app
+              </a>
+              <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/issues/new/choose" target="_blank" rel="noopener noreferrer external">
+                Сообщить о баге на GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="card card-highlight">
+            <div class="feature-icon" aria-hidden="true">🧡</div>
+            <h3 class="card-title">Поддержать проект</h3>
+            <p class="card-text">
+              Добровольная поддержка помогает развивать ZiloreMiniMap, оплачивать инфраструктуру и выпускать обновления.
+            </p>
+            <div class="btn-stack">
+              <a class="btn btn-primary btn-full" href="https://yoomoney.ru/to/410013990138306" target="_blank" rel="noopener noreferrer external">
+                ♥ ЮMoney (Поддержать)
+              </a>
+              <a class="btn btn-secondary btn-full" href="https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1L9M7T5OKEO.261102&amp;" target="_blank" rel="noopener noreferrer external">
+                ⚡ Форма сбора ЮMoney
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#top">
+            <picture>
+              <source srcset="/img/icon-day.webp" type="image/webp" media="(prefers-color-scheme: light)">
+              <source srcset="/img/icon-day.png" type="image/png" media="(prefers-color-scheme: light)">
+              <source srcset="/img/icon-night.webp" type="image/webp">
+              <img class="brand-icon" src="/img/icon-night.png" alt="ZiloreMiniMap" width="32" height="32" loading="lazy" decoding="async">
+            </picture>
+            <span>ZiloreMiniMap</span>
+          </a>
+          <p class="card-text">
+            Создано с любовью в Республике Беларусь специально для игроков SCUM и сообщества SCUM GRAND.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Продукт</h4>
+          <ul class="footer-links">
+            <li><a href="#changelog">Что нового</a></li>
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#screenshots">Скриншоты</a></li>
+            <li><a href="#download">Скачать v0.0.10</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases" target="_blank" rel="noopener noreferrer external">История релизов</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Документация</h4>
+          <ul class="footer-links">
+            <li><a href="/guide/">Руководство пользователя</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/docs/FAQ.md" target="_blank" rel="noopener noreferrer external">Полный FAQ</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer external">Безопасность</a></li>
+            <li><a href="/status.json">Статус Relay (status.json)</a></li>
+            <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/SUPPORT.md" target="_blank" rel="noopener noreferrer external">Поддержка</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Связь</h4>
+          <ul class="footer-links">
+            <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap" target="_blank" rel="noopener noreferrer external">GitHub Репозиторий</a></li>
+            <li><a href="https://discord.gg/xbWXKahvS" target="_blank" rel="noopener noreferrer external">Discord (SCUM GRAND)</a></li>
+            <li><a href="mailto:support@zilore.app">support@zilore.app</a></li>
+            <li><a href="/en/" hreflang="en" lang="en">English Version</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025–2026 Zilore · Официальный домен: minimap.zilore.app</span>
+        <span>Zero-JS Static Security · Без трекеров, cookies и AI-скраперов</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
