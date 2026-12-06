@@ -94,6 +94,21 @@ Actual **ZiloreMiniMap v0.0.10** screenshots (Windows 11 Fluent UI, 9 languages)
 
 ---
 
+## Featured Partner Server · SCUM GRAND LIGHT (Project GRAND)
+
+<table>
+  <tr>
+    <td width="96" align="center"><a href="https://wargm.ru/server/79269/shop"><img src="website/img/partner-grand-logo.svg" alt="GRAND LIGHT" width="76"/></a></td>
+    <td>
+      <b>GRAND LIGHT [PVE, Custom Loot x5, Skills x10, Mods, Mechs B2/Z1]</b> · <code>195.18.27.162:7009</code><br/>
+      100% PVE with zero PvP zones, 400+ custom quests, custom farming, vehicle damage OFF, and scheduled 3-hour MSK restarts.<br/>
+      <a href="https://wargm.ru/server/79269/shop"><b>WARGM Shop (Auto-Delivery)</b></a> · <a href="https://minimap.zilore.app/en/grand/"><b>Server Showcase</b></a> · <a href="https://discord.gg/6DK8uQuMVc"><b>GRAND Discord</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Support & Community
 
 - **Website & Docs:** [minimap.zilore.app/en](https://minimap.zilore.app/en/) · [User Guide](https://minimap.zilore.app/en/guide/)

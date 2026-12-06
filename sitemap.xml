@@ -35,4 +35,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://minimap.zilore.app/grand/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minimap.zilore.app/grand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/grand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/grand/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://minimap.zilore.app/en/grand/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://minimap.zilore.app/grand/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/grand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/grand/"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

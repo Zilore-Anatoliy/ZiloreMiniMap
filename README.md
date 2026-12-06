@@ -106,6 +106,21 @@
 
 ---
 
+## Сервер-партнёр · SCUM GRAND LIGHT (Проект GRAND)
+
+<table>
+  <tr>
+    <td width="96" align="center"><a href="https://wargm.ru/server/79269/shop"><img src="website/img/partner-grand-logo.svg" alt="GRAND LIGHT" width="76"/></a></td>
+    <td>
+      <b>GRAND LIGHT [PVE, Custom Loot x5, Skills x10, Mods, Роботы B2/Z1]</b> · <code>195.18.27.162:7009</code><br/>
+      100% PVE без PvP-зон, 400+ кастомных квестов, кастомный огород, отключённый урон по транспорту и рестарты каждые 3 часа МСК.<br/>
+      <a href="https://wargm.ru/server/79269/shop"><b>Магазин WARGM (автовыдача)</b></a> · <a href="https://minimap.zilore.app/grand/"><b>Страница сервера</b></a> · <a href="https://discord.gg/6DK8uQuMVc"><b>Discord GRAND</b></a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Поддержка и обратная связь
 
 - **Сайт и документация:** [minimap.zilore.app](https://minimap.zilore.app) · [Руководство пользователя](https://minimap.zilore.app/guide/)
