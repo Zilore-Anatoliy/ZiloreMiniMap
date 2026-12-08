@@ -1,6 +1,6 @@
 # ZiloreMiniMap — Tactical Minimap, GPS Navigator & Squad Hub for SCUM
 
-[![Version](https://img.shields.io/badge/version-v0.0.10-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Version](https://img.shields.io/badge/version-v0.0.11-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
 [![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Website](https://img.shields.io/badge/website-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app/en/)
@@ -25,7 +25,7 @@
 
 ## Interface Screenshots
 
-Actual **ZiloreMiniMap v0.0.10** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
+Actual **ZiloreMiniMap v0.0.11** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ Actual **ZiloreMiniMap v0.0.10** screenshots (Windows 11 Fluent UI, 9 languages)
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.10
+### ZiloreMiniMap v0.0.11
 - **Map & Minimap:** smoother full-map zoom and panning, cleaner POI clusters and map labels, and rock-solid overlay display in Light, Dark, and OLED themes.
 - **Navigation & GPS:** fixed coordinate tracking pauses after in-game chat and at high driving speeds, eliminated false airplane mode triggers in fast vehicles, and improved automatic road rerouting.
 - **Time, Weather & Vehicles:** improved wristwatch game-clock calibration, refined weather and wind tracking, and enhanced personal vehicle detection via `!info`.

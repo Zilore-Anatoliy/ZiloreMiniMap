@@ -1,6 +1,6 @@
 # ZiloreMiniMap — Тактическая миникарта, навигатор и отряд для SCUM
 
-[![Версия](https://img.shields.io/badge/версия-v0.0.10-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Версия](https://img.shields.io/badge/версия-v0.0.11-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app)
 [![Языки](https://img.shields.io/badge/языки-9%20языков-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Сайт](https://img.shields.io/badge/сайт-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app)
@@ -25,7 +25,7 @@
 
 ## Скриншоты интерфейса
 
-Актуальные скриншоты **ZiloreMiniMap v0.0.10** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
+Актуальные скриншоты **ZiloreMiniMap v0.0.11** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
 
 <table>
   <tr>
@@ -77,7 +77,7 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.10
+### ZiloreMiniMap v0.0.11
 - **Карта и миникарта:** исправлена плавность масштабирования и прокрутки полной карты, улучшено отображение меток, кластеров POI и вращающейся миникарты поверх игры в светлой, тёмной и OLED-темах.
 - **Навигация и GPS:** устранено залипание обновления координат после чата и при высокой скорости, исправлено ложное переключение в авиарежим на быстром транспорте, улучшен автоматический пересчёт маршрута по дорогам.
 - **Время, погода и транспорт:** улучшена калибровка игрового времени по наручным часам, уточнён прогноз погоды и ветра, а также распознавание личного транспорта по команде `!инфо`.
