@@ -3,9 +3,9 @@
   "service": "ZiloreMiniMap",
   "domain": "minimap.zilore.app",
   "status": "operational",
-  "version": "0.0.10",
-  "patch": "v0.0.10-r49",
-  "generatedUtc": "2026-12-06T05:45:00Z",
+  "version": "0.0.12",
+  "patch": "v0.0.12-GA",
+  "generatedUtc": "2026-12-10T20:15:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,
@@ -17,8 +17,8 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 109,
-    "xunitTests": "830+",
+    "defensiveGates": 131,
+    "xunitTests": "855",
     "zeroAllocBenchmarks": 466
   },
   "relay": {

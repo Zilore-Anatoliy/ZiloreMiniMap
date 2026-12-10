@@ -1,6 +1,6 @@
 # ZiloreMiniMap — Tactical Minimap, GPS Navigator & Squad Hub for SCUM
 
-[![Version](https://img.shields.io/badge/version-v0.0.11-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Version](https://img.shields.io/badge/version-v0.0.12-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
 [![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Website](https://img.shields.io/badge/website-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app/en/)
@@ -25,7 +25,7 @@
 
 ## Interface Screenshots
 
-Actual **ZiloreMiniMap v0.0.11** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
+Actual **ZiloreMiniMap v0.0.12** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
 
 <table>
   <tr>
@@ -77,7 +77,7 @@ Actual **ZiloreMiniMap v0.0.11** screenshots (Windows 11 Fluent UI, 9 languages)
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.11
+### ZiloreMiniMap v0.0.12
 - **Map & Minimap:** smoother full-map zoom and panning, cleaner POI clusters and map labels, and rock-solid overlay display in Light, Dark, and OLED themes.
 - **Navigation & GPS:** fixed coordinate tracking pauses after in-game chat and at high driving speeds, eliminated false airplane mode triggers in fast vehicles, and improved automatic road rerouting.
 - **Time, Weather & Vehicles:** improved wristwatch game-clock calibration, refined weather and wind tracking, and enhanced personal vehicle detection via `!info`.
@@ -106,6 +106,15 @@ Actual **ZiloreMiniMap v0.0.11** screenshots (Windows 11 Fluent UI, 9 languages)
     </td>
   </tr>
 </table>
+
+---
+
+## Server Infrastructure · Zilore Aegis Relay v15.1 (`infra/relay/`)
+
+- **One-Shot Domain Installer (`setup-zilore-all.sh`):** deploys on `relay.zilore.app:443` with automatic **Let's Encrypt** ECDSA SSL, DoH/DoT/DoQ/DoH3, Post-Quantum TLS 1.3 (`X25519MLKEM768`), and a **50-point security audit**.
+- **AmneziaWG 3.1 + Selective Routing:** full Windows 11 Fluent WebUI (EN / RU) key manager with built-in SVG QR codes, per-key GB/TTL quotas, Home Router Wizard (**Keenetic / OpenWrt / MikroTik v7**), and selective AI + Games routing with direct local ISP bypass.
+- **Defense-in-Depth & HA:** eBPF/XDP pre-stack dropper, kernel honeypot 4h auto-ban, Spamhaus/FireHOL/CINS threat feeds, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook watchdog alerts, and AES-256-GCM Multi-Node HA cluster.
+- **Server Docs:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
 
 ---
 

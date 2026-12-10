@@ -1,6 +1,6 @@
 # ZiloreMiniMap — Тактическая миникарта, навигатор и отряд для SCUM
 
-[![Версия](https://img.shields.io/badge/версия-v0.0.11-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Версия](https://img.shields.io/badge/версия-v0.0.12-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app)
 [![Языки](https://img.shields.io/badge/языки-9%20языков-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Сайт](https://img.shields.io/badge/сайт-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app)
@@ -25,7 +25,7 @@
 
 ## Скриншоты интерфейса
 
-Актуальные скриншоты **ZiloreMiniMap v0.0.11** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
+Актуальные скриншоты **ZiloreMiniMap v0.0.12** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
 
 <table>
   <tr>
@@ -77,7 +77,7 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.11
+### ZiloreMiniMap v0.0.12
 - **Карта и миникарта:** исправлена плавность масштабирования и прокрутки полной карты, улучшено отображение меток, кластеров POI и вращающейся миникарты поверх игры в светлой, тёмной и OLED-темах.
 - **Навигация и GPS:** устранено залипание обновления координат после чата и при высокой скорости, исправлено ложное переключение в авиарежим на быстром транспорте, улучшен автоматический пересчёт маршрута по дорогам.
 - **Время, погода и транспорт:** улучшена калибровка игрового времени по наручным часам, уточнён прогноз погоды и ветра, а также распознавание личного транспорта по команде `!инфо`.
@@ -118,6 +118,15 @@
     </td>
   </tr>
 </table>
+
+---
+
+## Серверная инфраструктура · Zilore Aegis Relay v15.1 (`infra/relay/`)
+
+- **Единый автоустановщик (`setup-zilore-all.sh`):** развёртывание по домену (`relay.zilore.app:443`) с автоматическим ECDSA-сертификатом **Let's Encrypt**, DoH/DoT/DoQ/DoH3, постквантовым TLS 1.3 (`X25519MLKEM768`) и **50-пунктовым аудитом**.
+- **AmneziaWG 3.1 + Выборочная маршрутизация:** управление ключами, встроенные SVG QR-коды, квоты ГБ/TTL и мастер роутеров (**Keenetic / OpenWrt / MikroTik v7**) в **Windows 11 Fluent WebUI (RU / EN)**; выборочный режим для AI-сервисов и игр (Brawl Stars и др.) с прямым обходом RU/BY.
+- **Многослойная защита и HA:** eBPF/XDP dropper, ядерный Honeypot 4h автобан, базы ботнетов Spamhaus/FireHOL/CINS, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook алерты и Multi-Node HA-кластер (`AES-256-GCM`).
+- **Документация сервера:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
 
 ---
 
