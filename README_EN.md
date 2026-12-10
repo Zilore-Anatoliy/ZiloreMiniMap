@@ -109,15 +109,6 @@ Actual **ZiloreMiniMap v0.0.12** screenshots (Windows 11 Fluent UI, 9 languages)
 
 ---
 
-## Server Infrastructure · Zilore Aegis Relay v15.1 (`infra/relay/`)
-
-- **One-Shot Domain Installer (`setup-zilore-all.sh`):** deploys on `relay.zilore.app:443` with automatic **Let's Encrypt** ECDSA SSL, DoH/DoT/DoQ/DoH3, Post-Quantum TLS 1.3 (`X25519MLKEM768`), and a **50-point security audit**.
-- **AmneziaWG 3.1 + Selective Routing:** full Windows 11 Fluent WebUI (EN / RU) key manager with built-in SVG QR codes, per-key GB/TTL quotas, Home Router Wizard (**Keenetic / OpenWrt / MikroTik v7**), and selective AI + Games routing with direct local ISP bypass.
-- **Defense-in-Depth & HA:** eBPF/XDP pre-stack dropper, kernel honeypot 4h auto-ban, Spamhaus/FireHOL/CINS threat feeds, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook watchdog alerts, and AES-256-GCM Multi-Node HA cluster.
-- **Server Docs:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
-
----
-
 ## Support & Community
 
 - **Website & Docs:** [minimap.zilore.app/en](https://minimap.zilore.app/en/) · [User Guide](https://minimap.zilore.app/en/guide/)
