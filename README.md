@@ -121,15 +121,6 @@
 
 ---
 
-## Серверная инфраструктура · Zilore Aegis Relay v15.1 (`infra/relay/`)
-
-- **Единый автоустановщик (`setup-zilore-all.sh`):** развёртывание по домену (`relay.zilore.app:443`) с автоматическим ECDSA-сертификатом **Let's Encrypt**, DoH/DoT/DoQ/DoH3, постквантовым TLS 1.3 (`X25519MLKEM768`) и **50-пунктовым аудитом**.
-- **AmneziaWG 3.1 + Выборочная маршрутизация:** управление ключами, встроенные SVG QR-коды, квоты ГБ/TTL и мастер роутеров (**Keenetic / OpenWrt / MikroTik v7**) в **Windows 11 Fluent WebUI (RU / EN)**; выборочный режим для AI-сервисов и игр (Brawl Stars и др.) с прямым обходом RU/BY.
-- **Многослойная защита и HA:** eBPF/XDP dropper, ядерный Honeypot 4h автобан, базы ботнетов Spamhaus/FireHOL/CINS, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook алерты и Multi-Node HA-кластер (`AES-256-GCM`).
-- **Документация сервера:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
-
----
-
 ## Поддержка и обратная связь
 
 - **Сайт и документация:** [minimap.zilore.app](https://minimap.zilore.app) · [Руководство пользователя](https://minimap.zilore.app/guide/)
