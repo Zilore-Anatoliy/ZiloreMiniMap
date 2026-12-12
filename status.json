@@ -3,9 +3,9 @@
   "service": "ZiloreMiniMap",
   "domain": "minimap.zilore.app",
   "status": "operational",
-  "version": "0.0.14",
-  "patch": "v0.0.14-GA-r1",
-  "generatedUtc": "2026-12-12T13:22:00Z",
+  "version": "0.0.15",
+  "patch": "v0.0.15-GA-r1",
+  "generatedUtc": "2026-12-12T17:05:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,
@@ -33,7 +33,7 @@
   },
   "localization": {
     "languages": 9,
-    "keysPerLanguage": 1125
+    "keysPerLanguage": 1155
   },
   "winterEdition": true,
   "newYear2027": true

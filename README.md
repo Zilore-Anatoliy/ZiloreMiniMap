@@ -2,13 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-ru-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-ru-light.svg">
-    <img alt="ZiloreMiniMap v0.0.14 Winter Edition" src="website/img/winter-banner-ru-dark.svg" width="100%">
+    <img alt="ZiloreMiniMap v0.0.15 Winter Edition" src="website/img/winter-banner-ru-dark.svg" width="100%">
   </picture>
 </p>
 
 # ZiloreMiniMap — Тактическая миникарта, навигатор и отряд для SCUM
 
-[![Версия](https://img.shields.io/badge/версия-v0.0.14-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Версия](https://img.shields.io/badge/версия-v0.0.15-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app)
 [![Языки](https://img.shields.io/badge/языки-9%20языков-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Безопасность](https://img.shields.io/badge/100%25-EAC--Safe-22c55e?style=flat-square)](https://minimap.zilore.app/#security)
@@ -34,7 +34,7 @@
 
 ## Скриншоты интерфейса
 
-Актуальные скриншоты **ZiloreMiniMap v0.0.14** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
+Актуальные скриншоты **ZiloreMiniMap v0.0.15** (Windows 11 Fluent UI, 9 языков). Нажмите на любой кадр, чтобы открыть в полном разрешении:
 
 <table>
   <tr>
@@ -84,7 +84,7 @@
 </details>
 
 <details>
-<summary><b>Новые модули v0.0.14 (Отряд Live · Карта Alt+M · Клавиши F1 · ShareHub)</b></summary>
+<summary><b>Новые модули v0.0.15 (Отряд Live · Карта Alt+M · Клавиши F1 · ShareHub)</b></summary>
 
 | Командный центр отряда (Live) | Полная карта Alt+M (144 Гц) |
 | :---: | :---: |
@@ -99,18 +99,18 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.14 (Зимнее обновление · 2026-12-12)
-- **Защита чата и стабильный GPS:** мгновенная пауза автокопирования в чате и при переименовании объектов SCUM (без лишних `/`), быстрое автовосстановление GPS при движении `WASD` и чистые журналы без ложных предупреждений.
-- **Точные часы SCUM и `!инфо`:** автоматическое скрытие окон карты при считывании часов и чата, 2-кадровое подтверждение времени часов без ложных `01:00`, поддержка формата «Твой транспорт», защита от ложной автопарковки и быстрая смена иконки транспорта.
-- **Честный режим «Только SCUM» и интерфейс:** мини-карта автоматически скрывается при открытии «Пуск», «Проводника» и других окон Windows, карта `Alt+M` сохраняется при кратком переключении фокуса, а расширенная карточка цели отображает все кнопки без обрезки.
-- **Отряд, Discord и Telegram (`/squad/`):** обновлённый портал приглашений [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/), прямой режим P2P / LAN, 9 языков интерфейса и плавность 144 Гц.
+### ZiloreMiniMap v0.0.15 (Зимнее обновление · 2026-12-12)
+- **Очистка меток смерти в 1 клик прямо на карте `Alt+M`:** на нижней панели карты, в боковом меню, по правому клику (ПКМ) и в Настройках добавлена заметная кнопка **«Смерти (N)»** с живым счётчиком — открыл карту, нажал один раз, старые метки ушли, новые спокойно копятся дальше.
+- **Выборочная очистка меток по пунктам и автоочистка:** новое окно с чекбоксами позволяет отдельно удалить метки смерти, свои точки, зоны, маршруты или транспорт, а также включить автоудаление старых меток смерти по лимиту количества или возрасту.
+- **Встроенный мастер отряда из 3 полей на карте `Alt+M`:** кнопка **«Отряд»** открывает компактную панель прямо поверх карты — достаточно заполнить 3 поля (позывной, ссылка/код из Discord или Telegram с кнопкой «Вставить», сервер) и подключиться к группе.
+- **Защита чата, точные часы и честный режим «Только SCUM»:** включены все улучшения защиты чата от `/`, 2-кадрового считывания часов, `!инфо` и скрытия мини-карты поверх окон Windows.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
 ## Установка и быстрый старт
 
-1. Скачайте установщик **`ZiloreMiniMap-Setup-v0.0.14.exe`** (или портативный архив **`ZiloreMiniMap.zip`**) со страницы [Релизов](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) или сайта [minimap.zilore.app](https://minimap.zilore.app).
+1. Скачайте установщик **`ZiloreMiniMap-Setup-v0.0.15.exe`** (или портативный архив **`ZiloreMiniMap.zip`**) со страницы [Релизов](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) или сайта [minimap.zilore.app](https://minimap.zilore.app).
 2. Запустите `ZiloreMiniMap` и пройдите короткий мастер первого запуска (выбор темы, языка и клавиши копирования координат).
 3. В настройках управления **SCUM** оставьте стандартную клавишу копирования координат (`Ctrl+C`) или укажите удобную вам — программа синхронизируется автоматически.
 

@@ -2,13 +2,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
-    <img alt="ZiloreMiniMap v0.0.14 Winter Edition" src="website/img/winter-banner-en-dark.svg" width="100%">
+    <img alt="ZiloreMiniMap v0.0.15 Winter Edition" src="website/img/winter-banner-en-dark.svg" width="100%">
   </picture>
 </p>
 
 # ZiloreMiniMap — Tactical Minimap, GPS Navigator & Squad Hub for SCUM
 
-[![Version](https://img.shields.io/badge/version-v0.0.14-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Version](https://img.shields.io/badge/version-v0.0.15-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
 [![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
 [![Safety](https://img.shields.io/badge/100%25-EAC--Safe-22c55e?style=flat-square)](https://minimap.zilore.app/en/#security)
@@ -34,7 +34,7 @@
 
 ## Interface Screenshots
 
-Actual **ZiloreMiniMap v0.0.14** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
+Actual **ZiloreMiniMap v0.0.15** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
 
 <table>
   <tr>
@@ -84,7 +84,7 @@ Actual **ZiloreMiniMap v0.0.14** screenshots (Windows 11 Fluent UI, 9 languages)
 </details>
 
 <details>
-<summary><b>New v0.0.14 Feature Previews (Squad Live · Full Map Alt+M · Hotkeys F1 · ShareHub)</b></summary>
+<summary><b>New v0.0.15 Feature Previews (Squad Live · Full Map Alt+M · Hotkeys F1 · ShareHub)</b></summary>
 
 | Squad Command Center (Live) | Full Map Alt+M (144 Hz) |
 | :---: | :---: |
@@ -99,18 +99,18 @@ Actual **ZiloreMiniMap v0.0.14** screenshots (Windows 11 Fluent UI, 9 languages)
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.14 (Winter Edition · 2026-12-12)
-- **Anti-Slash Chat Protection & Stable GPS:** immediate auto-copy pause in chat and object rename boxes (no stray `/`), faster GPS self-recovery on `WASD` movement, and clean diagnostic logs.
-- **Accurate SCUM Watch & `!info` Vehicles:** automatic overlay hiding during watch/chat capture, 2-frame watch confirmation eliminating false `01:00` reads, upgraded vehicle bot parsing, anti-autopark grace, and 1-click vehicle icon cycling.
-- **True Game-Only HUD & UI Polish:** the minimap auto-hides over Start, Explorer, and desktop windows in Game-Only mode, independent `Alt+M` map stays open across brief focus switches, and the widened target card displays all buttons cleanly.
-- **Squad for Discord & Telegram (`/squad/`):** upgraded invite page [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/), Direct P2P / LAN mode, 9 full UI languages, and 144 Hz rendering.
+### ZiloreMiniMap v0.0.15 (Winter Edition · 2026-12-12)
+- **1-Click Death Marker Clear on `Alt+M`:** a visible **«Deaths (N)»** button with live counter is now available on the full map dock, sidebar, right-click menu, and Settings — open the map, click once to clear old death markers while new ones keep accumulating.
+- **Selective Marker Cleanup & Auto-Expiry:** a checklist cleanup dialog lets you selectively delete death markers, custom pins, zones, routes, or vehicles, and configure auto-cleanup limits by max count or age.
+- **Embedded 3-Field Squad Wizard inside `Alt+M`:** click **«Squad»** on the map dock to join or create a group in 3 simple fields (callsign, Discord/Telegram invite link with Paste button, and connection server).
+- **Anti-Slash Protection, Accurate Watch & True Game-Only HUD:** includes all anti-slash chat protection, 2-frame watch confirmation, upgraded `!info` vehicle parsing, and Game-Only HUD auto-hide fixes.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
 ## Installation & Quick Start
 
-1. Download **`ZiloreMiniMap-Setup-v0.0.14.exe`** (or portable **`ZiloreMiniMap.zip`**) from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) or [minimap.zilore.app/en](https://minimap.zilore.app/en/).
+1. Download **`ZiloreMiniMap-Setup-v0.0.15.exe`** (or portable **`ZiloreMiniMap.zip`**) from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) or [minimap.zilore.app/en](https://minimap.zilore.app/en/).
 2. Launch `ZiloreMiniMap` and complete the short First-Time Setup wizard (language, theme, and coordinate copy key).
 3. Keep the default coordinate copy shortcut in **SCUM** or assign your preferred key — tracking starts automatically.
 

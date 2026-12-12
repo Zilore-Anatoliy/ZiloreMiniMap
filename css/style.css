@@ -328,7 +328,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 
 #zmm-compat{margin-top:24px}
 
-/* === ZiloreMiniMap v0.0.14-r4 Tier-1 Winter/New Year Pure-CSS Animations, Squad Portal & Multi-Device/TV === */
+/* === ZiloreMiniMap v0.0.15-r4 Tier-1 Winter/New Year Pure-CSS Animations, Squad Portal & Multi-Device/TV === */
 @keyframes ziloreSnowFallA{0%{transform:translate3d(0,-100%,0)}100%{transform:translate3d(28px,100vh,0)}}
 @keyframes ziloreSnowFallB{0%{transform:translate3d(0,-100%,0)}100%{transform:translate3d(-24px,100vh,0)}}
 @keyframes ziloreGarlandGlow{0%,100%{opacity:.55;filter:brightness(.95)}50%{opacity:1;filter:brightness(1.25)}}
@@ -389,7 +389,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
   .winter-snow-layer{display:none!important}
 }
 
-/* === ZiloreMiniMap v0.0.14-r6 New Year 2027 Suite: Bulb Garland, Animated Tree & Pure-CSS Pop-Up Greeting === */
+/* === ZiloreMiniMap v0.0.15-r6 New Year 2027 Suite: Bulb Garland, Animated Tree & Pure-CSS Pop-Up Greeting === */
 @keyframes ziloreNyPopupIn{0%{opacity:0;transform:translate3d(0,44px,0) scale(.92)}65%{opacity:1;transform:translate3d(0,-4px,0) scale(1.01)}100%{opacity:1;transform:translate3d(0,0,0) scale(1)}}
 @keyframes ziloreTreeFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-5px,0)}}
 @keyframes ziloreBulbPulse{0%,100%{opacity:.78;filter:brightness(1)}50%{opacity:1;filter:brightness(1.3)}}
