@@ -268,8 +268,8 @@
           <h3>Прямой P2P / LAN, свой Relay и 3-режимный тестер доступности</h3>
           <ol>
             <li>По умолчанию Отряд работает строго в режиме <strong>Direct P2P / LAN</strong> (в программе нет встроенных сторонних Relay IP). Если у вас развёрнут собственный Relay-сервер, укажите его IP/домен в <strong>Настройки → Отряд</strong>.</li>
-            <li><strong>3-режимный тестер доступности:</strong> в 1 клик проверяйте <strong>Тест LAN IP</strong> (Ethernet/Wi-Fi/VPN, порт и Брандмауэр Windows), <strong>Тест внешнего IP</strong> (WAN IP провайдера, Белый IP / CGNAT / двойной NAT, UPnP/NAT-PMP) и <strong>Проверить IP / Домен</strong> (<code>DNS → TCP → TLS</code>).</li>
-            <li><strong>Подробный журнал Отряда:</strong> все фазы подключения (<code>Host</code>, <code>DNS</code>, <code>TCP</code>, <code>TLS</code>, <code>NAT</code>, <code>Firewall</code>) с расшифровкой ошибок пишутся в <strong>Настройки → Журнал и отчёты</strong> (фильтр <em>«Отряд / Сеть»</em>) и в <code>logs\squad-network.log</code>.</li>
+            <li><strong>3-режимный тестер доступности:</strong> в 1 клик проверяйте <strong>Тест LAN IP</strong> (Ethernet/Wi-Fi/VPN, порт и Брандмауэр Windows), <strong>Тест внешнего IP</strong> (WAN IP провайдера, Белый IP / CGNAT / двойной NAT, UPnP/NAT-PMP) и <strong>Проверить IP / Домен</strong> (<code>сети → TCP → TLS</code>).</li>
+            <li><strong>Подробный журнал Отряда:</strong> все фазы подключения (этапы подключения и проверки сети <code>NAT</code>, <code>Firewall</code>) с расшифровкой ошибок пишутся в <strong>Настройки → Журнал и отчёты</strong> (фильтр <em>«Отряд / Сеть»</em>) и в <code>logs\squad-network.log</code>.</li>
           </ol>
           <h3>Возможности внутри отряда</h3>
           <ul>
@@ -334,7 +334,7 @@
             <figcaption>Настройки Windows 11 (4 живые темы, GPU, автозапуск, бэкап) и окно профиля игрока для админов</figcaption>
           </figure>
           <h3>Студия настроек v3 (GPU WindowChrome · SmoothScrollEngine) и новое правое меню TacticalSidebar</h3>
-          <p>Окно настроек работает на аппаратном рендере Windows 11 D3D11 с плавным скроллом 60–144 Гц и единым шрифтом Segoe UI Variable ClearType. В актуальной версии <strong>v0.0.13</strong> доступны 9 языков интерфейса (<strong>1125 ключей</strong>), пробный период 3 дня (72 часа), умный режим поверх окон Windows (оверлей и Настройки не перекрывают рабочий стол без запущенного SCUM), Командный центр отряда Live с приглашениями через <a href="/squad/">/squad/</a> для Discord и Telegram, ссылки <code>zilore://</code>, прямой P2P/LAN, собственный шлюз <strong>Zilore Aegis Relay v16.7</strong> (AmneziaWG 3.1, DoH/DoT/DoQ/DoH3, Swiss Exit v16.7), ShareHub, нейроголос Piper VITS и 135 защитных проверок безопасности.</p>
+          <p>Окно настроек выполнено в стиле Windows 11 с плавным скроллом 60–144 Гц и чёткими системными шрифтами. В актуальной версии <strong>v0.0.13</strong> доступны 9 языков интерфейса, пробный период 3 дня (72 часа), умный режим поверх окон Windows (мини-карта и Настройки не перекрывают рабочий стол без запущенного SCUM), Командный центр отряда Live с удобными приглашениями через <a href="/squad/">/squad/</a> для Discord и Telegram, прямой режим P2P / LAN, ShareHub и встроенный нейроголос.</p>
           <h3>Внешний вид и темы Windows 11</h3>
           <ul>
             <li><strong>4 темы без перезапуска (клавиша <kbd>T</kbd>):</strong> Системная (синхронизируется с Windows), Тёмная, чистая чёрная OLED и Светлая.</li>

@@ -241,12 +241,12 @@
             <h3 class="card-title">Основные изменения последнего обновления</h3>
             <ul id="release-notes-ru" class="changelog-list">
               <!-- RELEASE_NOTES_RU_START -->
-          <div class="winter-ribbon">❄ Зима 2026–2027 · Релиз v0.0.13 · Relay v16.7 · Swiss Exit v16.7 · 1125 ключей × 9 языков · 135 Gates</div>
+          <div class="winter-ribbon">❄ Зима 2026–2027 · Релиз v0.0.13 · 9 языков · Новогоднее оформление</div>
           <ul class="changelog-list">
             <li><strong>Умный режим поверх окон Windows:</strong> в режиме «Только поверх игры (SCUM)» мини-карта, Настройки, Командный центр отряда, мастер настройки и редакторы больше не перекрывают другие окна Windows, когда SCUM не запущен, и не залипают после Alt+Tab.</li>
-            <li><strong>Отряд, Discord, Telegram и портал /squad/:</strong> устранена ошибка создания комнат на собственном Relay, добавлена страница приглашений <a href="/squad/">minimap.zilore.app/squad/</a> с карточками OpenGraph для Discord и Telegram, быстрый протокол <code>zilore://</code> и прямой P2P / LAN.</li>
-            <li><strong>Zilore Aegis Relay v16.7 &amp; Swiss Exit v16.7:</strong> строго типизированный WAL-воркер без <code>eval</code>, неблокирующий AmneziaWG 3.1 API, 20-пунктовый аудит швейцарского выхода и потокобезопасная синхронизация доменов.</li>
-            <li><strong>9 языков и 144 Гц:</strong> справочник клавиш <code>F1</code> полностью переведён на 9 языков (1125 ключей), независимая полная карта <code>Alt+M</code> со свободным курсором и до 32 точек маршрута с отменой <code>Ctrl+Z</code>.</li>
+            <li><strong>Удобные приглашения в отряд (Discord и Telegram):</strong> исправлено создание и удаление комнат отряда с автоматической очисткой зависших записей, обновлена страница приглашений <a href="/squad/">minimap.zilore.app/squad/</a> с красивыми карточками в Discord и Telegram, быстрый вход по ссылкам и прямой режим P2P / LAN.</li>
+            <li><strong>Карта 144 Гц и маршруты:</strong> независимая полная карта по <code>Alt+M</code> со свободным курсором, до 32 точек маршрута с безопасной очисткой по <code>X</code> и отменой <code>Ctrl+Z</code>.</li>
+            <li><strong>Полный перевод на 9 языков:</strong> справочник горячих клавиш <code>F1</code> и все основные окна переведены на 9 языков с адаптацией под экраны Full HD, 2K и 4K.</li>
           </ul>
           <!-- RELEASE_NOTES_RU_END -->
             </ul>
@@ -257,15 +257,15 @@
             <ul class="timeline-list">
               <li class="timeline-item">
                 <div class="timeline-ver">v0.0.13 build (22013) <span>12.12.2026</span></div>
-                <p>Зимнее обновление Winter Edition: умный режим поверх окон Windows (не перекрывает рабочий стол без SCUM и не залипает после Alt+Tab), портал приглашений /squad/ для Discord и Telegram, Relay v16.7 &amp; Swiss Exit v16.7, 9-язычный справочник клавиш F1 (1125 ключей) и 135 защитных гейтов.</p>
+                <p>Зимнее обновление: умный режим поверх окон Windows (не перекрывает рабочий стол без SCUM и не залипает после Alt+Tab), страница приглашений /squad/ для Discord и Telegram, исправление комнат отряда и 9-язычный справочник клавиш F1.</p>
               </li>
               <li class="timeline-item">
                 <div class="timeline-ver">v0.0.12 <span>10.12.2026</span></div>
-                <p>Командный центр отряда Live, быстрые ссылки zilore://, прямой режим P2P / LAN, AmneziaWG 3.1, ShareHub (Discord, Telegram, PNG) и оптимизация рендера 144 Гц.</p>
+                <p>Командный центр отряда Live, быстрые ссылки приглашений, прямой режим P2P / LAN, ShareHub (Discord, Telegram, PNG-карточки) и оптимизация плавности 144 Гц.</p>
               </li>
               <li class="timeline-item">
                 <div class="timeline-ver">v0.0.11 <span>06.12.2026</span></div>
-                <p>Независимая полная карта Alt+M со свободным курсором, 32 точки маршрута с отменой Ctrl+Z, мульти-региональный Geo-SmartDNS, встроенные SVG QR-коды и мастер роутеров.</p>
+                <p>Независимая полная карта Alt+M со свободным курсором, 32 точки маршрута с отменой Ctrl+Z, улучшенный голосовой навигатор, быстрые профили и бэкап настроек в 1 клик.</p>
               </li>
             </ul>
             <div class="btn-stack">
@@ -560,7 +560,7 @@
             <div class="shot-body">
               <div class="shot-meta"><span class="pill-badge">Настройки · 8/10</span><span class="pill-badge pill-badge-neutral">Админ + FPS</span></div>
               <h3 class="shot-title">Инструменты — Режим админа и кэши</h3>
-              <p class="shot-desc">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка кэшей DNS, иконок и I/O.</p>
+              <p class="shot-desc">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка временных кэшей и иконок.</p>
             </div>
           </article>
           <article class="shot-card" data-cat="ui">
@@ -587,18 +587,18 @@
           </article>
           <article class="shot-card" data-cat="squad">
             <a class="shot-link" href="#shot-v13-squad">
-              <img src="/img/preview-squad-live.svg" alt="Командный центр отряда Live — Discord, Telegram и Relay v16.7" width="1120" height="630" loading="lazy" decoding="async">
+              <img src="/img/preview-squad-live.svg" alt="Командный центр отряда Live — Discord и Telegram" width="1120" height="630" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
               <span class="shot-cat">v0.0.13 · Отряд</span>
               <h3 class="shot-title">Командный центр отряда (Live)</h3>
-              <p class="shot-desc">Мгновенные приглашения через <a href="/squad/">/squad/</a> для Discord и Telegram, ссылки <code>zilore://</code>, 60 FPS радар и Relay v16.7.</p>
+              <p class="shot-desc">Мгновенные приглашения через <a href="/squad/">/squad/</a> для Discord и Telegram, быстрый вход по ссылкам, 60 FPS радар и прямой P2P.</p>
             </div>
           </article>
           <article class="shot-card" data-cat="map">
             <a class="shot-link" href="#shot-v13-map">
-              <img src="/img/preview-fullmap-altm.svg" alt="Независимая полная карта Alt+M — DirectTerrain 144 Гц" width="1120" height="630" loading="lazy" decoding="async">
+              <img src="/img/preview-fullmap-altm.svg" alt="Независимая полная карта Alt+M — 144 Гц" width="1120" height="630" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -614,8 +614,8 @@
             </a>
             <div class="shot-body">
               <span class="shot-cat">v0.0.13 · 9 языков</span>
-              <h3 class="shot-title">Справочник клавиш F1 (1125 ключей)</h3>
-              <p class="shot-desc">Полная локализация на 9 языков, сканер конфликтов SCUM <code>Input.ini</code> и шпаргалка жестов мыши.</p>
+              <h3 class="shot-title">Справочник клавиш F1 (9 языков)</h3>
+              <p class="shot-desc">Полная локализация на 9 языков, проверка конфликтов клавиш с SCUM и шпаргалка жестов мыши.</p>
             </div>
           </article>
           <article class="shot-card" data-cat="squad">
@@ -626,7 +626,7 @@
             <div class="shot-body">
               <span class="shot-cat">v0.0.13 · ShareHub</span>
               <h3 class="shot-title">ShareHub (Discord · Telegram · PNG)</h3>
-              <p class="shot-desc">Отправка позиции, маршрутов и тактических PNG-карточек в Discord, Telegram, WhatsApp и Email с защитой DPAPI.</p>
+              <p class="shot-desc">Отправка позиции, маршрутов и тактических PNG-карточек в Discord, Telegram, WhatsApp и Email с защищённым хранением настроек.</p>
             </div>
           </article>
         </div>
@@ -757,7 +757,7 @@
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">16 / 18 — Инструменты — Режим админа и кэши</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tools-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-logs" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
             <div class="lightbox-media"><img src="/img/screenshots/16-settings-tools-admin.webp?v=0010r49" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async"></div>
-            <div class="lightbox-caption">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка кэшей DNS, иконок и I/O.</div>
+            <div class="lightbox-caption">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка временных кэшей и иконок.</div>
           </div>
         </div>
         <div class="lightbox" id="shot-logs" role="dialog" aria-label="Журнал диагностики и целостность">
@@ -1207,9 +1207,9 @@
     </div>
   </footer>
 
-  <div class="lightbox" id="shot-v13-squad" role="dialog" aria-label="Командный центр отряда Live"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-squad-live.svg" alt="Командный центр отряда Live" width="1120" height="630"><figcaption>Командный центр отряда Live · Discord, Telegram, zilore:// и Relay v16.7</figcaption></figure></div>
-  <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Полная карта Alt+M"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Полная карта Alt+M" width="1120" height="630"><figcaption>Независимая полная карта Alt+M · DirectTerrain 144 Гц и умный режим окон Windows</figcaption></figure></div>
-  <div class="lightbox" id="shot-v13-hotkeys" role="dialog" aria-label="Справочник клавиш F1"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="Справочник клавиш F1" width="1120" height="630"><figcaption>Справочник горячих клавиш F1 · 9 языков (1125 ключей)</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-squad" role="dialog" aria-label="Командный центр отряда Live"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-squad-live.svg" alt="Командный центр отряда Live" width="1120" height="630"><figcaption>Командный центр отряда Live · Discord, Telegram и 60 FPS радар</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Полная карта Alt+M"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Полная карта Alt+M" width="1120" height="630"><figcaption>Независимая полная карта Alt+M · Плавность 144 Гц и умный режим окон Windows</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-hotkeys" role="dialog" aria-label="Справочник клавиш F1"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="Справочник клавиш F1" width="1120" height="630"><figcaption>Справочник горячих клавиш F1 · 9 языков</figcaption></figure></div>
   <div class="lightbox" id="shot-v13-sharehub" role="dialog" aria-label="ShareHub"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-sharehub.svg" alt="ShareHub" width="1120" height="630"><figcaption>ShareHub · Discord, Telegram, WhatsApp и экспорт тактических PNG-карточек</figcaption></figure></div>
 </body>
 </html>

@@ -10,9 +10,8 @@
 
 [![Версия](https://img.shields.io/badge/версия-v0.0.13-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Платформа](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app)
-[![Языки](https://img.shields.io/badge/языки-9%20языков%20·%201125%20ключей-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
-[![Relay](https://img.shields.io/badge/Aegis%20Relay-v16.7-6366f1?style=flat-square)](infra/relay/README.md)
-[![Безопасность](https://img.shields.io/badge/Enterprise%20Gates-136%20PASS-22c55e?style=flat-square)](https://minimap.zilore.app/#security)
+[![Языки](https://img.shields.io/badge/языки-9%20языков-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
+[![Безопасность](https://img.shields.io/badge/100%25-EAC--Safe-22c55e?style=flat-square)](https://minimap.zilore.app/#security)
 [![Сайт](https://img.shields.io/badge/сайт-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app)
 
 > 🎄 **С Наступающим Новым Годом 2027!** · **Русский** | [English](README_EN.md) | [Официальный сайт](https://minimap.zilore.app) | [Руководство пользователя](https://minimap.zilore.app/guide/) | [Приглашения отряда (/squad/)](https://minimap.zilore.app/squad/) | [Discord-сообщество](https://discord.gg/xbWXKahvS)
@@ -100,11 +99,11 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.13 (Winter Edition · 2026-12-12)
-- **Умный режим поверх окон Windows:** в режиме «Только поверх игры (SCUM)» мини-карта, Настройки, Отряд, мастер и редакторы больше не перекрывают рабочий стол без запущенного SCUM и не залипают после `Alt+Tab`.
-- **Отряд, Discord, Telegram и `/squad/`:** устранена ошибка создания комнат на Relay, обновлён Zero-JS портал [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/) с карточками OpenGraph для Discord и Telegram, ссылки `zilore://` и прямой P2P / LAN.
-- **Zilore Aegis Relay v16.7 & Swiss Exit v16.7:** строго типизированный WAL-воркер (0 `eval`), асинхронная очередь AmneziaWG 3.1 (0 `execFileSync`), декомпозиция модулей и 20-пунктовый аудит швейцарского выхода.
-- **9 языков и архитектура:** 100% 9-язычный справочник клавиш `F1` (**1125 ключей × 9 языков**), 397 prod-модулей C# ≤ 700 LOC и **136 защитных гейтов**.
+### ZiloreMiniMap v0.0.13 (Зимнее обновление · 2026-12-12)
+- **Умный режим поверх окон Windows:** в режиме «Только поверх игры (SCUM)» мини-карта, Настройки, Отряд, мастер настройки и редакторы больше не перекрывают рабочий стол без запущенного SCUM и не залипают после `Alt+Tab`.
+- **Отряд, Discord и Telegram (`/squad/`):** исправлено создание и удаление комнат отряда с автоматической очисткой зависших записей, обновлён портал приглашений [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/) с карточками для Discord и Telegram, быстрый вход по ссылкам и прямой режим P2P / LAN.
+- **Полная карта 144 Гц и маршруты:** независимая полная карта `Alt+M` со свободным курсором, до 32 точек маршрута с безопасной очисткой `X` и отменой `Ctrl+Z`, а также ShareHub для отправки тактических PNG-карточек.
+- **9 языков интерфейса:** справочник горячих клавиш `F1` и все основные окна полностью переведены на 9 языков.
 <!-- RELEASE_NOTES_END -->
 
 ---
@@ -141,15 +140,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## Серверная инфраструктура · Zilore Aegis Relay v16.7 (`infra/relay/`)
-
-- **Единый автоустановщик (`setup-zilore-all.sh`):** развёртывание по домену (`relay.zilore.app:443`) с автоматическим ECDSA-сертификатом **Let's Encrypt**, DoH/DoT/DoQ/DoH3, постквантовым TLS 1.3 (`X25519MLKEM768`) и **50-пунктовым аудитом**.
-- **AmneziaWG 3.1 + Выборочная маршрутизация:** управление ключами, встроенные SVG QR-коды, квоты ГБ/TTL и мастер роутеров (**Keenetic / OpenWrt / MikroTik v7**) в **Windows 11 Fluent WebUI (RU / EN)**; выборочный режим для AI-сервисов и игр (Brawl Stars и др.) с прямым обходом RU/BY.
-- **Многослойная защита и HA:** eBPF/XDP dropper, ядерный Honeypot 4h автобан, базы ботнетов Spamhaus/FireHOL/CINS, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook алерты и Multi-Node HA-кластер (`AES-256-GCM`).
-- **Документация сервера:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
 
 ---
 

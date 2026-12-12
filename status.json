@@ -4,8 +4,8 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.13",
-  "patch": "v0.0.13-GA-r6",
-  "generatedUtc": "2026-12-12T11:30:00Z",
+  "patch": "v0.0.13-GA-r7",
+  "generatedUtc": "2026-12-12T11:45:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,
@@ -35,9 +35,6 @@
     "languages": 9,
     "keysPerLanguage": 1125
   },
-  "relayVersion": "16.7",
-  "swissExitVersion": "16.7",
   "winterEdition": true,
-  "defensiveGates": 136,
   "newYear2027": true
 }

@@ -10,9 +10,8 @@
 
 [![Version](https://img.shields.io/badge/version-v0.0.13-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
-[![Languages](https://img.shields.io/badge/languages-9%20languages%20·%201125%20keys-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
-[![Relay](https://img.shields.io/badge/Aegis%20Relay-v16.7-6366f1?style=flat-square)](infra/relay/README.md)
-[![Security](https://img.shields.io/badge/Enterprise%20Gates-136%20PASS-22c55e?style=flat-square)](https://minimap.zilore.app/en/#security)
+[![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
+[![Safety](https://img.shields.io/badge/100%25-EAC--Safe-22c55e?style=flat-square)](https://minimap.zilore.app/en/#security)
 [![Website](https://img.shields.io/badge/website-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app/en/)
 
 > 🎄 **Happy New Year 2027!** · [Русский](README.md) | **English** | [Official Website](https://minimap.zilore.app/en/) | [User Guide](https://minimap.zilore.app/en/guide/) | [Squad Invite Portal (/squad/)](https://minimap.zilore.app/squad/) | [Discord Community](https://discord.gg/xbWXKahvS)
@@ -101,10 +100,10 @@ Actual **ZiloreMiniMap v0.0.13** screenshots (Windows 11 Fluent UI, 9 languages)
 
 <!-- RELEASE_NOTES_START -->
 ### ZiloreMiniMap v0.0.13 (Winter Edition · 2026-12-12)
-- **Smart Windows Overlay Behavior:** in Game-Only mode, the minimap, Settings, Squad Command Center, onboarding wizard, and placement editors stay normal desktop windows when SCUM is not running and never stick on top after `Alt+Tab`.
-- **Squad Invites for Discord & Telegram (`/squad/`):** fixed room creation on self-hosted Relay, upgraded the zero-JS invite portal [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/) with rich OpenGraph cards for Discord & Telegram, `zilore://` deep-links, and Direct P2P / LAN.
-- **Zilore Aegis Relay v16.7 & Swiss Exit v16.7:** strictly typed WAL worker (zero `eval`), non-blocking AmneziaWG 3.1 command queue (zero `execFileSync`), modular TS decomposition, and 20-point Swiss Exit audit.
-- **9 Languages & Architecture:** 100% 9-language `F1` Hotkeys Guide (**1125 keys × 9 languages**), 397 prod C# files ≤ 700 LOC, and **136 defensive gates**.
+- **Smart Windows Overlay Behavior:** in Game-Only mode, the minimap, Settings, Squad Command Center, setup wizard, and placement editors stay normal desktop windows when SCUM is not running and never stick on top after `Alt+Tab`.
+- **Squad Invites for Discord & Telegram (`/squad/`):** fixed room creation and deletion with automatic cleanup of stale rooms, upgraded the invite page [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/) with rich cards for Discord & Telegram, instant join links, and Direct P2P / LAN.
+- **144 Hz Full Map & Routing:** independent `Alt+M` full map with free cursor control, 32-stop Route Manager with safe `X` clear and `Ctrl+Z` undo, and ShareHub for tactical PNG cards.
+- **9 Full Languages:** the `F1` Hotkeys Guide and all main windows are fully translated into 9 languages.
 <!-- RELEASE_NOTES_END -->
 
 ---
@@ -129,15 +128,6 @@ Actual **ZiloreMiniMap v0.0.13** screenshots (Windows 11 Fluent UI, 9 languages)
     </td>
   </tr>
 </table>
-
----
-
-## Server Infrastructure · Zilore Aegis Relay v16.7 (`infra/relay/`)
-
-- **One-Shot Domain Installer (`setup-zilore-all.sh`):** deploys on `relay.zilore.app:443` with automatic **Let's Encrypt** ECDSA SSL, DoH/DoT/DoQ/DoH3, Post-Quantum TLS 1.3 (`X25519MLKEM768`), and a **50-point security audit**.
-- **AmneziaWG 3.1 + Selective Routing:** full Windows 11 Fluent WebUI (EN / RU) key manager with built-in SVG QR codes, per-key GB/TTL quotas, Home Router Wizard (**Keenetic / OpenWrt / MikroTik v7**), and selective AI + Games routing with direct local ISP bypass.
-- **Defense-in-Depth & HA:** eBPF/XDP pre-stack dropper, kernel honeypot 4h auto-ban, Spamhaus/FireHOL/CINS threat feeds, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook watchdog alerts, and AES-256-GCM Multi-Node HA cluster.
-- **Server Docs:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
 
 ---
 

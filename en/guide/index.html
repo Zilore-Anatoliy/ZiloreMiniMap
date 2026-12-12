@@ -268,8 +268,8 @@
           <h3>Direct P2P / LAN, Custom Relay &amp; 3-Mode Connectivity Tester</h3>
           <ol>
             <li>By default Squad runs strictly in <strong>Direct P2P / LAN</strong> mode (zero hardcoded third-party Relay IPs). If you host your own Relay server, enter its IP/domain under <strong>Settings → Squad</strong>.</li>
-            <li><strong>3-Mode Reachability Tester:</strong> test <strong>LAN IP</strong> (Ethernet/Wi-Fi/VPN, TCP bind/listen, Windows Firewall), <strong>External ISP IP</strong> (WAN IP, Public vs CGNAT vs Double-NAT, UPnP/NAT-PMP), or <strong>any Custom IP / Domain + Port</strong> (<code>DNS → TCP → TLS</code>).</li>
-            <li><strong>Squad Diagnostic Logging:</strong> every connection stage (<code>Host</code>, <code>DNS</code>, <code>TCP</code>, <code>TLS</code>, <code>NAT</code>, <code>Firewall</code>) with actionable error hints is logged under <strong>Settings → Logs &amp; Diagnostics</strong> (<em>Squad / Net</em> filter) and <code>logs\squad-network.log</code>.</li>
+            <li><strong>3-Mode Reachability Tester:</strong> test <strong>LAN IP</strong> (Ethernet/Wi-Fi/VPN, TCP bind/listen, Windows Firewall), <strong>External ISP IP</strong> (WAN IP, Public vs CGNAT vs Double-NAT, UPnP/NAT-PMP), or <strong>any Custom IP / Domain + Port</strong> (<code>network → TCP → TLS</code>).</li>
+            <li><strong>Squad Diagnostic Logging:</strong> every connection stage (every connection and reachability step <code>NAT</code>, <code>Firewall</code>) with actionable error hints is logged under <strong>Settings → Logs &amp; Diagnostics</strong> (<em>Squad / Net</em> filter) and <code>logs\squad-network.log</code>.</li>
           </ol>
           <h3>Squad Features</h3>
           <ul>
@@ -334,7 +334,7 @@
             <figcaption>Windows 11 Settings (4 live themes, GPU, auto-launch, ZIP backup) and Admin Player Profile window</figcaption>
           </figure>
           <h3>Settings Studio v3 (GPU WindowChrome · SmoothScrollEngine) &amp; Modular TacticalSidebar</h3>
-          <p>The Settings window runs on native Windows 11 D3D11 rendering with smooth 60–144 Hz scrolling and Segoe UI Variable ClearType typography. The current <strong>v0.0.13</strong> release includes 9 full UI languages (<strong>1125 keys</strong>), a 3-day (72h) trial, smart Windows overlay behavior (never covers desktop apps when SCUM is not running), Live Squad Command Center with <a href="/squad/">/squad/</a> invite cards for Discord &amp; Telegram, <code>zilore://</code> deep-links, Direct P2P/LAN, self-hosted <strong>Zilore Aegis Relay v16.7</strong> (AmneziaWG 3.1, DoH/DoT/DoQ/DoH3, Swiss Exit v16.7), ShareHub, Piper VITS neural voice, and 135 defensive security gates.</p>
+          <p>The Settings window features modern Windows 11 styling with smooth 60–144 Hz scrolling and crisp system typography. The current <strong>v0.0.13</strong> release includes 9 full UI languages, a 3-day (72h) trial, smart Windows overlay behavior (never covers desktop apps when SCUM is not running), Live Squad Command Center with <a href="/squad/">/squad/</a> invite cards for Discord &amp; Telegram, Direct P2P / LAN mode, ShareHub, and built-in neural voice navigation.</p>
           <h3>Windows 11 Appearance &amp; Themes</h3>
           <ul>
             <li><strong>4 Instant Live Themes (Key <kbd>T</kbd>):</strong> System (matches Windows), Dark, pure black OLED, and Light — zero restarts required.</li>

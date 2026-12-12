@@ -8,24 +8,24 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#38bdf8">
   <title>ZiloreMiniMap — Squad Invite · Приглашение в отряд SCUM</title>
-  <meta name="description" content="Приглашение в защищённый отряд ZiloreMiniMap v0.0.13 для SCUM. TLS 1.3 + E2E AES-256, 60 FPS радар, мгновенный вход из Discord и Telegram.">
+  <meta name="description" content="Приглашение в защищённый отряд ZiloreMiniMap v0.0.13 для SCUM. Сквозное шифрование, 60 FPS радар, мгновенный вход из Discord и Telegram.">
   <link rel="canonical" href="https://minimap.zilore.app/squad/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZiloreMiniMap">
   <meta property="og:title" content="ZiloreMiniMap v0.0.13 — Приглашение в отряд SCUM (Squad Invite)">
-  <meta property="og:description" content="Нажмите, чтобы присоединиться к отряду в ZiloreMiniMap: 60 FPS радар, общие метки, TLS 1.3 + E2E AES-256. Работает с Discord, Telegram и прямым P2P.">
+  <meta property="og:description" content="Нажмите, чтобы присоединиться к отряду в ZiloreMiniMap: 60 FPS радар, общие метки и сквозное шифрование. Работает с Discord, Telegram и прямым P2P.">
   <meta property="og:url" content="https://minimap.zilore.app/squad/">
   <meta property="og:image" content="https://minimap.zilore.app/img/og-squad.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ZiloreMiniMap v0.0.13 Squad Invite — TLS 1.3 E2E AES-256 60 FPS Radar">
+  <meta property="og:image:alt" content="ZiloreMiniMap v0.0.13 Squad Invite — Encrypted 60 FPS Radar">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ZiloreMiniMap v0.0.13 — Squad Invite · Приглашение в отряд">
-  <meta name="twitter:description" content="Encrypted SCUM Squad Invite (TLS 1.3 + E2E AES-256 · 60 FPS Radar). Copy this link into ZiloreMiniMap from Discord or Telegram.">
+  <meta name="twitter:description" content="Encrypted SCUM Squad Invite (60 FPS Radar &amp; Shared Waypoints). Copy this link into ZiloreMiniMap from Discord or Telegram.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-squad.png">
   <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
@@ -69,11 +69,11 @@
       <p class="sq-ru">Эта ссылка содержит зашифрованный ключ комнаты отряда в хэше <code>#join=...</code>. Ключ никогда не отправляется на веб-сервер — скопируйте адрес этой страницы (или сообщение из Discord / Telegram) и вставьте в <strong>ZiloreMiniMap → Отряд</strong>.</p>
       <p class="sq-en">This link carries your encrypted squad room key inside the local <code>#join=...</code> fragment. The key never leaves your browser — copy this page URL (or the Discord / Telegram message) and paste it into <strong>ZiloreMiniMap → Squad</strong>.</p>
       <div class="squad-meta-pills">
-        <span class="squad-pill">TLS 1.3 + E2E AES-256</span>
+        <span class="squad-pill">Сквозное шифрование</span>
         <span class="squad-pill">60 FPS Live Radar</span>
         <span class="squad-pill">Discord &amp; Telegram</span>
         <span class="squad-pill">zilore:// Deep-Link</span>
-        <span class="squad-pill">Relay v16.7 / Direct P2P</span>
+        <span class="squad-pill">Direct P2P &amp; Свой сервер</span>
       </div>
       <div class="squad-cta-row">
         <a class="btn btn-primary" href="/#download"><span class="sq-ru">Скачать ZiloreMiniMap v0.0.13</span><span class="sq-en">Download ZiloreMiniMap v0.0.13</span></a>
@@ -106,22 +106,22 @@
           <li>В Telegram Desktop или мобильном приложении зажмите сообщение с приглашением и выберите <strong>«Копировать ссылку»</strong> или скопируйте весь текст сообщения.</li>
           <li>В <strong>ZiloreMiniMap → Отряд</strong> нажмите <strong>«Вставить»</strong> — лишний текст из Telegram отфильтруется автоматически.</li>
           <li>Для игры без внешнего Relay-сервера используйте кнопку <strong>«Прямой P2P / Настройки сети»</strong> (поддерживается локальная сеть LAN и прямое подключение между игроками).</li>
-          <li>Для стабильной игры через свой сервер поддерживается <strong>Zilore Aegis Relay v16.7</strong> (TLS 1.3 + Anti-DPI).</li>
+          <li>При желании можно подключить собственный сервер отряда в разделе «Настройки → Отряд».</li>
         </ol>
         <ol class="sq-en">
           <li>In Telegram Desktop or mobile, copy the invite link or the full invite message sent by your squad leader.</li>
           <li>In <strong>ZiloreMiniMap → Squad</strong> click <strong>Paste</strong> — surrounding chat text from Telegram is automatically stripped.</li>
           <li>To play without any Relay server, click <strong>Direct P2P / Network Settings</strong> for encrypted peer-to-peer or LAN auto-discovery.</li>
-          <li>For dedicated self-hosted sessions, <strong>Zilore Aegis Relay v16.7</strong> provides TLS 1.3 + Anti-DPI stealth transport.</li>
+          <li>For dedicated sessions, you can optionally connect your own squad server under Settings → Squad.</li>
         </ol>
       </article>
     </section>
 
     <section class="squad-security-box" aria-label="Zero-Knowledge Privacy">
-      <strong class="sq-ru">🛡 Нулевое разглашение (Zero-JS &amp; Zero-Knowledge):</strong>
-      <strong class="sq-en">🛡 Zero-Knowledge Privacy (Zero-JS):</strong>
-      <span class="sq-ru"> Эта страница работает при политике <code>script-src 'none'</code> и <code>Referrer-Policy: no-referrer</code> — на ней нет скриптов, трекеров и аналитики. Фрагмент <code>#join=...</code> по стандарту RFC 3986 никогда не передаётся на сервер и остаётся только на вашем устройстве.</span>
-      <span class="sq-en"> This page enforces <code>script-src 'none'</code> and <code>Referrer-Policy: no-referrer</code> — zero JavaScript, zero trackers, zero analytics. Per RFC 3986, the <code>#join=...</code> fragment is never sent to any web server and stays strictly on your device.</span>
+      <strong class="sq-ru">🛡 Приватность и безопасность:</strong>
+      <strong class="sq-en">🛡 Privacy &amp; Security:</strong>
+      <span class="sq-ru"> На этой странице полностью отсутствуют скрипты, трекеры и аналитика. Ключ приглашения в адресе <code>#join=...</code> никогда не передаётся на сервер и остаётся только на вашем устройстве.</span>
+      <span class="sq-en"> This page contains zero scripts, zero trackers, and zero analytics. Your <code>#join=...</code> invite key is never sent to any web server and stays strictly on your device.</span>
     </section>
   </main>
 </body>
