@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="ZiloreMiniMap v0.0.15 — С Наступающим Новым Годом 2027!">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="ZiloreMiniMap v0.0.16 — С Наступающим Новым Годом 2027!">
   <defs>
     <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eff8ff"/><stop offset="100%" stop-color="#dbeafe"/></linearGradient>
     <linearGradient id="treeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#065f46"/></linearGradient>
@@ -17,8 +17,8 @@
   <!-- Left Hero Content -->
   <g font-family="Segoe UI,system-ui,-apple-system,sans-serif">
     <rect x="48" y="54" width="445" height="30" rx="15" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.45"/>
-    <text x="66" y="74" font-size="13" font-weight="800" letter-spacing="0.6" fill="#0369a1">❄ ЗИМА 2026–2027 · НОВОГОДНЕЕ ОБНОВЛЕНИЕ v0.0.15</text>
-    <text x="48" y="144" font-size="52" font-weight="800" fill="#0f172a">ZiloreMiniMap v0.0.15</text>
+    <text x="66" y="74" font-size="13" font-weight="800" letter-spacing="0.6" fill="#0369a1">❄ ЗИМА 2026–2027 · НОВОГОДНЕЕ ОБНОВЛЕНИЕ v0.0.16</text>
+    <text x="48" y="144" font-size="52" font-weight="800" fill="#0f172a">ZiloreMiniMap v0.0.16</text>
     <text x="48" y="182" font-size="22" font-weight="600" fill="#475569">Тактическая миникарта, навигатор и отряд для SCUM</text>
     <!-- 4 Feature Pills -->
     <rect x="48" y="206" width="218" height="34" rx="10" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.4"/>

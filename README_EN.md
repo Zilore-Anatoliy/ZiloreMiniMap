@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
-  <img alt="ZiloreMiniMap v0.0.15 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.16 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
 </picture>
 
 <br>
 
-### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.15 (Winter Edition)
+### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.16 (Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.15.svg" alt="Version v0.0.15"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.16.svg" alt="Version v0.0.16"></a>
   <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="website/img/badges/badge-9-languages.svg" alt="9 Languages">
   <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/en/"><strong>Official Website</strong></a> ·
   <a href="https://minimap.zilore.app/squad/"><strong>Squad Portal /squad/</strong></a> ·
   <a href="https://minimap.zilore.app/en/guide/"><strong>User Guide</strong></a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.15</strong></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.16</strong></a>
 </p>
 
 </div>
@@ -39,17 +39,16 @@
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.15 (Winter Edition · 2026-12-12)
-- **1-Click Death Marker Clear on `Alt+M`:** a visible **«Deaths (N)»** pill with live counter on the full map dock, sidebar, right-click menu, and Settings — clear old death markers in 1 click while new ones keep accumulating.
-- **Selective Marker Cleanup & Auto-Expiry:** checklist dialog to delete death markers, custom pins, zones, routes, or vehicles individually, plus auto-expiry limits by count (`3 / 5 / 10`) or age (`2 / 6 / 24 h`).
-- **Embedded 3-Field Squad Wizard inside `Alt+M`:** click **«Squad»** on the map dock — enter callsign, paste a Discord/Telegram invite link, pick server (or leave blank for Direct P2P), and connect.
-- **Zero-UAC Auto-Launch with SCUM:** works smoothly on clean Windows 10/11 without administrator rights or UAC prompts.
-- **Anti-Slash Chat Guard, Accurate Watch & `!info`:** prevents stray `/` in chat or chest rename boxes, adds 2-frame watch confirmation with unobstructed capture, upgrades `!info` vehicles, adds true Game-Only HUD hiding over Start/Explorer, and widens the target card.
+### ZiloreMiniMap v0.0.16 (Winter Edition · 2026-12-12)
+- **Performance & SSD Optimization:** tripled the road route cache, eliminated per-frame squad route GC churn at 60–144 Hz, and reduced background diagnostic disk writes by over 95%.
+- **Rock-Solid Windows 11 Always-On-Top:** fixed `Alt+M` full map dropping behind SCUM when clicked in Game-Only mode, added Smart-mode HUD auto-hide over fullscreen apps, and expanded Start, Widgets & UAC yield.
+- **Accurate SCUM Watch & Vehicle Display:** prevents cross-session clock speed drift and false `01:00` battery misreads; your vehicle edge arrows now display independently of Squad HUD settings with custom names and clean restart state.
+- **Routing, Navigation & GPS:** border-safe route stop clamping, live ETA refresh on transport profile switches, automatic GPS self-recovery, plus the 3-field `Alt+M` squad wizard, 1-click death cleanup, and Zero-UAC auto-launch.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## What's New in v0.0.15 (Visual Highlights)
+## What's New in v0.0.16 (Visual Highlights)
 
 | Embedded 3-Field Squad Wizard (`Alt+M`) | 1-Click Death Clear & Selective Cleanup |
 | :---: | :---: |

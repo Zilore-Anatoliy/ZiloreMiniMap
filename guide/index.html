@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru" data-version="v0.0.15" data-build="22015" data-release-date="2026-12-12">
+<html lang="ru" data-version="v0.0.16" data-build="22016" data-release-date="2026-12-12">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/guide/">
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/guide/">
 
-  <link rel="preload" href="/css/style.css?v=0015r4" as="style">
+  <link rel="preload" href="/css/style.css?v=0016r1" as="style">
   <link rel="icon" href="/favicon.ico?v=0010r49" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -41,7 +41,7 @@
   <meta name="twitter:description" content="Подробное иллюстрированное руководство по ZiloreMiniMap для SCUM: установка, HUD, маршруты, авиация, радар отряда, часы сервера, зоны, настройки и клавиши.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
 
-  <link rel="stylesheet" href="/css/style.css?v=0015r4">
+  <link rel="stylesheet" href="/css/style.css?v=0016r1">
 </head>
 <body itemscope itemtype="https://schema.org/TechArticle">
   <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
@@ -56,7 +56,7 @@
   <aside class="ny-popup" role="status" aria-live="polite" aria-label="Поздравление с Новым Годом 2027">
     <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Новогодняя ёлка 2027" width="54" height="66" decoding="async">
     <div class="ny-popup-body">
-      <span class="ny-popup-badge">❄ Зима 2026–2027 · v0.0.15</span>
+      <span class="ny-popup-badge">❄ Зима 2026–2027 · v0.0.16</span>
       <p class="ny-popup-title">С Наступающим Новым Годом 2027!</p>
       <p class="ny-popup-sub">Желаем стабильных 144 FPS, чистого пинга и побед вашему отряду в SCUM!</p>
     </div>
@@ -79,7 +79,7 @@
           <img class="brand-icon" src="/img/icon-night.png" alt="ZiloreMiniMap" width="34" height="34" decoding="async">
         </picture>
         <span>ZiloreMiniMap</span>
-        <span class="version-tag">v0.0.15</span>
+        <span class="version-tag">v0.0.16</span>
       </a>
 
       <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Menu">
@@ -107,7 +107,7 @@
             <span class="is-active" aria-current="page">RU</span>
             <a href="/en/guide/" hreflang="en" lang="en">EN</a>
           </div>
-          <a class="btn btn-primary btn-sm" href="/#download">Скачать v0.0.15</a>
+          <a class="btn btn-primary btn-sm" href="/#download">Скачать v0.0.16</a>
         </div>
       </nav>
     </div>
@@ -126,7 +126,7 @@
   <main id="main">
     <section class="guide-hero" id="top">
       <div class="container">
-        <span class="section-eyebrow">Полная документация · v0.0.15</span>
+        <span class="section-eyebrow">Полная документация · v0.0.16</span>
         <h1 class="hero-title">Руководство пользователя <span class="text-gradient">ZiloreMiniMap</span></h1>
         <p class="hero-lead">Понятная пошаговая инструкция со схемами экранов: от первой настройки SCUM за 30 секунд до многоточечных маршрутов, командного радара отряда, авиации и резервного копирования.</p>
         <div class="callout-tip"><strong>Совет:</strong> эта же документация с мгновенным поиском встроена прямо внутрь ZiloreMiniMap — открывается из меню трея (<strong>Руководство пользователя</strong>), в <strong>Настройки → Общие</strong> или клавишами <kbd>Shift+F1</kbd> на карте.</div>
@@ -162,8 +162,8 @@
           </figure>
           <h3>Выбор варианта загрузки</h3>
           <ul>
-            <li><strong>Установщик Windows (<code>ZiloreMiniMap-Setup-v0.0.15.exe</code>) — рекомендуется.</strong> Устанавливается в профиль пользователя без прав администратора, создаёт ярлыки, при обновлении автоматически сохраняет все ваши метки, маршруты, зоны и настройки.</li>
-            <li><strong>Портативная версия (<code>ZiloreMiniMap-Portable-v0.0.15.zip</code>).</strong> Не требует установки: распакуйте весь архив в любую папку (рядом должна остаться папка <code>assets</code>) и запустите <code>ZiloreMiniMap.exe</code>.</li>
+            <li><strong>Установщик Windows (<code>ZiloreMiniMap-Setup-v0.0.16.exe</code>) — рекомендуется.</strong> Устанавливается в профиль пользователя без прав администратора, создаёт ярлыки, при обновлении автоматически сохраняет все ваши метки, маршруты, зоны и настройки.</li>
+            <li><strong>Портативная версия (<code>ZiloreMiniMap-Portable-v0.0.16.zip</code>).</strong> Не требует установки: распакуйте весь архив в любую папку (рядом должна остаться папка <code>assets</code>) и запустите <code>ZiloreMiniMap.exe</code>.</li>
             <li><strong>Установка через <code>winget</code>:</strong> откройте Терминал Windows или PowerShell и выполните <code>winget install Zilore.ZiloreMiniMap</code>.</li>
           </ul>
           <h3>Лицензионное соглашение (EULA)</h3>
@@ -334,7 +334,7 @@
             <figcaption>Настройки Windows 11 (4 живые темы, GPU, автозапуск, бэкап) и окно профиля игрока для админов</figcaption>
           </figure>
           <h3>Студия настроек v3 (GPU WindowChrome · SmoothScrollEngine) и новое правое меню TacticalSidebar</h3>
-          <p>Окно настроек выполнено в стиле Windows 11 с плавным скроллом 60–144 Гц и чёткими системными шрифтами. В актуальной версии <strong>v0.0.15</strong> доступны 9 языков интерфейса, пробный период 3 дня (72 часа), умный режим поверх окон Windows (мини-карта и Настройки не перекрывают рабочий стол без запущенного SCUM), Командный центр отряда Live с удобными приглашениями через <a href="/squad/">/squad/</a> для Discord и Telegram, прямой режим P2P / LAN, ShareHub и встроенный нейроголос.</p>
+          <p>Окно настроек выполнено в стиле Windows 11 с плавным скроллом 60–144 Гц и чёткими системными шрифтами. В актуальной версии <strong>v0.0.16</strong> доступны 9 языков интерфейса, пробный период 3 дня (72 часа), умный режим поверх окон Windows (мини-карта и Настройки не перекрывают рабочий стол без запущенного SCUM), Командный центр отряда Live с удобными приглашениями через <a href="/squad/">/squad/</a> для Discord и Telegram, прямой режим P2P / LAN, ShareHub и встроенный нейроголос.</p>
           <h3>Внешний вид и темы Windows 11</h3>
           <ul>
             <li><strong>4 темы без перезапуска (клавиша <kbd>T</kbd>):</strong> Системная (синхронизируется с Windows), Тёмная, чистая чёрная OLED и Светлая.</li>
@@ -396,7 +396,7 @@
             <tr><td><kbd>Ctrl+Shift+C</kbd></td><td>скопировать код обмена маршрутом <code>ZLR-ROUTE2</code></td></tr>
             <tr><td><kbd>Ctrl+Shift+1</kbd> … <kbd>Ctrl+Shift+5</kbd></td><td>мгновенно переключить быстрый слот профиля карты (1–5)</td></tr>
               </tbody></table></div>
-          <h3 id="v15-tools">Новые инструменты v0.0.15: очистка меток, 3-полевой мастер отряда и автостарт</h3>
+          <h3 id="v15-tools">Новые инструменты v0.0.16: очистка меток, 3-полевой мастер отряда и автостарт</h3>
           <ul>
             <li><strong>Очистка меток смерти в 1 клик:</strong> откройте полную карту <kbd>Alt+M</kbd> и нажмите кнопку <strong>«Смерти (N)»</strong> на нижней панели (также доступно в шапке боковой панели, по правому клику на карте и в <em>Настройки → Инструменты</em>). Старые метки сразу удаляются, а новые продолжают копиться.</li>
             <li><strong>Выборочная очистка по пунктам и автоочистка:</strong> нажмите иконку корзины <strong>«Очистка»</strong> на панели <kbd>Alt+M</kbd>, чтобы галочками удалить отдельно метки смерти, свои точки, зоны, маршруты или транспорт, а также задать лимит хранения меток смерти (3 / 5 / 10) и срок давности (2 / 6 / 24 ч).</li>

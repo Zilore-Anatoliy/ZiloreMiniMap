@@ -3,9 +3,9 @@
   "service": "ZiloreMiniMap",
   "domain": "minimap.zilore.app",
   "status": "operational",
-  "version": "0.0.15",
-  "patch": "v0.0.15-GA-r4",
-  "generatedUtc": "2026-12-12T17:45:00Z",
+  "version": "0.0.16",
+  "patch": "v0.0.16-GA-r1",
+  "generatedUtc": "2026-12-12T17:58:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,

@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-ru-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-ru-light.svg">
-  <img alt="ZiloreMiniMap v0.0.15 — С Наступающим Новым Годом 2027!" src="website/img/winter-banner-ru-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.16 — С Наступающим Новым Годом 2027!" src="website/img/winter-banner-ru-dark.svg" width="100%">
 </picture>
 
 <br>
 
-### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.15 (Winter Edition)
+### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.16 (Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.15.svg" alt="Версия v0.0.15"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.16.svg" alt="Версия v0.0.16"></a>
   <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="website/img/badges/badge-9-languages.svg" alt="9 языков">
   <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/"><strong>Официальный сайт</strong></a> ·
   <a href="https://minimap.zilore.app/squad/"><strong>Портал отряда /squad/</strong></a> ·
   <a href="https://minimap.zilore.app/guide/"><strong>Руководство</strong></a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Скачать v0.0.15</strong></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Скачать v0.0.16</strong></a>
 </p>
 
 </div>
@@ -39,17 +39,16 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.15 (Зимнее обновление · 2026-12-12)
-- **Очистка меток смерти в 1 клик прямо на карте `Alt+M`:** заметная кнопка **«Смерти (N)»** с живым счётчиком на нижней панели карты, в боковом меню, по правому клику (ПКМ) и в Настройках — старые метки уходят одним кликом, новые продолжают копиться.
-- **Выборочная очистка меток по пунктам и автоочистка:** чекбоксы для отдельного удаления меток смерти, своих точек, зон, маршрутов или транспорта + автоудаление старых меток смерти по лимиту (`3 / 5 / 10`) или возрасту (`2 / 6 / 24 ч`).
-- **Встроенный 3-полевой мастер отряда в `Alt+M`:** кнопка **«Отряд»** открывает компактную панель поверх карты — позывной, ссылка/код из Discord или Telegram («Вставить»), сервер (или пусто для Direct P2P) и кнопка «Подключиться».
-- **Автостарт с игрой без прав администратора:** работает на чистой Windows 10/11 без ошибок доступа и без запросов UAC.
-- **Защита чата от `/`, точные часы и `!инфо`:** усилена защита чата и переименования объектов от `/`, добавлено 2-кадровое считывание часов SCUM со скрытием перекрывающих окон, улучшен парсинг `!инфо`, честное скрытие HUD над «Пуск»/«Проводником» и расширенная карточка цели.
+### ZiloreMiniMap v0.0.16 (Зимнее обновление · 2026-12-12)
+- **Оптимизация быстродействия и SSD:** утроен кэш дорожных маршрутов, убраны лишние пересчёты чужих маршрутов на каждом кадре 60–144 Гц, а фоновая запись диагностики на диск сокращена более чем на 95%.
+- **Надёжная работа поверх окон Windows 11:** исправлено падение полной карты `Alt+M` под SCUM при клике в режиме «Только SCUM», добавлено автоскрытие HUD поверх полноэкранных приложений в режиме «Умный» и расширена защита «Пуск», виджетов и UAC.
+- **Точные часы SCUM и отображение транспорта:** защита калибровки часов от дрейфа между сессиями и ложных `01:00`; стрелки вашего транспорта видны независимо от настроек отряда, отображают ваши названия и сбрасывают зависший `[Live]` при перезапуске.
+- **Маршруты, навигация и GPS:** безопасная постановка точек у края карты, пересчёт ETA при смене профиля транспорта, автовосстановление GPS из зависшей паузы, 3-полевой мастер отряда в `Alt+M`, 1-клик «Смерти (N)» и автостарт без UAC.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## Новые возможности v0.0.15 (визуальный обзор)
+## Новые возможности v0.0.16 (визуальный обзор)
 
 | Встроенный 3-полевой мастер отряда (`Alt+M`) | Очистка меток смерти в 1 клик и по пунктам |
 | :---: | :---: |
