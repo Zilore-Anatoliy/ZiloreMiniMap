@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/guide/">
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/guide/">
 
-  <link rel="preload" href="/css/style.css?v=0015r1" as="style">
+  <link rel="preload" href="/css/style.css?v=0015r4" as="style">
   <link rel="icon" href="/favicon.ico?v=0010r49" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -41,7 +41,7 @@
   <meta name="twitter:description" content="Complete illustrated user guide for ZiloreMiniMap in SCUM: setup, HUD & tactical map, offline routing, aviation, squad radar, server clock, zones, settings & hotkeys.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
 
-  <link rel="stylesheet" href="/css/style.css?v=0015r1">
+  <link rel="stylesheet" href="/css/style.css?v=0015r4">
 </head>
 <body itemscope itemtype="https://schema.org/TechArticle">
   <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
@@ -396,6 +396,13 @@
             <tr><td><kbd>Ctrl+Shift+C</kbd></td><td>copy <code>ZLR-ROUTE2</code> share code</td></tr>
             <tr><td><kbd>Ctrl+Shift+1</kbd> … <kbd>Ctrl+Shift+5</kbd></td><td>instant switch between 5 Quick Map Profile slots</td></tr>
               </tbody></table></div>
+          <h3 id="v15-tools">New in v0.0.15: Marker Cleanup, 3-Field Squad Wizard &amp; Zero-UAC Auto-Launch</h3>
+          <ul>
+            <li><strong>1-Click Death Marker Clear:</strong> press <kbd>Alt+M</kbd> and click <strong>«Deaths (N)»</strong> on the bottom dock (also available in the sidebar header, map right-click menu, and <em>Settings → Tools</em>). Old death markers clear immediately while new ones continue recording.</li>
+            <li><strong>Selective Cleanup &amp; Auto-Expiry:</strong> click the <strong>Cleanup</strong> trash button on the <kbd>Alt+M</kbd> dock to selectively delete death markers, custom pins, zones, routes, or vehicles via checkboxes, and set automatic count (3 / 5 / 10) or age (2 / 6 / 24 h) limits.</li>
+            <li><strong>Embedded 3-Field Squad Wizard in Alt+M:</strong> click <strong>Squad</strong> on the bottom map dock, fill 3 fields (callsign, Discord/Telegram invite link via Paste, and server host or blank for Direct P2P), and click <strong>Connect to Group</strong>.</li>
+            <li><strong>Zero-UAC Auto-Launch with SCUM:</strong> enabling auto-launch in <em>Settings → General</em> works seamlessly on clean Windows 10/11 without administrator privileges.</li>
+          </ul>
           <h3>Quick Troubleshooting</h3>
           <ul>
             <li><strong>Minimap not visible over SCUM:</strong> switch SCUM <em>Settings → Video</em> to <strong>Windowed Fullscreen (Borderless)</strong>.</li>

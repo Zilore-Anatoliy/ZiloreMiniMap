@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630" role="img" aria-label="Zero-UAC Auto-Launch &amp; True Game-Only HUD">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#08101e"/><stop offset="100%" stop-color="#111d34"/></linearGradient>
+    <radialGradient id="pGlow" cx="18%" cy="14%" r="55%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1120" height="630" rx="24" fill="url(#pBg)"/>
+  <rect width="1120" height="630" rx="24" fill="url(#pGlow)"/>
+  <rect x="2" y="2" width="1116" height="626" rx="22" fill="none" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="Segoe UI,system-ui,-apple-system,sans-serif">
+    <rect x="44" y="34" width="230" height="32" rx="16" fill="#fbbf24" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <text x="62" y="55" font-size="13.5" font-weight="800" fill="#e0f2fe">v0.0.15 · WINDOWS 11 POLISH</text>
+    <text x="44" y="114" font-size="36" font-weight="800" fill="#f8fafc">Zero-UAC Auto-Launch &amp; True Game-Only HUD</text>
+    <text x="44" y="148" font-size="18" fill="#94a3b8">Seamless auto-launch on clean Windows 10/11 without admin rights + smart HUD hiding</text>
+    <rect x="44" y="182" width="500" height="378" rx="18" fill="#0d172a" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="72" y="224" font-size="20" font-weight="800" fill="#f8fafc">Auto-Launch with SCUM (Zero-UAC)</text>
+    <rect x="72" y="248" width="444" height="78" rx="14" fill="#15233b" stroke="#10b981" stroke-opacity="0.55"/>
+    <text x="92" y="280" font-size="16" font-weight="800" fill="#6ee7b7">✓ Works on clean Windows 10 / 11</text>
+    <text x="92" y="306" font-size="14" fill="#cbd5e1">Zero «Access Denied» errors without running as Admin.</text>
+    <rect x="72" y="344" width="444" height="78" rx="14" fill="#15233b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="92" y="376" font-size="16" font-weight="800" fill="#7dd3fc">✓ Silent Background Watcher</text>
+    <text x="92" y="402" font-size="14" fill="#cbd5e1">Auto-starts overlay when SCUM launches; zero console flash.</text>
+    <rect x="72" y="440" width="444" height="78" rx="14" fill="#15233b" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="92" y="472" font-size="16" font-weight="800" fill="#fde047">✓ Auto-Healing Portable Path &amp; Clean Uninstall</text>
+    <text x="92" y="498" font-size="14" fill="#cbd5e1">Updates path if moved and cleans up completely on uninstall.</text>
+    <rect x="576" y="182" width="500" height="378" rx="18" fill="#0d172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="604" y="224" font-size="20" font-weight="800" fill="#f8fafc">True «SCUM Only» Overlay Behavior</text>
+    <rect x="604" y="248" width="444" height="128" rx="14" fill="#15233b"/>
+    <text x="624" y="280" font-size="16" font-weight="800" fill="#f8fafc">Start Menu · Explorer · Browser · Discord</text>
+    <text x="624" y="310" font-size="14.5" fill="#94a3b8">Minimap HUD automatically hides the instant you</text>
+    <text x="624" y="334" font-size="14.5" fill="#94a3b8">switch away from SCUM and returns seamlessly.</text>
+    <rect x="604" y="396" width="444" height="122" rx="14" fill="#15233b"/>
+    <text x="624" y="428" font-size="16" font-weight="800" fill="#38bdf8">Independent Alt+M Map Preserved</text>
+    <text x="624" y="458" font-size="14.5" fill="#94a3b8">Brief Alt+Tab or Start Menu check keeps your open</text>
+    <text x="624" y="482" font-size="14.5" fill="#94a3b8">tactical map alive instead of force-closing it.</text>
+    <text x="44" y="596" font-size="14" font-weight="700" fill="#64748b">ZiloreMiniMap v0.0.15 · Windows 10/11 x64 · 100% EAC-Safe</text>
+  </g>
+</svg>

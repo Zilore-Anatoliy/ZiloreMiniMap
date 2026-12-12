@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0015r1" as="style">
+  <link rel="preload" href="/css/style.css?v=0015r4" as="style">
   <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="ZiloreMiniMap tactical minimap overlay for SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0015r1">
+  <link rel="stylesheet" href="/css/style.css?v=0015r4">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -283,76 +283,74 @@
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">Features · v0.0.15</span>
-          <h2 class="section-title">Everything you need to navigate the island</h2>
-          <p class="section-desc">
-            Engineered for responsiveness and visual clarity — zero clutter on screen and zero FPS drag in SCUM.
-          </p>
+          <h2 class="section-title">Everything You Need on the Island</h2>
+          <p class="section-desc">Lightweight external SCUM overlay — smooth 144 Hz rendering with zero FPS drop.</p>
         </div>
 
         <div class="features-grid">
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🧭</div>
-            <h3 class="card-title">Minimap (HUD) &amp; Tactical Map</h3>
-            <p class="card-text">Switch seamlessly between a circular compass radar or square minimap with customizable size, position, and opacity.</p>
+            <h3 class="card-title">HUD Minimap &amp; Alt+M Full Map</h3>
+            <p class="card-text">Circular or square 60–144 Hz radar that auto-hides over Windows desktop apps.</p>
             <ul class="card-list">
-              <li>Speed-adaptive smooth auto-zoom (on foot / driving / flying) with zero lag</li>
-              <li>Optional GPU hardware acceleration (DirectTerrain) for 2K / 4K displays</li>
-              <li>Distance &amp; bearing ruler, sector grid, movement trail, death markers</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🛣️</div>
-            <h3 class="card-title">Offline Road Routing &amp; Aviation</h3>
-            <p class="card-text">Instant offline pathfinding across SCUM's road network with automatic avoidance of marked danger zones.</p>
-            <ul class="card-list">
-              <li>Multi-stop routes (up to 16 stops) with 1-click stop optimization</li>
-              <li>Share routes with teammates via compact <code>ZLR-ROUTE</code> codes</li>
-              <li>Aviation mode (&gt; 110 km/h), custom runways &amp; offline voice guidance</li>
+              <li>Speed-based auto-zoom (foot / car / flight) &amp; GPU acceleration</li>
+              <li>1-click <strong>«Deaths (N)»</strong> clear &amp; selective category cleanup</li>
+              <li>Independent <kbd>Alt+M</kbd> map, ruler, grid &amp; Zero-UAC auto-launch</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">👥</div>
-            <h3 class="card-title">Live Squad Radar</h3>
-            <p class="card-text">Coordinate with friends in real time using encrypted invite-code relay groups or direct P2P links.</p>
+            <h3 class="card-title">Live Squad &amp; 3-Field Wizard</h3>
+            <p class="card-text">Embedded quick-join wizard right inside <kbd>Alt+M</kbd> — connect in 5 seconds.</p>
             <ul class="card-list">
-              <li>Live connection quality indicator: online / delayed / offline</li>
-              <li>Shared GPS targets, death markers, routes &amp; live-countdown tactical pings</li>
-              <li>Squad leader badge, follow mode &amp; per-player visibility filters</li>
+              <li>3 fields: callsign, Discord/Telegram invite + Paste, server</li>
+              <li><a href="/squad/">/squad/</a> invite portal &amp; 1-click <code>zilore://</code> deep-links</li>
+              <li>60 FPS encrypted radar, squad pings, routes &amp; Direct P2P / LAN</li>
             </ul>
           </article>
 
           <article class="card">
-            <div class="feature-icon" aria-hidden="true">🕒</div>
-            <h3 class="card-title">SCUM Server Clock, Climate &amp; AI</h3>
-            <p class="card-text">Calibrate in-game time for any server and monitor island climate conditions directly on the HUD.</p>
+            <div class="feature-icon" aria-hidden="true">🛣️</div>
+            <h3 class="card-title">Offline Road Navigator &amp; Voice</h3>
+            <p class="card-text">Offline island road routing, aviation mode, and voice co-pilot.</p>
             <ul class="card-list">
-              <li>Cycle presets (1x, 3.84x Official, 4x, 6x, 8x, or custom speed)</li>
-              <li>Coordinate &amp; altitude temperature model, hypothermia risk &amp; sky scan</li>
-              <li>Passive survival tracker (health, energy, water) &amp; dynamic ETA</li>
+              <li>Up to 32 route stops with <kbd>Ctrl+Z</kbd> undo &amp; <code>ZLR-ROUTE</code> codes</li>
+              <li>Widened zero-truncation target card, hazard avoidance &amp; ETA</li>
+              <li>Offline neural voices (RU/EN) &amp; turn-by-turn guidance</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">⌚</div>
+            <h3 class="card-title">SCUM Watch, !info Vehicles &amp; AI</h3>
+            <p class="card-text">Accurate server telemetry with zero chat interference.</p>
+            <ul class="card-list">
+              <li>2-frame SCUM wristwatch OCR with unobstructed overlay auto-hide</li>
+              <li><code>!info</code> / <code>!инфо</code> vehicle import &amp; 1-click icon cycling</li>
+              <li>Anti-slash chat &amp; chest rename guard, climate &amp; Zilore AI</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🎨</div>
-            <h3 class="card-title">Windows 11 Fluent UI &amp; Typography</h3>
-            <p class="card-text">Native Windows 11 Segoe UI Variable with ClearType for razor-sharp readability across 100–200% DPI scales.</p>
+            <h3 class="card-title">Windows 11 Fluent &amp; 9 Languages</h3>
+            <p class="card-text">Crisp ClearType UI scaling seamlessly from 1080p laptops to 4K monitors.</p>
             <ul class="card-list">
-              <li>4 instant live themes (System, Dark, OLED, Light) — zero restarts</li>
-              <li>Adaptive HD/4K Day/Night icons in tray, taskbar &amp; title bars</li>
-              <li>1-click Desktop ZIP profile backup/restore &amp; built-in auto-updater</li>
+              <li>4 live themes (System, Dark, OLED, Light) &amp; 9 full languages</li>
+              <li><kbd>F1</kbd> Hotkeys Guide with SCUM conflict detection</li>
+              <li>1-click ZIP backup, ShareHub (Discord, Telegram, PNG) &amp; auto-update</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🧩</div>
-            <h3 class="card-title">Custom Zones &amp; Admin Suite</h3>
-            <p class="card-text">Manage server PvP/PvE zones effortlessly plus a modern Windows 11 suite for server admins.</p>
+            <h3 class="card-title">Zones, POI &amp; Admin Tools</h3>
+            <p class="card-text">Custom server zone layers paired with a native Windows 11 SCUM Admin suite.</p>
             <ul class="card-list">
-              <li>Import zones from <code>.tsv</code> or screenshots, quick layers <kbd>Alt+1–5</kbd></li>
-              <li>Smart POI clustering, on-demand drawers, <code>!info</code> v2 vehicle OCR &amp; Night Watch OCR</li>
-              <li>Player profile window, admin console, player lookup &amp; <code>Spawn Cart</code></li>
+              <li><code>.tsv</code> zone import, <kbd>Alt+1–5</kbd> layers &amp; death auto-expiry</li>
+              <li>Smart POI clustering &amp; instant <kbd>Ctrl+F</kbd> search</li>
+              <li>Player profile, admin console, roster &amp; <code>Spawn Cart</code></li>
             </ul>
           </article>
         </div>
@@ -365,7 +363,7 @@
     <section class="section" id="screenshots">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Live Interface · 18 Real Screenshots</span>
+          <span class="section-eyebrow">Live Interface · 18 Screenshots + 8 v0.0.15 Previews</span>
           <h2 class="section-title">ZiloreMiniMap v0.0.15 Screenshots</h2>
           <p class="section-desc">Authentic Windows 11 screenshots: circular HUD minimap, system tray flyout, setup wizard & all 10 Settings Studio tabs. Click any frame to inspect fullscreen — pure CSS, zero JavaScript.</p>
         </div>
@@ -378,7 +376,7 @@
         <input type="radio" name="gal-filter" id="gal-ui" class="sr-only-radio">
 
         <div class="gallery-tabs" id="screenshots-grid" role="tablist" aria-label="Screenshot categories">
-          <label for="gal-all">All (18)</label>
+          <label for="gal-all">All (26)</label>
           <label for="gal-hud">HUD, Tray & Setup (5)</label>
           <label for="gal-map">UI, GPS & Hotkeys (4)</label>
           <label for="gal-audio">Audio & Voice (3)</label>
@@ -387,6 +385,50 @@
         </div>
 
         <div class="gallery-grid">
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-v15-squad">
+              <img src="/img/preview-v15-squad-wizard.svg" alt="Embedded 3-Field Squad Wizard inside Alt+M" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Zoom</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">New in v0.0.15 · Squad</span>
+              <h3 class="shot-title">3-Field Squad Wizard in Alt+M</h3>
+              <p class="shot-desc">Callsign, Discord/Telegram invite (Paste) &amp; server — join right over the full map.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v15-cleanup">
+              <img src="/img/preview-v15-death-cleanup.svg" alt="1-Click Death Marker Clear and Selective Category Cleanup" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Zoom</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">New in v0.0.15 · Cleanup</span>
+              <h3 class="shot-title">1-Click Deaths (N) &amp; Selective Cleanup</h3>
+              <p class="shot-desc">Clear old death markers in 1 click on Alt+M, clean categories individually, or enable auto-expiry.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v15-target">
+              <img src="/img/preview-v15-target-vehicles.svg" alt="Widened Target Card, !info Vehicles and 2-Frame Watch OCR" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Zoom</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">New in v0.0.15 · Telemetry</span>
+              <h3 class="shot-title">Target Card, !info &amp; Watch OCR</h3>
+              <p class="shot-desc">Zero-truncation 384 px target card, 2-frame watch confirmation &amp; anti-slash chat protection.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-v15-autolaunch">
+              <img src="/img/preview-v15-autolaunch.svg" alt="Zero-UAC Auto-Launch with SCUM and True Game-Only HUD" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Zoom</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">New in v0.0.15 · Windows 11</span>
+              <h3 class="shot-title">Zero-UAC Auto-Launch &amp; Game-Only HUD</h3>
+              <p class="shot-desc">Seamless auto-launch on clean Windows without Admin rights + HUD auto-hide over Start &amp; Explorer.</p>
+            </div>
+          </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-hud" aria-label="🔍 Expand: Circular HUD Minimap Overlay">
               <img src="/img/screenshots/01-hud-minimap.webp?v=0010r49" alt="Circular HUD Minimap Overlay" width="240" height="344" loading="lazy" decoding="async">
@@ -1211,5 +1253,9 @@
   <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Full Map Alt+M"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Full Map Alt+M" width="1120" height="630"><figcaption>Independent Full Map Alt+M · Smooth 144 Hz &amp; Smart Windows Overlay</figcaption></figure></div>
   <div class="lightbox" id="shot-v13-hotkeys" role="dialog" aria-label="Hotkeys Guide F1"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="Hotkeys Guide F1" width="1120" height="630"><figcaption>Hotkeys &amp; SCUM Guide F1 · 9 Languages</figcaption></figure></div>
   <div class="lightbox" id="shot-v13-sharehub" role="dialog" aria-label="ShareHub"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-sharehub.svg" alt="ShareHub" width="1120" height="630"><figcaption>ShareHub · Discord, Telegram, WhatsApp &amp; Tactical PNG Card Export</figcaption></figure></div>
+<div class="lightbox" id="shot-v15-squad" role="dialog" aria-label="3-Field Squad Wizard in Alt+M"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — 3-Field Squad Wizard in Alt+M</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Close</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard in Alt+M" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-cleanup" role="dialog" aria-label="1-Click Deaths and Selective Cleanup"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — 1-Click Deaths (N) &amp; Selective Cleanup</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Close</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-death-cleanup.svg" alt="1-Click Deaths and Selective Cleanup" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-target" role="dialog" aria-label="Target Card, !info and Watch OCR"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — Target Card, !info &amp; Watch OCR</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Close</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-target-vehicles.svg" alt="Target Card, !info and Watch OCR" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-autolaunch" role="dialog" aria-label="Zero-UAC Auto-Launch and Game-Only HUD"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — Zero-UAC Auto-Launch &amp; Game-Only HUD</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Close</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-autolaunch.svg" alt="Zero-UAC Auto-Launch" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
 </body>
 </html>

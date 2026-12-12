@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0015r1" as="style">
+  <link rel="preload" href="/css/style.css?v=0015r4" as="style">
   <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="Тактическая миникарта ZiloreMiniMap для SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0015r1">
+  <link rel="stylesheet" href="/css/style.css?v=0015r4">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -283,76 +283,74 @@
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">Функциональность v0.0.15</span>
-          <h2 class="section-title">Всё необходимое для выживания на острове</h2>
-          <p class="section-desc">
-            Продуманная архитектура — лёгкая в работе, не перегружает экран и не снижает FPS в SCUM.
-          </p>
+          <h2 class="section-title">Ключевые возможности</h2>
+          <p class="section-desc">Лёгкий внешний оверлей для SCUM без снижения FPS и без вмешательства в игру.</p>
         </div>
 
         <div class="features-grid">
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🧭</div>
-            <h3 class="card-title">Миникарта (HUD) и тактическая карта</h3>
-            <p class="card-text">Круглый радар с градуировкой компаса или квадратная миникарта с гибким размером, положением и прозрачностью.</p>
+            <h3 class="card-title">Миникарта HUD и карта Alt+M</h3>
+            <p class="card-text">Круглая или квадратная миникарта 60–144 Гц с честным скрытием поверх окон Windows.</p>
             <ul class="card-list">
-              <li>Плавный автозум по скорости (пешком / авто / полёт) без просадок FPS</li>
-              <li>Аппаратное ускорение GPU (DirectTerrain) для 2K / 4K мониторов</li>
-              <li>Линейка расстояний + азимут, сетка, трек и метки смерти</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🛣️</div>
-            <h3 class="card-title">Офлайн-навигатор, авиация и голос</h3>
-            <p class="card-text">Построение реальных маршрутов по дорожной сети острова без интернета с обходом опасных зон.</p>
-            <ul class="card-list">
-              <li>Многоточечные маршруты до 16 остановок + автооптимизация</li>
-              <li>Мгновенный обмен маршрутом через код <code>ZLR-ROUTE</code> в Discord</li>
-              <li>Авиационный режим (&gt; 110 км/ч), ВПП и голосовой штурман</li>
+              <li>Автозум по скорости (пешком / авто / полёт) и GPU-ускорение</li>
+              <li>Кнопка <strong>«Смерти (N)»</strong> в 1 клик и выборочная очистка меток</li>
+              <li>Независимая карта <kbd>Alt+M</kbd>, линейка, сетка и автостарт без UAC</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">👥</div>
-            <h3 class="card-title">Командный радар отряда</h3>
-            <p class="card-text">Координация группы в реальном времени через шифрованные релей-группы по коду или прямое P2P-соединение.</p>
+            <h3 class="card-title">Отряд Live и 3-полевой мастер</h3>
+            <p class="card-text">Встроенное подключение прямо с карты <kbd>Alt+M</kbd> за 5 секунд.</p>
             <ul class="card-list">
-              <li>Живой индикатор связи каждого бойца: онлайн / задержка / офлайн</li>
-              <li>Общие GPS-цели, метки смерти, маршруты и тактические пинги с таймером</li>
-              <li>Назначение лидера, следование и индивидуальные фильтры</li>
+              <li>3 поля: позывной, ссылка Discord/Telegram + «Вставить», сервер</li>
+              <li>Портал приглашений <a href="/squad/">/squad/</a> и ссылки <code>zilore://</code></li>
+              <li>60 FPS радар тиммейтов, общие пинги, маршруты и Direct P2P / LAN</li>
             </ul>
           </article>
 
           <article class="card">
-            <div class="feature-icon" aria-hidden="true">🕒</div>
-            <h3 class="card-title">Серверные часы, климат и Zilore AI</h3>
-            <p class="card-text">Синхронизация с циклом любого сервера SCUM и оценка условий окружающей среды прямо на HUD.</p>
+            <div class="feature-icon" aria-hidden="true">🛣️</div>
+            <h3 class="card-title">Офлайн-навигатор и голос</h3>
+            <p class="card-text">Дорожные маршруты без интернета, авиация и голосовой штурман.</p>
             <ul class="card-list">
-              <li>Пресеты скорости суток (1x, 3.84x Official, 4x, 6x, 8x, свой)</li>
-              <li>Температура по высоте/координатам, риск переохлаждения и детектор неба</li>
-              <li>Пассивный трекер выживания (здоровье, энергия, вода) и адаптивный ETA</li>
+              <li>До 32 точек маршрута с отменой <kbd>Ctrl+Z</kbd> и кодом <code>ZLR-ROUTE</code></li>
+              <li>Расширенная карточка цели, обход опасных зон и расчёт ETA</li>
+              <li>Офлайн-нейроголоса (RU/EN) и подсказки манёвров</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">⌚</div>
+            <h3 class="card-title">Часы SCUM, транспорт !инфо и AI</h3>
+            <p class="card-text">Точная телеметрия сервера без лишних действий в игре.</p>
+            <ul class="card-list">
+              <li>2-кадровое считывание часов SCUM со скрытием карты при захвате</li>
+              <li>Считывание транспорта <code>!инфо</code> и смена иконки в 1 клик</li>
+              <li>Защита чата и переименования объектов от <code>/</code>, климат и Zilore AI</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🎨</div>
-            <h3 class="card-title">Windows 11 Fluent UI и типографика</h3>
-            <p class="card-text">Системный шрифт Segoe UI Variable с ClearType выглядит кристально чётко на любом масштабе 100–200% DPI.</p>
+            <h3 class="card-title">Windows 11 Fluent и 9 языков</h3>
+            <p class="card-text">Чёткая типографика ClearType на любых мониторах от 1080p до 4K.</p>
             <ul class="card-list">
-              <li>4 живые темы (Системная, Тёмная, OLED, Светлая) без перезапуска</li>
-              <li>Адаптивные HD/4K иконки День/Ночь в трее, окнах и панели задач</li>
-              <li>Бэкап и восстановление всего профиля в 1 клик (ZIP) + автообновление</li>
+              <li>4 темы (Системная, Тёмная, OLED, Светлая) и 9 языков интерфейса</li>
+              <li>Справочник клавиш <kbd>F1</kbd> с проверкой конфликтов SCUM</li>
+              <li>Бэкап профиля в ZIP, ShareHub (Discord, Telegram, PNG) и автообновление</li>
             </ul>
           </article>
 
           <article class="card">
             <div class="feature-icon" aria-hidden="true">🧩</div>
-            <h3 class="card-title">Зоны и инструменты администратора</h3>
-            <p class="card-text">Удобная работа с пользовательскими картами зон серверов и современный модуль в стиле Windows 11 для админов SCUM.</p>
+            <h3 class="card-title">Зоны, POI и инструменты админа</h3>
+            <p class="card-text">Гибкие слои зон серверов и современная панель администратора SCUM.</p>
             <ul class="card-list">
-              <li>Импорт зон из <code>.tsv</code> и скриншотов, быстрые слои <kbd>Alt+1–5</kbd></li>
-              <li>Умная кластеризация POI, лёгкие окна-фильтры, <code>!инфо</code> v2 и ночной OCR часов</li>
-              <li>Окно профиля игрока, админ-консоль, база игроков и <code>Spawn Cart</code></li>
+              <li>Импорт зон <code>.tsv</code>, быстрые слои <kbd>Alt+1–5</kbd> и автоочистка смертей</li>
+              <li>Умная кластеризация POI и мгновенный поиск <kbd>Ctrl+F</kbd></li>
+              <li>Профиль игрока, админ-консоль, база игроков и <code>Spawn Cart</code></li>
             </ul>
           </article>
         </div>
@@ -365,7 +363,7 @@
     <section class="section" id="screenshots">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Живой интерфейс · 18 реальных скриншотов</span>
+          <span class="section-eyebrow">Живой интерфейс · 18 скриншотов + 8 карточек v0.0.15</span>
           <h2 class="section-title">Скриншоты ZiloreMiniMap v0.0.15</h2>
           <p class="section-desc">Реальные кадры работы программы в Windows 11: HUD-миникарта, системный трей, мастер запуска и все 10 разделов настроек. Нажмите на любой скриншот для просмотра в полном размере — работает мгновенно без JavaScript.</p>
         </div>
@@ -378,7 +376,7 @@
         <input type="radio" name="gal-filter" id="gal-ui" class="sr-only-radio">
 
         <div class="gallery-tabs" id="screenshots-grid" role="tablist" aria-label="Фильтр скриншотов">
-          <label for="gal-all">Все (18)</label>
+          <label for="gal-all">Все (26)</label>
           <label for="gal-hud">HUD, Трей и Старт (5)</label>
           <label for="gal-map">Вид, GPS и Клавиши (4)</label>
           <label for="gal-audio">Голос и Транспорт (3)</label>
@@ -387,6 +385,50 @@
         </div>
 
         <div class="gallery-grid">
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-v15-squad">
+              <img src="/img/preview-v15-squad-wizard.svg" alt="Встроенный 3-полевой мастер отряда на карте Alt+M" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.15 · Отряд</span>
+              <h3 class="shot-title">3-полевой мастер отряда в Alt+M</h3>
+              <p class="shot-desc">Позывной, ссылка из Discord/Telegram («Вставить») и сервер — вход в группу прямо с карты.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v15-cleanup">
+              <img src="/img/preview-v15-death-cleanup.svg" alt="Очистка меток смерти в 1 клик и выборочная очистка по пунктам" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.15 · Метки</span>
+              <h3 class="shot-title">Смерти (N) в 1 клик и очистка по пунктам</h3>
+              <p class="shot-desc">Мгновенная очистка меток смерти с карты Alt+M, выборочное удаление категорий и автоочистка по лимиту.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v15-target">
+              <img src="/img/preview-v15-target-vehicles.svg" alt="Обновлённая карточка цели, транспорт !инфо и 2-кадровые часы SCUM" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.15 · Телеметрия</span>
+              <h3 class="shot-title">Карточка цели, !инфо и часы SCUM</h3>
+              <p class="shot-desc">Расширенная карточка цели без обрезки кнопок, точные 2-кадровые часы и защита чата от <code>/</code>.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-v15-autolaunch">
+              <img src="/img/preview-v15-autolaunch.svg" alt="Автостарт с игрой без прав администратора и честный режим Только SCUM" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.15 · Windows 11</span>
+              <h3 class="shot-title">Автостарт без UAC и режим «Только SCUM»</h3>
+              <p class="shot-desc">Автозапуск с игрой на чистой Windows без прав администратора и автоскрытие HUD над «Пуск» и «Проводником».</p>
+            </div>
+          </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-hud" aria-label="🔍 Увеличить: Круглая HUD-миникарта поверх SCUM">
               <img src="/img/screenshots/01-hud-minimap.webp?v=0010r49" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async">
@@ -1211,5 +1253,9 @@
   <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Полная карта Alt+M"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Полная карта Alt+M" width="1120" height="630"><figcaption>Независимая полная карта Alt+M · Плавность 144 Гц и умный режим окон Windows</figcaption></figure></div>
   <div class="lightbox" id="shot-v13-hotkeys" role="dialog" aria-label="Справочник клавиш F1"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="Справочник клавиш F1" width="1120" height="630"><figcaption>Справочник горячих клавиш F1 · 9 языков</figcaption></figure></div>
   <div class="lightbox" id="shot-v13-sharehub" role="dialog" aria-label="ShareHub"><a class="lightbox-backdrop" href="#screenshots" aria-label="Закрыть"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Закрыть">✕</a><img src="/img/preview-sharehub.svg" alt="ShareHub" width="1120" height="630"><figcaption>ShareHub · Discord, Telegram, WhatsApp и экспорт тактических PNG-карточек</figcaption></figure></div>
+<div class="lightbox" id="shot-v15-squad" role="dialog" aria-label="3-полевой мастер отряда в Alt+M"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — 3-полевой мастер отряда в Alt+M</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-squad-wizard.svg" alt="3-полевой мастер отряда в Alt+M" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-cleanup" role="dialog" aria-label="Смерти (N) в 1 клик и очистка по пунктам"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — Смерти (N) в 1 клик и очистка по пунктам</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-death-cleanup.svg" alt="Очистка меток смерти в 1 клик" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-target" role="dialog" aria-label="Карточка цели, !инфо и часы SCUM"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — Карточка цели, !инфо и часы SCUM</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-target-vehicles.svg" alt="Карточка цели, !инфо и часы SCUM" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v15-autolaunch" role="dialog" aria-label="Автостарт без UAC и режим Только SCUM"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.15 — Автостарт без UAC и режим «Только SCUM»</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-autolaunch.svg" alt="Автостарт без UAC" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
 </body>
 </html>

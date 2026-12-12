@@ -3,46 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; object-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; connect-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; object-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; connect-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests;">
   <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#38bdf8">
-  <title>ZiloreMiniMap — Squad Invite · Приглашение в отряд SCUM</title>
-  <meta name="description" content="Приглашение в защищённый отряд ZiloreMiniMap v0.0.15 для SCUM. Сквозное шифрование, 60 FPS радар, мгновенный вход из Discord и Telegram.">
+  <title>ZiloreMiniMap v0.0.15 — Squad Invite · Приглашение в отряд SCUM</title>
+  <meta name="description" content="Приглашение в защищённый отряд ZiloreMiniMap v0.0.15 для SCUM. Встроенный 3-полевой мастер в Alt+M, 60 FPS радар, Discord, Telegram и Direct P2P.">
   <link rel="canonical" href="https://minimap.zilore.app/squad/">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ZiloreMiniMap">
   <meta property="og:title" content="ZiloreMiniMap v0.0.15 — Приглашение в отряд SCUM (Squad Invite)">
-  <meta property="og:description" content="Нажмите, чтобы присоединиться к отряду в ZiloreMiniMap: 60 FPS радар, общие метки и сквозное шифрование. Работает с Discord, Telegram и прямым P2P.">
+  <meta property="og:description" content="Нажмите, чтобы присоединиться к отряду в ZiloreMiniMap v0.0.15: 3-полевой мастер прямо в Alt+M, 60 FPS радар, общие метки, Discord, Telegram и Direct P2P.">
   <meta property="og:url" content="https://minimap.zilore.app/squad/">
   <meta property="og:image" content="https://minimap.zilore.app/img/og-squad.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ZiloreMiniMap v0.0.15 Squad Invite — Encrypted 60 FPS Radar">
+  <meta property="og:image:alt" content="ZiloreMiniMap v0.0.15 Squad Invite — 3-Field Quick Join in Alt+M">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ZiloreMiniMap v0.0.15 — Squad Invite · Приглашение в отряд">
-  <meta name="twitter:description" content="Encrypted SCUM Squad Invite (60 FPS Radar &amp; Shared Waypoints). Copy this link into ZiloreMiniMap from Discord or Telegram.">
+  <meta name="twitter:description" content="Encrypted SCUM Squad Invite (3-Field Quick Join in Alt+M &amp; 60 FPS Radar). Copy this link from Discord or Telegram into ZiloreMiniMap.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-squad.png">
-  <link rel="stylesheet" href="/css/style.css?v=0015r1">
+  <link rel="stylesheet" href="/css/style.css?v=0015r4">
 </head>
 <body>
   <input type="radio" name="sq-lang" id="sq-lang-ru" class="sr-only-radio" checked aria-hidden="true">
   <input type="radio" name="sq-lang" id="sq-lang-en" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-dark" class="sr-only-radio" checked aria-hidden="true">
+  <input type="radio" name="theme" id="theme-oled" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-light" class="sr-only-radio" aria-hidden="true">
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+
+  <a class="skip-link" href="#main"><span class="sq-ru">Перейти к подключению</span><span class="sq-en">Skip to join instructions</span></a>
+
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
-  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
   <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+
   <aside class="ny-popup" role="status" aria-live="polite" aria-label="New Year 2027 Greeting">
-    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="New Year 2027 Tree" width="54" height="66" decoding="async">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Новогодняя ёлка 2027" width="54" height="66" decoding="async">
     <div class="ny-popup-body">
       <span class="ny-popup-badge">❄ <span class="sq-ru">Зима 2026–2027 · Отряд SCUM</span><span class="sq-en">Winter 2026–2027 · SCUM Squad</span></span>
       <p class="ny-popup-title"><span class="sq-ru">С Наступающим Новым Годом 2027!</span><span class="sq-en">Happy New Year 2027!</span></p>
-      <p class="ny-popup-sub"><span class="sq-ru">Удачных рейдов и идеального пинга в новом году!</span><span class="sq-en">Wishing your squad smooth raids and low ping in 2027!</span></p>
+      <p class="ny-popup-sub"><span class="sq-ru">Плавных 144 FPS, чистого пинга и побед вашему отряду!</span><span class="sq-en">Wishing your squad 144 FPS, low ping &amp; victorious raids!</span></p>
     </div>
     <label class="ny-popup-close" for="ny-popup-close" title="Закрыть / Close" aria-label="Close">✕</label>
   </aside>
@@ -58,71 +65,124 @@
           <label for="sq-lang-ru">RU</label>
           <label for="sq-lang-en">EN</label>
         </div>
-        <label class="snow-toggle" for="snow-off" title="Toggle winter snow">❄ <span class="sq-ru">Снег</span><span class="sq-en">Snow</span></label>
+        <div class="squad-theme-pill" role="group" aria-label="Theme">
+          <label for="theme-dark" title="Dark">🌙</label>
+          <label for="theme-oled" title="OLED">⬛</label>
+          <label for="theme-light" title="Light">☀</label>
+        </div>
+        <label class="snow-toggle" for="snow-off" title="Toggle snow">❄ <span class="sq-ru">Снег</span><span class="sq-en">Snow</span></label>
       </div>
     </header>
 
     <section class="squad-hero">
-      <div class="winter-ribbon">❄ <span class="sq-ru">ZiloreMiniMap v0.0.15 Winter Edition · Защищённый портал приглашений</span><span class="sq-en">ZiloreMiniMap v0.0.15 Winter Edition · Encrypted Squad Invite Portal</span></div>
-      <h1 class="sq-ru">Приглашение в отряд SCUM (Squad Invite)</h1>
-      <h1 class="sq-en">SCUM Squad Invite — Join Your Team</h1>
-      <p class="sq-ru">Эта ссылка содержит зашифрованный ключ комнаты отряда в хэше <code>#join=...</code>. Ключ никогда не отправляется на веб-сервер — скопируйте адрес этой страницы (или сообщение из Discord / Telegram) и вставьте в <strong>ZiloreMiniMap → Отряд</strong>.</p>
-      <p class="sq-en">This link carries your encrypted squad room key inside the local <code>#join=...</code> fragment. The key never leaves your browser — copy this page URL (or the Discord / Telegram message) and paste it into <strong>ZiloreMiniMap → Squad</strong>.</p>
+      <div class="winter-ribbon">❄ <span class="sq-ru">v0.0.15 Winter 2027 · Встроенный 3-полевой мастер отряда в Alt+M</span><span class="sq-en">v0.0.15 Winter 2027 · Embedded 3-Field Squad Wizard in Alt+M</span></div>
+      <h1><span class="sq-ru">Приглашение в отряд SCUM (Squad Invite)</span><span class="sq-en">SCUM Squad Invite — Join in 5 Seconds</span></h1>
+      <p class="sq-ru">Ключ комнаты хранится локально в хэше <code>#join=...</code> и никогда не отправляется на сервер. Скопируйте адрес этой страницы (или сообщение из Discord / Telegram), откройте карту <strong>Alt+M → Отряд</strong> и подключитесь за 3 шага.</p>
+      <p class="sq-en">Your encrypted room key stays strictly inside the local <code>#join=...</code> hash and is never sent to any web server. Copy this URL (or Discord / Telegram message), press <strong>Alt+M → Squad</strong>, and connect in 3 steps.</p>
       <div class="squad-meta-pills">
-        <span class="squad-pill">Сквозное шифрование</span>
+        <span class="squad-pill">3 поля → Подключиться</span>
         <span class="squad-pill">60 FPS Live Radar</span>
         <span class="squad-pill">Discord &amp; Telegram</span>
         <span class="squad-pill">zilore:// Deep-Link</span>
-        <span class="squad-pill">Direct P2P &amp; Свой сервер</span>
+        <span class="squad-pill">Direct P2P &amp; LAN</span>
       </div>
       <div class="squad-cta-row">
-        <a class="btn btn-primary" href="/#download"><span class="sq-ru">Скачать ZiloreMiniMap v0.0.15</span><span class="sq-en">Download ZiloreMiniMap v0.0.15</span></a>
-        <a class="btn btn-secondary" href="https://discord.gg/xbWXKahvS" target="_blank" rel="noopener noreferrer"><span class="sq-ru">Открыть Discord-сообщество</span><span class="sq-en">Open Discord Community</span></a>
-        <a class="btn btn-secondary" href="/guide/#squad"><span class="sq-ru">Руководство по отряду</span><span class="sq-en">Squad Setup Guide</span></a>
+        <a class="btn btn-primary" href="/#download"><span class="sq-ru">⬇ Скачать ZiloreMiniMap v0.0.15</span><span class="sq-en">⬇ Download ZiloreMiniMap v0.0.15</span></a>
+        <a class="btn btn-secondary" href="https://discord.gg/xbWXKahvS" target="_blank" rel="noopener noreferrer"><span class="sq-ru">Discord-сообщество</span><span class="sq-en">Discord Community</span></a>
+        <a class="btn btn-secondary" href="/guide/#v15-tools"><span class="sq-ru">Руководство</span><span class="sq-en">Guide</span></a>
         <a class="btn btn-secondary" href="/"><span class="sq-ru">На главную</span><span class="sq-en">Home</span></a>
       </div>
     </section>
 
-    <section class="squad-grid" aria-label="Connection instructions">
+    <section class="squad-steps" aria-label="3-Field Quick Join">
+      <article class="squad-step-card">
+        <span class="squad-step-num">1</span>
+        <h2><span class="sq-ru">Позывной</span><span class="sq-en">Callsign</span></h2>
+        <p class="sq-ru">Нажмите <kbd>Alt+M</kbd> в SCUM, кликните <strong>«Отряд»</strong> на нижней панели карты и проверьте своё имя на радаре.</p>
+        <p class="sq-en">Press <kbd>Alt+M</kbd> in SCUM, click <strong>Squad</strong> on the bottom dock, and confirm your radar callsign.</p>
+      </article>
+      <article class="squad-step-card">
+        <span class="squad-step-num">2</span>
+        <h2><span class="sq-ru">Ссылка или код</span><span class="sq-en">Invite Link or Code</span></h2>
+        <p class="sq-ru">Нажмите <strong>«Вставить»</strong> — мастер сам вытащит код <code>MM1-...</code> из любого сообщения Discord или Telegram.</p>
+        <p class="sq-en">Click <strong>Paste</strong> — the wizard automatically extracts the <code>MM1-...</code> code from any Discord or Telegram message.</p>
+      </article>
+      <article class="squad-step-card">
+        <span class="squad-step-num">3</span>
+        <h2><span class="sq-ru">Сервер → Вход</span><span class="sq-en">Server → Connect</span></h2>
+        <p class="sq-ru">Укажите адрес сервера отряда (или оставьте пустым для Direct P2P / LAN) и нажмите <strong>«Подключиться к группе»</strong>.</p>
+        <p class="sq-en">Enter your squad server address (or leave blank for Direct P2P / LAN) and click <strong>Connect to Group</strong>.</p>
+      </article>
+    </section>
+
+    <section class="squad-grid-3" aria-label="Platforms">
       <article class="squad-card">
-        <h2>💬 <span class="sq-ru">Подключение из Discord (ПК и телефон)</span><span class="sq-en">Join from Discord (Desktop &amp; Mobile)</span></h2>
+        <h2>💬 <span class="sq-ru">Discord (ПК и смартфон)</span><span class="sq-en">Discord (Desktop &amp; Mobile)</span></h2>
         <ol class="sq-ru">
-          <li>Скопируйте адрес этой страницы из браузера или всё сообщение приглашения в Discord (вместе с ссылкой <code>https://minimap.zilore.app/squad/#join=...</code> или кодом <code>MM1-...</code>).</li>
-          <li>Откройте <strong>ZiloreMiniMap</strong> → <strong>Отряд (Командный центр)</strong>.</li>
-          <li>Нажмите <strong>«Вставить»</strong> и затем <strong>«Присоединиться»</strong> — программа автоматически распознает ссылку, настроит Relay или P2P и подключит вас к радару.</li>
-          <li>Если установлена версия Setup v0.0.15, ссылки вида <code>zilore://join/...</code> открывают отряд сразу в один клик.</li>
+          <li>Скопируйте ссылку <code>#join=...</code> или всё сообщение из канала Discord.</li>
+          <li>В <strong>Alt+M → Отряд</strong> нажмите <strong>«Вставить» → «Подключиться»</strong>.</li>
+          <li>Ссылки <code>zilore://join/...</code> в версии Setup v0.0.15 открывают группу в 1 клик.</li>
         </ol>
         <ol class="sq-en">
-          <li>Copy this page URL from your browser or the entire Discord invite message (including <code>https://minimap.zilore.app/squad/#join=...</code> or <code>MM1-...</code>).</li>
-          <li>Open <strong>ZiloreMiniMap</strong> → <strong>Squad Command Center</strong>.</li>
-          <li>Click <strong>Paste</strong> and then <strong>Join</strong> — ZiloreMiniMap automatically extracts the room key, configures Relay or P2P, and joins live telemetry.</li>
-          <li>With Setup v0.0.15 installed, <code>zilore://join/...</code> deep-links launch the squad room in one click.</li>
+          <li>Copy the <code>#join=...</code> link or the entire Discord message.</li>
+          <li>In <strong>Alt+M → Squad</strong> click <strong>Paste → Connect</strong>.</li>
+          <li>With Setup v0.0.15, <code>zilore://join/...</code> deep-links launch the room in 1 click.</li>
         </ol>
       </article>
 
       <article class="squad-card">
-        <h2>✈ <span class="sq-ru">Подключение из Telegram и Direct P2P</span><span class="sq-en">Join from Telegram &amp; Direct P2P</span></h2>
+        <h2>✈ <span class="sq-ru">Telegram (ПК и смартфон)</span><span class="sq-en">Telegram (Desktop &amp; Mobile)</span></h2>
         <ol class="sq-ru">
-          <li>В Telegram Desktop или мобильном приложении зажмите сообщение с приглашением и выберите <strong>«Копировать ссылку»</strong> или скопируйте весь текст сообщения.</li>
-          <li>В <strong>ZiloreMiniMap → Отряд</strong> нажмите <strong>«Вставить»</strong> — лишний текст из Telegram отфильтруется автоматически.</li>
-          <li>Для игры без внешнего Relay-сервера используйте кнопку <strong>«Прямой P2P / Настройки сети»</strong> (поддерживается локальная сеть LAN и прямое подключение между игроками).</li>
-          <li>При желании можно подключить собственный сервер отряда в разделе «Настройки → Отряд».</li>
+          <li>Зажмите приглашение в Telegram и выберите <strong>«Копировать ссылку»</strong> или весь текст.</li>
+          <li>В <strong>Alt+M → Отряд</strong> нажмите <strong>«Вставить»</strong> — лишний текст отфильтруется сам.</li>
+          <li>При создании новой группы готовое приглашение для Telegram копируется автоматически.</li>
         </ol>
         <ol class="sq-en">
-          <li>In Telegram Desktop or mobile, copy the invite link or the full invite message sent by your squad leader.</li>
-          <li>In <strong>ZiloreMiniMap → Squad</strong> click <strong>Paste</strong> — surrounding chat text from Telegram is automatically stripped.</li>
-          <li>To play without any Relay server, click <strong>Direct P2P / Network Settings</strong> for encrypted peer-to-peer or LAN auto-discovery.</li>
-          <li>For dedicated sessions, you can optionally connect your own squad server under Settings → Squad.</li>
+          <li>Copy the invite link or full message from Telegram Desktop or mobile.</li>
+          <li>In <strong>Alt+M → Squad</strong> click <strong>Paste</strong> — surrounding chat text is stripped automatically.</li>
+          <li>Creating a new group copies a ready-to-share Telegram &amp; Discord invite to your clipboard.</li>
         </ol>
       </article>
+
+      <article class="squad-card">
+        <h2>🔗 <span class="sq-ru">Direct P2P / LAN</span><span class="sq-en">Direct P2P / LAN</span></h2>
+        <ol class="sq-ru">
+          <li>Работает без внешнего сервера — прямое шифрованное соединение между игроками.</li>
+          <li>Поддерживается автопоиск тиммейтов в локальной сети (LAN) и VPN-подсетях.</li>
+          <li>Собственный сервер отряда настраивается за секунду в поле «3. Сервер» или в Настройках.</li>
+        </ol>
+        <ol class="sq-en">
+          <li>Works without any external relay — direct encrypted peer-to-peer connection.</li>
+          <li>Supports automatic LAN / VPN peer discovery for zero-latency local play.</li>
+          <li>Custom squad servers can be entered directly in Field 3 or saved in Settings → Squad.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="squad-faq" aria-label="Quick help">
+      <details>
+        <summary><span class="sq-ru">📱 Открыли ссылку на телефоне внутри Discord или Telegram?</span><span class="sq-en">📱 Opened this link on mobile inside Discord or Telegram?</span></summary>
+        <p class="sq-ru">Просто скопируйте адрес этой страницы или перешлите сообщение себе в «Избранное» Telegram / личный канал Discord, чтобы открыть его на ПК и вставить в <strong>ZiloreMiniMap → Alt+M → Отряд</strong>.</p>
+        <p class="sq-en">Copy this page URL or forward the invite to your PC via Telegram Saved Messages / Discord DM, then paste it into <strong>ZiloreMiniMap → Alt+M → Squad</strong>.</p>
+      </details>
+      <details>
+        <summary><span class="sq-ru">🛡 Безопасность и приватность приглашений</span><span class="sq-en">🛡 Invite Privacy &amp; Zero-JS Security</span></summary>
+        <p class="sq-ru">Страница полностью статична (Zero-JS, 0 трекеров, 0 cookies). Фрагмент адреса <code>#join=...</code> по стандарту браузеров никогда не отправляется на веб-сервер и остаётся только на вашем устройстве.</p>
+        <p class="sq-en">This page is 100% static (Zero-JS, 0 trackers, 0 cookies). By browser specification, the <code>#join=...</code> fragment never leaves your device.</p>
+      </details>
     </section>
 
     <section class="squad-security-box" aria-label="Zero-Knowledge Privacy">
-      <strong class="sq-ru">🛡 Приватность и безопасность:</strong>
-      <strong class="sq-en">🛡 Privacy &amp; Security:</strong>
-      <span class="sq-ru"> На этой странице полностью отсутствуют скрипты, трекеры и аналитика. Ключ приглашения в адресе <code>#join=...</code> никогда не передаётся на сервер и остаётся только на вашем устройстве.</span>
-      <span class="sq-en"> This page contains zero scripts, zero trackers, and zero analytics. Your <code>#join=...</code> invite key is never sent to any web server and stays strictly on your device.</span>
+      <strong class="sq-ru">🛡 Нулевое разглашение (Zero-JS):</strong>
+      <strong class="sq-en">🛡 Zero-Knowledge Static Portal:</strong>
+      <span class="sq-ru"> без скриптов, без аналитики, сквозное шифрование отряда и полная совместимость с Easy Anti-Cheat (100% EAC-Safe).</span>
+      <span class="sq-en"> zero scripts, zero analytics, end-to-end encrypted squad telemetry, and 100% EAC-Safe.</span>
     </section>
+
+    <footer class="squad-footer">
+      <span>© 2026–2027 Zilore · ZiloreMiniMap v0.0.15 · support@zilore.app</span>
+      <span><a href="/">Главная</a> · <a href="/en/">English</a> · <a href="/guide/">Руководство</a> · <a href="/grand/">GRAND LIGHT</a></span>
+    </footer>
   </main>
 </body>
 </html>

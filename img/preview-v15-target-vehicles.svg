@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630" role="img" aria-label="Upgraded Target Card, !info &amp; Watch OCR">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#08101e"/><stop offset="100%" stop-color="#111d34"/></linearGradient>
+    <radialGradient id="pGlow" cx="18%" cy="14%" r="55%"><stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1120" height="630" rx="24" fill="url(#pBg)"/>
+  <rect width="1120" height="630" rx="24" fill="url(#pGlow)"/>
+  <rect x="2" y="2" width="1116" height="626" rx="22" fill="none" stroke="#10b981" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="Segoe UI,system-ui,-apple-system,sans-serif">
+    <rect x="44" y="34" width="230" height="32" rx="16" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.55"/>
+    <text x="62" y="55" font-size="13.5" font-weight="800" fill="#e0f2fe">v0.0.15 · PRECISION TELEMETRY</text>
+    <text x="44" y="114" font-size="36" font-weight="800" fill="#f8fafc">Upgraded Target Card, !info &amp; Watch OCR</text>
+    <text x="44" y="148" font-size="18" fill="#94a3b8">Widened zero-truncation target card, 2-frame watch verification &amp; anti-slash chat protection</text>
+    <rect x="44" y="182" width="490" height="378" rx="18" fill="#0d172a" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="68" y="204" width="442" height="5" rx="2.5" fill="#10b981"/>
+    <rect x="68" y="226" width="54" height="28" rx="8" fill="#0c2a3d" stroke="#38bdf8"/><text x="84" y="245" font-size="14" font-weight="800" fill="#38bdf8">C4</text>
+    <rect x="132" y="226" width="136" height="28" rx="8" fill="#162338"/><text x="148" y="245" font-size="13.5" font-weight="700" fill="#e2e8f0">Road Route</text>
+    <text x="68" y="294" font-size="25" font-weight="800" fill="#f8fafc">Bunker C4 · Shinnik</text>
+    <rect x="68" y="314" width="140" height="72" rx="12" fill="#15233b"/><text x="84" y="338" font-size="12" font-weight="700" fill="#94a3b8">DISTANCE</text><text x="84" y="370" font-size="22" font-weight="800" fill="#f8fafc">3.35 km</text>
+    <rect x="219" y="314" width="140" height="72" rx="12" fill="#15233b"/><text x="235" y="338" font-size="12" font-weight="700" fill="#94a3b8">ETA</text><text x="235" y="370" font-size="22" font-weight="800" fill="#34d399">4 min</text>
+    <rect x="370" y="314" width="140" height="72" rx="12" fill="#15233b"/><text x="386" y="338" font-size="12" font-weight="700" fill="#94a3b8">BEARING</text><text x="386" y="370" font-size="22" font-weight="800" fill="#38bdf8">218° SW</text>
+    <rect x="68" y="406" width="134" height="40" rx="10" fill="#1e293b"/><text x="96" y="431" font-size="14" font-weight="700" fill="#f8fafc">+ Точка</text>
+    <rect x="212" y="406" width="134" height="40" rx="10" fill="#1e293b"/><text x="240" y="431" font-size="14" font-weight="700" fill="#f8fafc">Краткий</text>
+    <rect x="356" y="406" width="154" height="40" rx="10" fill="#0ea5e9"/><text x="388" y="431" font-size="14.5" font-weight="800" fill="#04111f">Маршруты</text>
+    <text x="68" y="484" font-size="14.5" fill="#94a3b8">384 px weighted action bar — zero truncation in all 9 languages.</text>
+    <rect x="568" y="182" width="508" height="378" rx="18" fill="#0d172a" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="596" y="222" font-size="19" font-weight="800" fill="#f8fafc">Live SCUM Telemetry Upgrades</text>
+    <rect x="596" y="246" width="452" height="86" rx="14" fill="#15233b" stroke="#10b981" stroke-opacity="0.45"/>
+    <text x="616" y="276" font-size="16" font-weight="800" fill="#6ee7b7">⌚ 2-Frame Watch OCR + Auto-Hide Capture</text>
+    <text x="616" y="304" font-size="14" fill="#cbd5e1">Hides map during scan, eliminates clipped digits &amp; false 01:00.</text>
+    <rect x="596" y="348" width="452" height="86" rx="14" fill="#15233b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="616" y="378" font-size="16" font-weight="800" fill="#7dd3fc">🚗 !инфо / !info Vehicles + 1-Click Icon Switch</text>
+    <text x="616" y="406" font-size="14" fill="#cbd5e1">Clean «Авто #1» labels, 15 s anti-autopark grace &amp; icon cycle.</text>
+    <rect x="596" y="450" width="452" height="86" rx="14" fill="#15233b" stroke="#fbbf24" stroke-opacity="0.45"/>
+    <text x="616" y="480" font-size="16" font-weight="800" fill="#fde047">💬 Anti-Slash Chat Guard &amp; Fast WASD Recovery</text>
+    <text x="616" y="508" font-size="14" fill="#cbd5e1">Zero stray «/» in chat or chest rename boxes; 450 ms GPS resume.</text>
+    <text x="44" y="596" font-size="14" font-weight="700" fill="#64748b">ZiloreMiniMap v0.0.15 · Windows 10/11 x64 · 100% EAC-Safe</text>
+  </g>
+</svg>

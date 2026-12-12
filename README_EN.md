@@ -1,138 +1,131 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
-    <img alt="ZiloreMiniMap v0.0.15 Winter Edition" src="website/img/winter-banner-en-dark.svg" width="100%">
-  </picture>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
+  <img alt="ZiloreMiniMap v0.0.15 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
+</picture>
+
+<br>
+
+### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.15 (Winter Edition)
+
+<p>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.15.svg" alt="Version v0.0.15"></a>
+  <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
+  <img src="website/img/badges/badge-9-languages.svg" alt="9 Languages">
+  <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
+  <a href="https://minimap.zilore.app/en/"><img src="website/img/badges/badge-website.svg" alt="minimap.zilore.app"></a>
 </p>
+
+<p>
+  <a href="README.md"><strong>Русский README</strong></a> ·
+  <a href="https://minimap.zilore.app/en/"><strong>Official Website</strong></a> ·
+  <a href="https://minimap.zilore.app/squad/"><strong>Squad Portal /squad/</strong></a> ·
+  <a href="https://minimap.zilore.app/en/guide/"><strong>User Guide</strong></a> ·
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.15</strong></a>
+</p>
+
+</div>
+
+---
 
 # ZiloreMiniMap — Tactical Minimap, GPS Navigator & Squad Hub for SCUM
 
-[![Version](https://img.shields.io/badge/version-v0.0.15-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
-[![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
-[![Safety](https://img.shields.io/badge/100%25-EAC--Safe-22c55e?style=flat-square)](https://minimap.zilore.app/en/#security)
-[![Website](https://img.shields.io/badge/website-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app/en/)
-
-> 🎄 **Happy New Year 2027!** · [Русский](README.md) | **English** | [Official Website](https://minimap.zilore.app/en/) | [User Guide](https://minimap.zilore.app/en/guide/) | [Squad Invite Portal (/squad/)](https://minimap.zilore.app/squad/) | [Discord Community](https://discord.gg/xbWXKahvS)
-
-**ZiloreMiniMap** is an external tactical minimap, full-island interactive map, voice GPS navigator, and encrypted squad coordination companion for **SCUM**. It runs cleanly on top of the game without modifying game files or reading game memory.
+**ZiloreMiniMap** is a lightweight external **SCUM** tactical overlay for Windows 10/11 x64 featuring silky **144 Hz** rendering, offline island road routing, encrypted Discord & Telegram squad coordination, and 100% **Easy Anti-Cheat** safety (zero memory reading, zero DLL injection).
 
 ---
-
-## Key Features
-
-- **Minimap & Full Tactical Map (`M`)** — circular or square minimap with heading-up rotation, smooth zoom, smart map labels, custom zones, quick waypoints (`Insert`), and movement history trail.
-- **Road & Direct Navigation** — automatic route calculation tailored to your travel mode (on foot, car, motorcycle, bicycle, boat, or aircraft), automatic rerouting, and custom danger-zone avoidance.
-- **Island POIs & Personal Vehicles** — instant filters for bunkers, traders, landmarks, and water sources, respawn timers, and automatic personal vehicle tracking via `!info`.
-- **Game Clock, Weather & Wind** — wristwatch-calibrated in-game clock, day/night tracking, weather forecast, and wind indicator.
-- **Squad & Private Groups** — encrypted sharing of live positions, tactical pings, waypoints, and shared squad routes via private groups or direct P2P/LAN connections.
-- **Voice Assistant & Navigation (`F4`, `V`)** — natural turn-by-turn voice prompts, zone alerts, and an interactive SCUM voice assistant.
-- **Modern UI & 9 Languages** — Light, Dark, OLED, and Windows System themes, crisp scaling from 1366×768 laptops to 4K displays, and 9 interface languages (`EN`, `RU`, `DE`, `ES`, `FR`, `IT`, `JA`, `KO`, `ZH`).
-
----
-
-## Interface Screenshots
-
-Actual **ZiloreMiniMap v0.0.15** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/01-hud-minimap.webp"><img src="website/img/screenshots/01-hud-minimap.webp" alt="Circular HUD Minimap Overlay" width="420"/></a><br/><sub><b>Circular HUD Minimap Overlay</b> · HUD 60–144+ Hz</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/02-tray-flyout.webp"><img src="website/img/screenshots/02-tray-flyout.webp" alt="Fluent System Tray Flyout" width="420"/></a><br/><sub><b>Fluent System Tray Flyout</b> · Windows 11 Tray</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/07-settings-appearance.webp"><img src="website/img/screenshots/07-settings-appearance.webp" alt="Appearance, Themes & Live HUD Preview" width="420"/></a><br/><sub><b>Appearance, Themes & Live HUD Preview</b> · Settings · 2/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/08-settings-gps.webp"><img src="website/img/screenshots/08-settings-gps.webp" alt="Precision GPS, Aviation & Wind" width="420"/></a><br/><sub><b>Precision GPS, Aviation & Wind</b> · Settings · 3/10</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/11-settings-transport-voice.webp"><img src="website/img/screenshots/11-settings-transport-voice.webp" alt="Transport Voice Studio v2" width="420"/></a><br/><sub><b>Transport Voice Studio v2</b> · Settings · 5/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/13-settings-squad-groups.webp"><img src="website/img/screenshots/13-settings-squad-groups.webp" alt="Squad — Groups & Discord Invites" width="420"/></a><br/><sub><b>Squad — Groups & Discord Invites</b> · Settings · 7/10</sub></td>
-  </tr>
-</table>
-
-<details>
-<summary><b>View all 18 screenshots (Setup Wizard, EULA &amp; all 10 Settings Studio tabs)</b></summary>
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/03-onboarding-step1.webp"><img src="website/img/screenshots/03-onboarding-step1.webp" alt="First-Time Setup Wizard — Start" width="420"/></a><br/><sub><b>First-Time Setup Wizard — Start</b> · Quick Setup</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/04-onboarding-step2.webp"><img src="website/img/screenshots/04-onboarding-step2.webp" alt="Setup Wizard — Keys & Verification" width="420"/></a><br/><sub><b>Setup Wizard — Keys & Verification</b> · Quick Setup</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/05-eula-security.webp"><img src="website/img/screenshots/05-eula-security.webp" alt="License Agreement & EAC-Safe Policy" width="420"/></a><br/><sub><b>License Agreement & EAC-Safe Policy</b> · Security</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/06-settings-general.webp"><img src="website/img/screenshots/06-settings-general.webp" alt="General Settings & Profile" width="420"/></a><br/><sub><b>General Settings & Profile</b> · Settings · 1/10</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/12-settings-hotkeys.webp"><img src="website/img/screenshots/12-settings-hotkeys.webp" alt="Hotkeys & SCUM Conflict Scanner" width="420"/></a><br/><sub><b>Hotkeys & SCUM Conflict Scanner</b> · Settings · 6/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/09-settings-audio-tts.webp"><img src="website/img/screenshots/09-settings-audio-tts.webp" alt="Audio Navigation & Neural TTS" width="420"/></a><br/><sub><b>Audio Navigation & Neural TTS</b> · Settings · 4/10</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/10-settings-audio-packs.webp"><img src="website/img/screenshots/10-settings-audio-packs.webp" alt="Voice Packs & Vocal Mastering DSP" width="420"/></a><br/><sub><b>Voice Packs & Vocal Mastering DSP</b> · Settings · 4/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/14-settings-squad-relay.webp"><img src="website/img/screenshots/14-settings-squad-relay.webp" alt="Squad — NAT, P2P & Custom Relay" width="420"/></a><br/><sub><b>Squad — NAT, P2P & Custom Relay</b> · Settings · 7/10</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/15-settings-tools-cloud.webp"><img src="website/img/screenshots/15-settings-tools-cloud.webp" alt="Tools — Updates & Multi-Cloud Backup" width="420"/></a><br/><sub><b>Tools — Updates & Multi-Cloud Backup</b> · Settings · 8/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/16-settings-tools-admin.webp"><img src="website/img/screenshots/16-settings-tools-admin.webp" alt="Tools — SCUM Admin & Runtime Caches" width="420"/></a><br/><sub><b>Tools — SCUM Admin & Runtime Caches</b> · Settings · 8/10</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="website/img/screenshots/17-settings-logs-security.webp"><img src="website/img/screenshots/17-settings-logs-security.webp" alt="Diagnostic Logs & Integrity" width="420"/></a><br/><sub><b>Diagnostic Logs & Integrity</b> · Settings · 9/10</sub></td>
-    <td align="center" width="50%"><a href="website/img/screenshots/18-settings-user-guide.webp"><img src="website/img/screenshots/18-settings-user-guide.webp" alt="Embedded Interactive User Guide" width="420"/></a><br/><sub><b>Embedded Interactive User Guide</b> · Settings · 10/10</sub></td>
-  </tr>
-</table>
-
-</details>
-
-<details>
-<summary><b>New v0.0.15 Feature Previews (Squad Live · Full Map Alt+M · Hotkeys F1 · ShareHub)</b></summary>
-
-| Squad Command Center (Live) | Full Map Alt+M (144 Hz) |
-| :---: | :---: |
-| ![Squad Live](website/img/preview-squad-live.svg) | ![Full Map Alt+M](website/img/preview-fullmap-altm.svg) |
-
-| Hotkeys Guide F1 (9 Languages) | ShareHub (Discord · Telegram · PNG) |
-| :---: | :---: |
-| ![Hotkeys F1](website/img/preview-hotkeys-f1.svg) | ![ShareHub](website/img/preview-sharehub.svg) |
-
-</details>
 
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
 ### ZiloreMiniMap v0.0.15 (Winter Edition · 2026-12-12)
-- **1-Click Death Marker Clear on `Alt+M`:** a visible **«Deaths (N)»** button with live counter is now available on the full map dock, sidebar, right-click menu, and Settings — open the map, click once to clear old death markers while new ones keep accumulating.
-- **Selective Marker Cleanup & Auto-Expiry:** a checklist cleanup dialog lets you selectively delete death markers, custom pins, zones, routes, or vehicles, and configure auto-cleanup limits by max count or age.
-- **Embedded 3-Field Squad Wizard inside `Alt+M`:** click **«Squad»** on the map dock to join or create a group in 3 simple fields (callsign, Discord/Telegram invite link with Paste button, and connection server).
-- **Anti-Slash Protection, Accurate Watch & True Game-Only HUD:** includes all anti-slash chat protection, 2-frame watch confirmation, upgraded `!info` vehicle parsing, and Game-Only HUD auto-hide fixes.
+- **1-Click Death Marker Clear on `Alt+M`:** a visible **«Deaths (N)»** pill with live counter on the full map dock, sidebar, right-click menu, and Settings — clear old death markers in 1 click while new ones keep accumulating.
+- **Selective Marker Cleanup & Auto-Expiry:** checklist dialog to delete death markers, custom pins, zones, routes, or vehicles individually, plus auto-expiry limits by count (`3 / 5 / 10`) or age (`2 / 6 / 24 h`).
+- **Embedded 3-Field Squad Wizard inside `Alt+M`:** click **«Squad»** on the map dock — enter callsign, paste a Discord/Telegram invite link, pick server (or leave blank for Direct P2P), and connect.
+- **Zero-UAC Auto-Launch with SCUM:** works smoothly on clean Windows 10/11 without administrator rights or UAC prompts.
+- **Anti-Slash Chat Guard, Accurate Watch & `!info`:** prevents stray `/` in chat or chest rename boxes, adds 2-frame watch confirmation with unobstructed capture, upgrades `!info` vehicles, adds true Game-Only HUD hiding over Start/Explorer, and widens the target card.
 <!-- RELEASE_NOTES_END -->
+
+---
+
+## What's New in v0.0.15 (Visual Highlights)
+
+| Embedded 3-Field Squad Wizard (`Alt+M`) | 1-Click Death Clear & Selective Cleanup |
+| :---: | :---: |
+| <img src="website/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard" width="440"> | <img src="website/img/preview-v15-death-cleanup.svg" alt="Death Marker Cleanup" width="440"> |
+| **Target Card, `!info` Vehicles & Watch OCR** | **Zero-UAC Auto-Launch & Game-Only HUD** |
+| <img src="website/img/preview-v15-target-vehicles.svg" alt="Target Card and Telemetry" width="440"> | <img src="website/img/preview-v15-autolaunch.svg" alt="Zero-UAC Auto-Launch" width="440"> |
+
+---
+
+## Key Features
+
+* **HUD Minimap & Independent `Alt+M` Full Map:** circular or square 60–144 Hz radar, speed-adaptive zoom, GPU acceleration, and true Game-Only auto-hide over Start/Explorer.
+* **Squad for Discord & Telegram ([minimap.zilore.app/squad/](https://minimap.zilore.app/squad/)):** 3-field quick wizard inside `Alt+M`, end-to-end encryption, 60 FPS radar, shared pings, `zilore://` deep-links, and Direct **P2P / LAN**.
+* **Offline Road Navigator & Voice Co-Pilot:** up to 32 multi-stop waypoints with `Ctrl+Z` undo, `ZLR-ROUTE` sharing, aviation mode, and offline neural voices (EN/RU).
+* **SCUM Watch, `!info` Vehicles & 9 Languages:** 2-frame wristwatch sync, vehicle import with 1-click icon cycling, climate, Zilore AI, 9 UI languages, and 4 Fluent themes (System, Dark, OLED, Light).
+
+---
+
+## Interface Screenshots
+
+| HUD Minimap | Windows 11 Tray | Appearance & Themes |
+| :---: | :---: | :---: |
+| <img src="website/img/screenshots/01-hud-minimap.webp" alt="HUD Minimap" width="220"> | <img src="website/img/screenshots/02-tray-flyout.webp" alt="Tray Flyout" width="220"> | <img src="website/img/screenshots/07-settings-appearance.webp" alt="Appearance" width="260"> |
+
+<details>
+<summary><strong>📸 Show all 18 real interface &amp; settings screenshots (mobile-friendly)</strong></summary>
+<br>
+
+| GPS & Aviation | Transport Voice | Squad & Groups |
+| :---: | :---: | :---: |
+| <img src="website/img/screenshots/08-settings-gps.webp" alt="GPS" width="260"> | <img src="website/img/screenshots/11-settings-transport-voice.webp" alt="Transport Voice" width="260"> | <img src="website/img/screenshots/13-settings-squad-groups.webp" alt="Squad" width="260"> |
+| **Onboarding Step 1** | **Onboarding Step 2** | **EAC-Safe Policy** |
+| <img src="website/img/screenshots/03-onboarding-step1.webp" alt="Onboarding 1" width="260"> | <img src="website/img/screenshots/04-onboarding-step2.webp" alt="Onboarding 2" width="260"> | <img src="website/img/screenshots/05-eula-security.webp" alt="EULA" width="260"> |
+| **General Settings** | **Neural TTS** | **Voice Packs** |
+| <img src="website/img/screenshots/06-settings-general.webp" alt="General" width="260"> | <img src="website/img/screenshots/09-settings-audio-tts.webp" alt="TTS" width="260"> | <img src="website/img/screenshots/10-settings-audio-packs.webp" alt="Packs" width="260"> |
+| **Hotkeys Studio** | **Squad Network** | **Cloud & Backup** |
+| <img src="website/img/screenshots/12-settings-hotkeys.webp" alt="Hotkeys" width="260"> | <img src="website/img/screenshots/14-settings-squad-relay.webp" alt="Network" width="260"> | <img src="website/img/screenshots/15-settings-tools-cloud.webp" alt="Cloud" width="260"> |
+| **Admin Tools** | **Diagnostics & Logs** | **Built-in User Guide** |
+| <img src="website/img/screenshots/16-settings-tools-admin.webp" alt="Admin" width="260"> | <img src="website/img/screenshots/17-settings-logs-security.webp" alt="Logs" width="260"> | <img src="website/img/screenshots/18-settings-user-guide.webp" alt="Guide" width="260"> |
+
+</details>
 
 ---
 
 ## Installation & Quick Start
 
-1. Download **`ZiloreMiniMap-Setup-v0.0.15.exe`** (or portable **`ZiloreMiniMap.zip`**) from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) or [minimap.zilore.app/en](https://minimap.zilore.app/en/).
-2. Launch `ZiloreMiniMap` and complete the short First-Time Setup wizard (language, theme, and coordinate copy key).
-3. Keep the default coordinate copy shortcut in **SCUM** or assign your preferred key — tracking starts automatically.
+1. Download **ZiloreMiniMap Setup** (recommended — registers `zilore://` deep-links) or **Portable ZIP** from [Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
+2. Set SCUM Video mode to **Windowed Fullscreen (Borderless)**.
+3. For zero stray `/` in chat, we recommend binding *Copy Location* to **`F11`** in SCUM and in **ZiloreMiniMap → Settings → Hotkeys**.
+
+<details>
+<summary><strong>⌨️ Essential Hotkeys (click to expand)</strong></summary>
+<br>
+
+- `Alt+M` — toggle independent SCUM full map
+- `F1` — 9-language Hotkeys Guide (`Shift+F1` — full User Guide)
+- `Ctrl+F` — instant search for bunkers, POIs, and sectors
+- `K` — distance & bearing ruler · `F` — aviation mode · `V` — voice navigator
+- `Ctrl+Z` / `Ctrl+Y` — undo / redo route edits · `Alt+1…5` — zone layers
+
+</details>
 
 ---
 
 ## Featured Partner Server · SCUM GRAND LIGHT (Project GRAND)
 
-<table>
-  <tr>
-    <td width="96" align="center"><a href="https://wargm.ru/server/79269/shop"><img src="website/img/partner-grand-logo.svg" alt="GRAND LIGHT" width="76"/></a></td>
-    <td>
-      <b>GRAND LIGHT [PVE, Custom Loot x5, Skills x10, Mods, Mechs B2/Z1]</b> · <code>195.18.27.162:7009</code><br/>
-      100% PVE with zero PvP zones, 400+ custom quests, custom farming, vehicle damage OFF, and scheduled 3-hour MSK restarts.<br/>
-      <a href="https://wargm.ru/server/79269/shop"><b>WARGM Shop (Auto-Delivery)</b></a> · <a href="https://minimap.zilore.app/en/grand/"><b>Server Showcase</b></a> · <a href="https://discord.gg/6DK8uQuMVc"><b>GRAND Discord</b></a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://minimap.zilore.app/en/grand/"><img src="website/img/partner-grand-logo.svg" alt="SCUM GRAND LIGHT" height="36"></a>
+</p>
+
+Original PvE SCUM community server: **`195.18.27.162:7009`** · [Server Shop](https://wargm.ru/server/79269/shop) · [Partner Page](https://minimap.zilore.app/en/grand/).
 
 ---
 
 ## Support & Community
 
-- **Website & Docs:** [minimap.zilore.app/en](https://minimap.zilore.app/en/) · [User Guide](https://minimap.zilore.app/en/guide/)
-- **Discord:** [Join Discord Server](https://discord.gg/xbWXKahvS)
-- **Email:** support@zilore.app
+* 🌐 Website: [minimap.zilore.app/en/](https://minimap.zilore.app/en/) · Squad Portal: [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/)
+* 💬 Discord Community: [discord.gg/xbWXKahvS](https://discord.gg/xbWXKahvS) · ✉️ Support: `support@zilore.app`
+* © 2026–2027 Zilore · Happy New Year 2027!
