@@ -25,14 +25,14 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0016r1" as="style">
-  <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
+  <link rel="preload" href="/css/style.css?v=0016r2" as="style">
+  <link rel="preload" href="/img/tactical-preview.svg?v=0016r2" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
-  <link rel="icon" href="/favicon.ico?v=0010r49" sizes="any">
+  <link rel="icon" href="/favicon.ico?v=0016r2" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest?v=0010r49">
+  <link rel="manifest" href="/site.webmanifest?v=0016r2">
 
   <!-- Open Graph / Discord / Telegram -->
   <meta property="og:type" content="website">
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="Тактическая миникарта ZiloreMiniMap для SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0016r1">
+  <link rel="stylesheet" href="/css/style.css?v=0016r2">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -194,12 +194,24 @@
         </div>
 
         <div class="hero-visual">
-          <img src="/img/tactical-preview.svg?v=0010r49" alt="Интерфейс тактической карты и круглой миникарты ZiloreMiniMap поверх SCUM" width="640" height="460" fetchpriority="high" decoding="async">
+          <img src="/img/tactical-preview.svg?v=0016r2" alt="Интерфейс тактической карты и круглой миникарты ZiloreMiniMap поверх SCUM" width="640" height="460" fetchpriority="high" decoding="async">
         </div>
       </div>
     </section>
 
     <!-- Key Metrics Strip -->
+    <nav class="subnav-strip" aria-label="Подразделы страницы">
+      <div class="container subnav-pills">
+        <a href="#changelog">❄ Новое в v0.0.16</a>
+        <a href="#feat-hud">🧭 HUD и Alt+M</a>
+        <a href="#feat-squad">👥 Отряд и Discord</a>
+        <a href="#feat-nav">🛣️ Маршруты и GPS</a>
+        <a href="#feat-win11">🎨 Windows 11 и Админ</a>
+        <a href="#screenshots">📸 Галерея (28)</a>
+        <a href="/squad/">🔗 Портал /squad/</a>
+        <a href="#download">⬇ Скачать</a>
+      </div>
+    </nav>
     <section class="metrics" aria-label="Ключевые характеристики">
       <div class="container metrics-grid">
         <div class="metric-card">
@@ -282,77 +294,111 @@
     <section class="section section-alt" id="features">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Функциональность v0.0.16</span>
+          <span class="section-eyebrow">Функциональность v0.0.16 · 4 модуля</span>
           <h2 class="section-title">Ключевые возможности</h2>
           <p class="section-desc">Лёгкий внешний оверлей для SCUM без снижения FPS и без вмешательства в игру.</p>
         </div>
 
-        <div class="features-grid">
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🧭</div>
-            <h3 class="card-title">Миникарта HUD и карта Alt+M</h3>
-            <p class="card-text">Круглая или квадратная миникарта 60–144 Гц с честным скрытием поверх окон Windows.</p>
-            <ul class="card-list">
-              <li>Автозум по скорости (пешком / авто / полёт) и GPU-ускорение</li>
-              <li>Кнопка <strong>«Смерти (N)»</strong> в 1 клик и выборочная очистка меток</li>
-              <li>Независимая карта <kbd>Alt+M</kbd>, линейка, сетка и автостарт без UAC</li>
-            </ul>
-          </article>
+        <div class="feature-subsections">
+          <div class="feature-subblock" id="feat-hud">
+            <div class="feature-subhead">
+              <h3>🧭 Миникарта HUD и полная карта Alt+M</h3>
+              <span class="feature-subtag">144 Гц · Windows 11 Topmost</span>
+            </div>
+            <div class="feature-subgrid">
+              <article class="card">
+                <h4 class="card-title">Честный оверлей без просадок FPS</h4>
+                <ul class="card-list">
+                  <li>Круглая или квадратная миникарта 60–144 Гц + GPU-ускорение</li>
+                  <li>Автоскрытие над «Пуск», виджетами, UAC и полноэкранными окнами</li>
+                  <li><code>Alt+M</code> не проваливается под SCUM при клике в режиме «Только SCUM»</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h4 class="card-title">Очистка меток и Zero-UAC автостарт</h4>
+                <ul class="card-list">
+                  <li>Кнопка <strong>«Смерти (N)»</strong> в 1 клик (свои и отрядные метки)</li>
+                  <li>Выборочная очистка по пунктам и автоочистка старых смертей</li>
+                  <li>Автозапуск вместе с SCUM на чистой Windows без прав администратора</li>
+                </ul>
+              </article>
+            </div>
+          </div>
 
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">👥</div>
-            <h3 class="card-title">Отряд Live и 3-полевой мастер</h3>
-            <p class="card-text">Встроенное подключение прямо с карты <kbd>Alt+M</kbd> за 5 секунд.</p>
-            <ul class="card-list">
-              <li>3 поля: позывной, ссылка Discord/Telegram + «Вставить», сервер</li>
-              <li>Портал приглашений <a href="/squad/">/squad/</a> и ссылки <code>zilore://</code></li>
-              <li>60 FPS радар тиммейтов, общие пинги, маршруты и Direct P2P / LAN</li>
-            </ul>
-          </article>
+          <div class="feature-subblock" id="feat-squad">
+            <div class="feature-subhead">
+              <h3>👥 Командный отряд Live · Discord и Telegram</h3>
+              <span class="feature-subtag">60 FPS Радар · E2EE</span>
+            </div>
+            <div class="feature-subgrid">
+              <article class="card">
+                <h4 class="card-title">3-полевой мастер прямо на карте Alt+M</h4>
+                <ul class="card-list">
+                  <li>Позывной → ссылка Discord/Telegram («Вставить») → сервер или P2P</li>
+                  <li>Портал приглашений <a href="/squad/">/squad/</a> и 1-клик ссылки <code>zilore://</code></li>
+                  <li>Общие пинги, маршруты, метки смерти и ShareHub (Discord/Telegram/PNG)</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h4 class="card-title">Устойчивая связь Relay и Direct P2P</h4>
+                <ul class="card-list">
+                  <li>Поддержка <code>relay.zilore.app</code> (45 с таймаут, 15 с KeepAlive)</li>
+                  <li>Прямое шифрованное P2P-подключение и автопоиск в LAN</li>
+                  <li>Ноль лишних пересчётов чужих маршрутов на каждом кадре</li>
+                </ul>
+              </article>
+            </div>
+          </div>
 
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🛣️</div>
-            <h3 class="card-title">Офлайн-навигатор и голос</h3>
-            <p class="card-text">Дорожные маршруты без интернета, авиация и голосовой штурман.</p>
-            <ul class="card-list">
-              <li>До 32 точек маршрута с отменой <kbd>Ctrl+Z</kbd> и кодом <code>ZLR-ROUTE</code></li>
-              <li>Расширенная карточка цели, обход опасных зон и расчёт ETA</li>
-              <li>Офлайн-нейроголоса (RU/EN) и подсказки манёвров</li>
-            </ul>
-          </article>
+          <div class="feature-subblock" id="feat-nav">
+            <div class="feature-subhead">
+              <h3>🛣️ Офлайн-навигатор, часы SCUM, транспорт и GPS</h3>
+              <span class="feature-subtag">3× кэш · -95% SSD</span>
+            </div>
+            <div class="feature-subgrid">
+              <article class="card">
+                <h4 class="card-title">Быстрые маршруты и голосовой штурман</h4>
+                <ul class="card-list">
+                  <li>3× LRU-кэш (192 маршрута), до 32 точек, отмена <kbd>Ctrl+Z</kbd> и <code>ZLR-ROUTE</code></li>
+                  <li>Безопасная постановка точек у края карты и пересчёт ETA по транспорту</li>
+                  <li>Авиационный режим, офлайн-нейроголоса (RU/EN) и подсказки манёвров</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h4 class="card-title">Точные часы, транспорт !инфо и GPS</h4>
+                <ul class="card-list">
+                  <li>2-кадровые часы SCUM с защитой от дрейфа и ложных <code>01:00</code></li>
+                  <li>Независимые стрелки вашего транспорта с пользовательскими именами</li>
+                  <li>Защита чата от <code>/</code>, самовосстановление GPS и -95% записей на SSD</li>
+                </ul>
+              </article>
+            </div>
+          </div>
 
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">⌚</div>
-            <h3 class="card-title">Часы SCUM, транспорт !инфо и AI</h3>
-            <p class="card-text">Точная телеметрия сервера без лишних действий в игре.</p>
-            <ul class="card-list">
-              <li>2-кадровое считывание часов SCUM со скрытием карты при захвате</li>
-              <li>Считывание транспорта <code>!инфо</code> и смена иконки в 1 клик</li>
-              <li>Защита чата и переименования объектов от <code>/</code>, климат и Zilore AI</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🎨</div>
-            <h3 class="card-title">Windows 11 Fluent и 9 языков</h3>
-            <p class="card-text">Чёткая типографика ClearType на любых мониторах от 1080p до 4K.</p>
-            <ul class="card-list">
-              <li>4 темы (Системная, Тёмная, OLED, Светлая) и 9 языков интерфейса</li>
-              <li>Справочник клавиш <kbd>F1</kbd> с проверкой конфликтов SCUM</li>
-              <li>Бэкап профиля в ZIP, ShareHub (Discord, Telegram, PNG) и автообновление</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="feature-icon" aria-hidden="true">🧩</div>
-            <h3 class="card-title">Зоны, POI и инструменты админа</h3>
-            <p class="card-text">Гибкие слои зон серверов и современная панель администратора SCUM.</p>
-            <ul class="card-list">
-              <li>Импорт зон <code>.tsv</code>, быстрые слои <kbd>Alt+1–5</kbd> и автоочистка смертей</li>
-              <li>Умная кластеризация POI и мгновенный поиск <kbd>Ctrl+F</kbd></li>
-              <li>Профиль игрока, админ-консоль, база игроков и <code>Spawn Cart</code></li>
-            </ul>
-          </article>
+          <div class="feature-subblock" id="feat-win11">
+            <div class="feature-subhead">
+              <h3>🎨 Windows 11 Fluent, зоны и админ-модуль</h3>
+              <span class="feature-subtag">9 языков · 4 темы</span>
+            </div>
+            <div class="feature-subgrid">
+              <article class="card">
+                <h4 class="card-title">Чёткий интерфейс и 9 языков</h4>
+                <ul class="card-list">
+                  <li>4 живые темы (Системная, Тёмная, OLED, Светлая) и чёткий ClearType</li>
+                  <li>9-язычный справочник клавиш <kbd>F1</kbd> с проверкой конфликтов SCUM</li>
+                  <li>Бэкап всего профиля в ZIP (1 клик) и безопасное автообновление</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h4 class="card-title">Зоны серверов, POI и инструменты админа</h4>
+                <ul class="card-list">
+                  <li>Импорт зон <code>.tsv</code>, слои <kbd>Alt+1–5</kbd> и быстрый поиск <kbd>Ctrl+F</kbd></li>
+                  <li>Умная кластеризация POI, климат и ИИ-помощник Zilore AI</li>
+                  <li>Профиль игрока, админ-консоль, база игроков и <code>Spawn Cart</code></li>
+                </ul>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -363,7 +409,7 @@
     <section class="section" id="screenshots">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Живой интерфейс · 18 скриншотов + 8 карточек v0.0.16</span>
+          <span class="section-eyebrow">Живой интерфейс · 18 скриншотов + 10 карточек v0.0.16</span>
           <h2 class="section-title">Скриншоты ZiloreMiniMap v0.0.16</h2>
           <p class="section-desc">Реальные кадры работы программы в Windows 11: HUD-миникарта, системный трей, мастер запуска и все 10 разделов настроек. Нажмите на любой скриншот для просмотра в полном размере — работает мгновенно без JavaScript.</p>
         </div>
@@ -376,7 +422,7 @@
         <input type="radio" name="gal-filter" id="gal-ui" class="sr-only-radio">
 
         <div class="gallery-tabs" id="screenshots-grid" role="tablist" aria-label="Фильтр скриншотов">
-          <label for="gal-all">Все (26)</label>
+          <label for="gal-all">Все (28)</label>
           <label for="gal-hud">HUD, Трей и Старт (5)</label>
           <label for="gal-map">Вид, GPS и Клавиши (4)</label>
           <label for="gal-audio">Голос и Транспорт (3)</label>
@@ -385,6 +431,28 @@
         </div>
 
         <div class="gallery-grid">
+          <article class="shot-card" data-cat="hud">
+            <a class="shot-link" href="#shot-v16-perf">
+              <img src="/img/preview-v16-perf-topmost.svg" alt="v0.0.16 — 144 Гц оптимизация, -95% SSD и работа поверх окон Windows 11" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.16 · Производительность</span>
+              <h3 class="shot-title">144 Гц, -95% SSD и режим поверх окон</h3>
+              <p class="shot-desc">3× кэш маршрутов, 0 B/кадр для чужих маршрутов и стабильная работа Alt+M в Windows 11.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v16-gps">
+              <img src="/img/preview-v16-routing-gps.svg" alt="v0.0.16 — Часы SCUM, независимые стрелки транспорта, маршруты и GPS" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Увеличить</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">Новинка v0.0.16 · Навигация и GPS</span>
+              <h3 class="shot-title">Часы SCUM, транспорт и самовосстановление GPS</h3>
+              <p class="shot-desc">Защита калибровки часов, независимые стрелки машин и безопасная постановка точек у края карты.</p>
+            </div>
+          </article>
           <article class="shot-card" data-cat="squad">
             <a class="shot-link" href="#shot-v15-squad">
               <img src="/img/preview-v15-squad-wizard.svg" alt="Встроенный 3-полевой мастер отряда на карте Alt+M" width="1120" height="630" loading="lazy" decoding="async">
@@ -431,7 +499,7 @@
           </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-hud" aria-label="🔍 Увеличить: Круглая HUD-миникарта поверх SCUM">
-              <img src="/img/screenshots/01-hud-minimap.webp?v=0010r49" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async">
+              <img src="/img/screenshots/01-hud-minimap.webp?v=0016r2" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -442,7 +510,7 @@
           </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-tray" aria-label="🔍 Увеличить: Fluent-меню системного трея">
-              <img src="/img/screenshots/02-tray-flyout.webp?v=0010r49" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async">
+              <img src="/img/screenshots/02-tray-flyout.webp?v=0016r2" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -453,7 +521,7 @@
           </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-wizard-1" aria-label="🔍 Увеличить: Мастер первичной настройки — Старт">
-              <img src="/img/screenshots/03-onboarding-step1.webp?v=0010r49" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async">
+              <img src="/img/screenshots/03-onboarding-step1.webp?v=0016r2" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -464,7 +532,7 @@
           </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-wizard-2" aria-label="🔍 Увеличить: Мастер настройки — Клавиши и проверка">
-              <img src="/img/screenshots/04-onboarding-step2.webp?v=0010r49" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async">
+              <img src="/img/screenshots/04-onboarding-step2.webp?v=0016r2" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -475,7 +543,7 @@
           </article>
           <article class="shot-card" data-cat="hud">
             <a class="shot-link" href="#shot-eula" aria-label="🔍 Увеличить: Соглашение и политика EAC-Safe">
-              <img src="/img/screenshots/05-eula-security.webp?v=0010r49" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async">
+              <img src="/img/screenshots/05-eula-security.webp?v=0016r2" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -486,7 +554,7 @@
           </article>
           <article class="shot-card" data-cat="map">
             <a class="shot-link" href="#shot-general" aria-label="🔍 Увеличить: Общие настройки и профиль">
-              <img src="/img/screenshots/06-settings-general.webp?v=0010r49" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async">
+              <img src="/img/screenshots/06-settings-general.webp?v=0016r2" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -497,7 +565,7 @@
           </article>
           <article class="shot-card" data-cat="map">
             <a class="shot-link" href="#shot-appearance" aria-label="🔍 Увеличить: Внешний вид, темы и живое превью HUD">
-              <img src="/img/screenshots/07-settings-appearance.webp?v=0010r49" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async">
+              <img src="/img/screenshots/07-settings-appearance.webp?v=0016r2" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -508,7 +576,7 @@
           </article>
           <article class="shot-card" data-cat="map">
             <a class="shot-link" href="#shot-gps" aria-label="🔍 Увеличить: Точный GPS, авиация и анализ ветра">
-              <img src="/img/screenshots/08-settings-gps.webp?v=0010r49" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async">
+              <img src="/img/screenshots/08-settings-gps.webp?v=0016r2" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -519,7 +587,7 @@
           </article>
           <article class="shot-card" data-cat="map">
             <a class="shot-link" href="#shot-hotkeys" aria-label="🔍 Увеличить: Горячие клавиши и слои Alt+1..5">
-              <img src="/img/screenshots/12-settings-hotkeys.webp?v=0010r49" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/12-settings-hotkeys.webp?v=0016r2" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -530,7 +598,7 @@
           </article>
           <article class="shot-card" data-cat="audio">
             <a class="shot-link" href="#shot-audio-1" aria-label="🔍 Увеличить: Аудио навигация и нейро-TTS">
-              <img src="/img/screenshots/09-settings-audio-tts.webp?v=0010r49" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/09-settings-audio-tts.webp?v=0016r2" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -541,7 +609,7 @@
           </article>
           <article class="shot-card" data-cat="audio">
             <a class="shot-link" href="#shot-audio-2" aria-label="🔍 Увеличить: Голосовые пакеты и студийный DSP">
-              <img src="/img/screenshots/10-settings-audio-packs.webp?v=0010r49" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/10-settings-audio-packs.webp?v=0016r2" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -552,7 +620,7 @@
           </article>
           <article class="shot-card" data-cat="audio">
             <a class="shot-link" href="#shot-transport" aria-label="🔍 Увеличить: Студия озвучки транспорта v2">
-              <img src="/img/screenshots/11-settings-transport-voice.webp?v=0010r49" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/11-settings-transport-voice.webp?v=0016r2" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -563,7 +631,7 @@
           </article>
           <article class="shot-card" data-cat="squad">
             <a class="shot-link" href="#shot-squad-1" aria-label="🔍 Увеличить: Отряд — Группы и Discord-инвайты">
-              <img src="/img/screenshots/13-settings-squad-groups.webp?v=0010r49" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/13-settings-squad-groups.webp?v=0016r2" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -574,7 +642,7 @@
           </article>
           <article class="shot-card" data-cat="squad">
             <a class="shot-link" href="#shot-squad-2" aria-label="🔍 Увеличить: Отряд — NAT, P2P и свой Relay-сервер">
-              <img src="/img/screenshots/14-settings-squad-relay.webp?v=0010r49" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/14-settings-squad-relay.webp?v=0016r2" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -585,7 +653,7 @@
           </article>
           <article class="shot-card" data-cat="ui">
             <a class="shot-link" href="#shot-tools-1" aria-label="🔍 Увеличить: Инструменты — Обновления и Облачный бэкап">
-              <img src="/img/screenshots/15-settings-tools-cloud.webp?v=0010r49" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/15-settings-tools-cloud.webp?v=0016r2" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -596,7 +664,7 @@
           </article>
           <article class="shot-card" data-cat="ui">
             <a class="shot-link" href="#shot-tools-2" aria-label="🔍 Увеличить: Инструменты — Режим админа и кэши">
-              <img src="/img/screenshots/16-settings-tools-admin.webp?v=0010r49" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/16-settings-tools-admin.webp?v=0016r2" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -607,7 +675,7 @@
           </article>
           <article class="shot-card" data-cat="ui">
             <a class="shot-link" href="#shot-logs" aria-label="🔍 Увеличить: Журнал диагностики и целостность">
-              <img src="/img/screenshots/17-settings-logs-security.webp?v=0010r49" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/17-settings-logs-security.webp?v=0016r2" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -618,7 +686,7 @@
           </article>
           <article class="shot-card" data-cat="ui">
             <a class="shot-link" href="#shot-guide" aria-label="🔍 Увеличить: Встроенное руководство пользователя">
-              <img src="/img/screenshots/18-settings-user-guide.webp?v=0010r49" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async">
+              <img src="/img/screenshots/18-settings-user-guide.webp?v=0016r2" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async">
               <span class="shot-zoom-badge">🔍 Увеличить</span>
             </a>
             <div class="shot-body">
@@ -678,7 +746,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">1 / 18 — Круглая HUD-миникарта поверх SCUM</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-guide" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tray" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/01-hud-minimap.webp?v=0010r49" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/01-hud-minimap.webp?v=0016r2" alt="Круглая HUD-миникарта поверх SCUM" width="240" height="344" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Компактный игровой оверлей с вращающимся компасом N/S/E/W, сектором, телеметрией скорости и строкой состояния.</div>
           </div>
         </div>
@@ -686,7 +754,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">2 / 18 — Fluent-меню системного трея</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-hud" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-wizard-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/02-tray-flyout.webp?v=0010r49" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/02-tray-flyout.webp?v=0016r2" alt="Fluent-меню системного трея" width="384" height="747" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Мгновенное управление картой, оверлеем, темами оформления, отрядом, голосовым штурманом и обновлениями в 1 клик.</div>
           </div>
         </div>
@@ -694,7 +762,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">3 / 18 — Мастер первичной настройки — Старт</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tray" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-wizard-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/03-onboarding-step1.webp?v=0010r49" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/03-onboarding-step1.webp?v=0016r2" alt="Мастер первичной настройки — Старт" width="1120" height="730" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Пошаговая настройка ZiloreMiniMap при первом запуске: выбор языка, режима Borderless в SCUM и базовых параметров.</div>
           </div>
         </div>
@@ -702,7 +770,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">4 / 18 — Мастер настройки — Клавиши и проверка</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-wizard-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-eula" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/04-onboarding-step2.webp?v=0010r49" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/04-onboarding-step2.webp?v=0016r2" alt="Мастер настройки — Клавиши и проверка" width="1120" height="730" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Настройка клавиши Copy Location (включая TKL-пресеты без Numpad) и проверка захвата координат перед игрой.</div>
           </div>
         </div>
@@ -710,7 +778,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">5 / 18 — Соглашение и политика EAC-Safe</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-wizard-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-general" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/05-eula-security.webp?v=0010r49" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/05-eula-security.webp?v=0016r2" alt="Соглашение и политика EAC-Safe" width="740" height="600" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Прозрачные условия использования, гарантия нулевого чтения памяти игры и защита локальных данных пользователя.</div>
           </div>
         </div>
@@ -718,7 +786,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">6 / 18 — Общие настройки и профиль</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-eula" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-appearance" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/06-settings-general.webp?v=0010r49" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/06-settings-general.webp?v=0016r2" alt="Общие настройки и профиль" width="1133" height="843" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Выбор любого из 9 языков интерфейса (1 068 ключей), автозапуск вместе с SCUM, мастер настройки и сброс профиля.</div>
           </div>
         </div>
@@ -726,7 +794,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">7 / 18 — Внешний вид, темы и живое превью HUD</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-general" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-gps" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/07-settings-appearance.webp?v=0010r49" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/07-settings-appearance.webp?v=0016r2" alt="Внешний вид, темы и живое превью HUD" width="1133" height="843" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Переключение Светлой, Тёмной, OLED и Системной тем без перезапуска, настройка размера радара, сетки 5×5, GPU и часов.</div>
           </div>
         </div>
@@ -734,7 +802,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">8 / 18 — Точный GPS, авиация и анализ ветра</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-appearance" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-hotkeys" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/08-settings-gps.webp?v=0010r49" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/08-settings-gps.webp?v=0016r2" alt="Точный GPS, авиация и анализ ветра" width="1133" height="843" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Движок Dead-Reckoning, привязка к дорогам, автозум по скорости, авиационный режим ВПП и баллистика ветра.</div>
           </div>
         </div>
@@ -742,7 +810,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">9 / 18 — Горячие клавиши и слои Alt+1..5</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-gps" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-audio-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/12-settings-hotkeys.webp?v=0010r49" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/12-settings-hotkeys.webp?v=0016r2" alt="Горячие клавиши и слои Alt+1..5" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Настройка биндов карты, быстрые слои, автопроверка конфликтов с Input.ini SCUM и безопасные пресеты для TKL.</div>
           </div>
         </div>
@@ -750,7 +818,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">10 / 18 — Аудио навигация и нейро-TTS</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-hotkeys" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-audio-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/09-settings-audio-tts.webp?v=0010r49" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/09-settings-audio-tts.webp?v=0016r2" alt="Аудио навигация и нейро-TTS" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Выбор аудиоустройства WASAPI/WaveOut, управление громкостью, переключение Windows OneCore и офлайн-нейроголоса Piper.</div>
           </div>
         </div>
@@ -758,7 +826,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">11 / 18 — Голосовые пакеты и студийный DSP</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-audio-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-transport" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/10-settings-audio-packs.webp?v=0010r49" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/10-settings-audio-packs.webp?v=0016r2" alt="Голосовые пакеты и студийный DSP" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Выбор профиля звучания (Студийная чёткость / Рация / Тёплый), классические MP3-пакеты и проверка озвучки.</div>
           </div>
         </div>
@@ -766,7 +834,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">12 / 18 — Студия озвучки транспорта v2</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-audio-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-squad-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/11-settings-transport-voice.webp?v=0010r49" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/11-settings-transport-voice.webp?v=0016r2" alt="Студия озвучки транспорта v2" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Отдельные голосовые профили для авто, мотоцикла, самолёта, лодки и пешего хода с режимом тишины в бою.</div>
           </div>
         </div>
@@ -774,7 +842,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">13 / 18 — Отряд — Группы и Discord-инвайты</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-transport" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-squad-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/13-settings-squad-groups.webp?v=0010r49" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/13-settings-squad-groups.webp?v=0016r2" alt="Отряд — Группы и Discord-инвайты" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Создание шифрованных групп по коду MM1-..., приглашения в Discord, частота обновления 45 мс и 60 FPS предиктор.</div>
           </div>
         </div>
@@ -782,7 +850,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">14 / 18 — Отряд — NAT, P2P и свой Relay-сервер</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-squad-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tools-1" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/14-settings-squad-relay.webp?v=0010r49" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/14-settings-squad-relay.webp?v=0016r2" alt="Отряд — NAT, P2P и свой Relay-сервер" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Dual-Stack IPv4/IPv6, диагностика CGNAT/UPnP, прямой P2P и подключение к собственному Relay-серверу с обходом DPI.</div>
           </div>
         </div>
@@ -790,7 +858,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">15 / 18 — Инструменты — Обновления и Облачный бэкап</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-squad-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-tools-2" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/15-settings-tools-cloud.webp?v=0010r49" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/15-settings-tools-cloud.webp?v=0016r2" alt="Инструменты — Обновления и Облачный бэкап" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Проверка подписанных обновлений, локальный ZIP-бэкап и синхронизация с Google Drive, Яндекс Диском, Mail.ru, MEGA и Dropbox.</div>
           </div>
         </div>
@@ -798,7 +866,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">16 / 18 — Инструменты — Режим админа и кэши</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tools-1" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-logs" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/16-settings-tools-admin.webp?v=0010r49" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/16-settings-tools-admin.webp?v=0016r2" alt="Инструменты — Режим админа и кэши" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Инструменты администратора SCUM, встроенный профилировщик FPS и быстрая очистка временных кэшей и иконок.</div>
           </div>
         </div>
@@ -806,7 +874,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">17 / 18 — Журнал диагностики и целостность</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-tools-2" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-guide" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/17-settings-logs-security.webp?v=0010r49" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/17-settings-logs-security.webp?v=0016r2" alt="Журнал диагностики и целостность" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Фильтрация событий по 7 подсистемам, автоматическая маскировка личных данных, выгрузка ZIP-отчёта и проверка подписи.</div>
           </div>
         </div>
@@ -814,7 +882,7 @@
           <a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть просмотр"></a>
           <div class="lightbox-dialog">
             <div class="lightbox-bar"><span class="lightbox-title">18 / 18 — Встроенное руководство пользователя</span><div class="lightbox-controls"><a class="lightbox-btn" href="#shot-logs" aria-label="Previous">←</a><a class="lightbox-btn" href="#shot-hud" aria-label="Next">→</a><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div>
-            <div class="lightbox-media"><img src="/img/screenshots/18-settings-user-guide.webp?v=0010r49" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async"></div>
+            <div class="lightbox-media"><img src="/img/screenshots/18-settings-user-guide.webp?v=0016r2" alt="Встроенное руководство пользователя" width="1120" height="810" loading="lazy" decoding="async"></div>
             <div class="lightbox-caption">Интерактивная справка прямо внутри настроек: 10 глав с поиском, горячими клавишами и советами по настройке SCUM.</div>
           </div>
         </div>
@@ -1055,7 +1123,7 @@
           <div class="partner-hero">
             <div>
               <div class="partner-brand-row">
-                <img class="partner-logo" src="/img/partner-grand-logo.svg?v=0010r49" alt="Эмблема сервера SCUM GRAND LIGHT" width="60" height="60" loading="lazy" decoding="async">
+                <img class="partner-logo" src="/img/partner-grand-logo.svg?v=0016r2" alt="Эмблема сервера SCUM GRAND LIGHT" width="60" height="60" loading="lazy" decoding="async">
                 <div>
                   <div class="release-meta-row">
                     <span class="partner-pill partner-pill-live"><span class="status-dot" aria-hidden="true"></span>PVE · Без PvP</span>
@@ -1087,13 +1155,13 @@
               </div>
             </div>
             <a class="partner-banner-wrap" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external" aria-label="Открыть официальный магазин SCUM GRAND LIGHT на WARGM">
-              <img src="/img/partner-grand-banner.svg?v=0010r49" alt="Баннер сервера SCUM GRAND LIGHT: PVE, Loot x5, Skills x10, 400+ квестов и магазин WARGM" width="800" height="440" loading="lazy" decoding="async">
+              <img src="/img/partner-grand-banner.svg?v=0016r2" alt="Баннер сервера SCUM GRAND LIGHT: PVE, Loot x5, Skills x10, 400+ квестов и магазин WARGM" width="800" height="440" loading="lazy" decoding="async">
             </a>
           </div>
           <div class="partner-shop-grid">
             <a class="partner-shop-card" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">
               <div class="partner-shop-head">
-                <img class="partner-cat-icon" src="/img/partner-grand-icon-vehicle.svg?v=0010r49" alt="Транспорт и авиация" width="38" height="38" loading="lazy" decoding="async">
+                <img class="partner-cat-icon" src="/img/partner-grand-icon-vehicle.svg?v=0016r2" alt="Транспорт и авиация" width="38" height="38" loading="lazy" decoding="async">
                 <h4 class="partner-shop-title">Транспорт и Авиация</h4>
               </div>
               <p class="partner-shop-desc">Бычок, Лайка, Volkswagen, Урал, квадроцикл, трактор, самолёт, гидроплан и лодки с автовыдачей.</p>
@@ -1101,7 +1169,7 @@
             </a>
             <a class="partner-shop-card" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">
               <div class="partner-shop-head">
-                <img class="partner-cat-icon" src="/img/partner-grand-icon-gear.svg?v=0010r49" alt="Невесомое оружие и броня" width="38" height="38" loading="lazy" decoding="async">
+                <img class="partner-cat-icon" src="/img/partner-grand-icon-gear.svg?v=0016r2" alt="Невесомое оружие и броня" width="38" height="38" loading="lazy" decoding="async">
                 <h4 class="partner-shop-title">Кейсы и Оружие 1 г</h4>
               </div>
               <p class="partner-shop-desc">Невесомый Баррет и РПГ, АК-47 гравированный 1г, Золотая катана, броня T2/T3, костюм АнтиЗомби и кейсы.</p>
@@ -1109,7 +1177,7 @@
             </a>
             <a class="partner-shop-card" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">
               <div class="partner-shop-head">
-                <img class="partner-cat-icon" src="/img/partner-grand-icon-skills.svg?v=0010r49" alt="Прокачка и навыки" width="38" height="38" loading="lazy" decoding="async">
+                <img class="partner-cat-icon" src="/img/partner-grand-icon-skills.svg?v=0016r2" alt="Прокачка и навыки" width="38" height="38" loading="lazy" decoding="async">
                 <h4 class="partner-shop-title">Прокачка и Мастер</h4>
               </div>
               <p class="partner-shop-desc">Фулл прокачка 8-5-5-5, 8 Интеллекта навсегда, все навыки на МАСТЕР, заряженные модули и отмычки.</p>
@@ -1117,7 +1185,7 @@
             </a>
             <a class="partner-shop-card" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">
               <div class="partner-shop-head">
-                <img class="partner-cat-icon" src="/img/partner-grand-icon-base.svg?v=0010r49" alt="База и наборы" width="38" height="38" loading="lazy" decoding="async">
+                <img class="partner-cat-icon" src="/img/partner-grand-icon-base.svg?v=0016r2" alt="База и наборы" width="38" height="38" loading="lazy" decoding="async">
                 <h4 class="partner-shop-title">База, Страховка и Наборы</h4>
               </div>
               <p class="partner-shop-desc">Апгрейд и сохранение базы, база на воде/в воздухе, страховка авто, White listed, наборы стройки и KillBox.</p>
@@ -1257,5 +1325,7 @@
 <div class="lightbox" id="shot-v15-cleanup" role="dialog" aria-label="Смерти (N) в 1 клик и очистка по пунктам"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.16 — Смерти (N) в 1 клик и очистка по пунктам</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-death-cleanup.svg" alt="Очистка меток смерти в 1 клик" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
 <div class="lightbox" id="shot-v15-target" role="dialog" aria-label="Карточка цели, !инфо и часы SCUM"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.16 — Карточка цели, !инфо и часы SCUM</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-target-vehicles.svg" alt="Карточка цели, !инфо и часы SCUM" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
 <div class="lightbox" id="shot-v15-autolaunch" role="dialog" aria-label="Автостарт без UAC и режим Только SCUM"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.16 — Автостарт без UAC и режим «Только SCUM»</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v15-autolaunch.svg" alt="Автостарт без UAC" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v16-perf" role="dialog" aria-label="v0.0.16 — 144 Гц, -95% SSD и режим поверх окон"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.16 — 144 Гц, -95% SSD и режим поверх окон Windows 11</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v16-perf-topmost.svg" alt="v0.0.16 Производительность и Topmost" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
+<div class="lightbox" id="shot-v16-gps" role="dialog" aria-label="v0.0.16 — Часы SCUM, транспорт, маршруты и GPS"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Закрыть"></a><div class="lightbox-dialog"><div class="lightbox-bar"><span class="lightbox-title">v0.0.16 — Часы SCUM, транспорт, маршруты и GPS</span><div class="lightbox-controls"><a class="lightbox-btn" href="#screenshots-grid">✕ Закрыть</a></div></div><div class="lightbox-media"><img src="/img/preview-v16-routing-gps.svg" alt="v0.0.16 Часы, транспорт и GPS" width="1120" height="630" loading="lazy" decoding="async"></div></div></div>
 </body>
 </html>

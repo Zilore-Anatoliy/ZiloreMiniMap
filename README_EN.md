@@ -6,7 +6,7 @@
   <img alt="ZiloreMiniMap v0.0.16 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
 </picture>
 
-<br>
+<img src="website/img/newyear-garland-2027.svg" alt="New Year 2027 Animated Garland" width="100%" height="26">
 
 ### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.16 (Winter Edition)
 
@@ -40,30 +40,30 @@
 
 <!-- RELEASE_NOTES_START -->
 ### ZiloreMiniMap v0.0.16 (Winter Edition · 2026-12-12)
-- **Performance & SSD Optimization:** tripled the road route cache, eliminated per-frame squad route GC churn at 60–144 Hz, and reduced background diagnostic disk writes by over 95%.
+- **Performance & SSD Optimization:** tripled the road route cache (192 routes), eliminated per-frame squad route GC churn at 60–144 Hz, and reduced background diagnostic disk writes by over 95%.
 - **Rock-Solid Windows 11 Always-On-Top:** fixed `Alt+M` full map dropping behind SCUM when clicked in Game-Only mode, added Smart-mode HUD auto-hide over fullscreen apps, and expanded Start, Widgets & UAC yield.
 - **Accurate SCUM Watch & Vehicle Display:** prevents cross-session clock speed drift and false `01:00` battery misreads; your vehicle edge arrows now display independently of Squad HUD settings with custom names and clean restart state.
-- **Routing, Navigation & GPS:** border-safe route stop clamping, live ETA refresh on transport profile switches, automatic GPS self-recovery, plus the 3-field `Alt+M` squad wizard, 1-click death cleanup, and Zero-UAC auto-launch.
+- **Routing, Squad & GPS:** border-safe route stop clamping, live ETA refresh on transport profile switches, automatic GPS self-recovery, embedded 3-field `Alt+M` squad wizard, 1-click death cleanup (local + squad), and Zero-UAC auto-launch.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## What's New in v0.0.16 (Visual Highlights)
+## Visual Highlights · v0.0.16
 
-| Embedded 3-Field Squad Wizard (`Alt+M`) | 1-Click Death Clear & Selective Cleanup |
+| 144 Hz, -95% SSD & Win11 Topmost | SCUM Watch, Vehicles & GPS |
 | :---: | :---: |
+| <img src="website/img/preview-v16-perf-topmost.svg" alt="v0.0.16 Performance and Topmost" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="v0.0.16 Watch Clock, Vehicles and GPS" width="440"> |
+| **Embedded 3-Field Squad Wizard (`Alt+M`)** | **1-Click Death Clear & Selective Cleanup** |
 | <img src="website/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard" width="440"> | <img src="website/img/preview-v15-death-cleanup.svg" alt="Death Marker Cleanup" width="440"> |
-| **Target Card, `!info` Vehicles & Watch OCR** | **Zero-UAC Auto-Launch & Game-Only HUD** |
-| <img src="website/img/preview-v15-target-vehicles.svg" alt="Target Card and Telemetry" width="440"> | <img src="website/img/preview-v15-autolaunch.svg" alt="Zero-UAC Auto-Launch" width="440"> |
 
 ---
 
 ## Key Features
 
-* **HUD Minimap & Independent `Alt+M` Full Map:** circular or square 60–144 Hz radar, speed-adaptive zoom, GPU acceleration, and true Game-Only auto-hide over Start/Explorer.
-* **Squad for Discord & Telegram ([minimap.zilore.app/squad/](https://minimap.zilore.app/squad/)):** 3-field quick wizard inside `Alt+M`, end-to-end encryption, 60 FPS radar, shared pings, `zilore://` deep-links, and Direct **P2P / LAN**.
-* **Offline Road Navigator & Voice Co-Pilot:** up to 32 multi-stop waypoints with `Ctrl+Z` undo, `ZLR-ROUTE` sharing, aviation mode, and offline neural voices (EN/RU).
-* **SCUM Watch, `!info` Vehicles & 9 Languages:** 2-frame wristwatch sync, vehicle import with 1-click icon cycling, climate, Zilore AI, 9 UI languages, and 4 Fluent themes (System, Dark, OLED, Light).
+* **HUD Minimap & Independent `Alt+M` Full Map:** circular or square 60–144 Hz radar, GPU acceleration, speed-adaptive zoom, true Game-Only auto-hide, and Zero-UAC auto-launch.
+* **Squad for Discord & Telegram ([minimap.zilore.app/squad/](https://minimap.zilore.app/squad/)):** 3-field quick wizard inside `Alt+M`, 60 FPS encrypted radar, `zilore://` deep-links, resilient `relay.zilore.app` sessions, and Direct **P2P / LAN**.
+* **Offline Road Navigator & Voice Co-Pilot:** 3x route cache, up to 32 waypoints with `Ctrl+Z` undo, `ZLR-ROUTE` sharing, aviation mode, and offline neural voices (EN/RU).
+* **SCUM Watch, `!info` Vehicles & 9 Languages:** drift-free 2-frame watch sync, independent vehicle edge arrows, climate, Zilore AI, 9 UI languages, and 4 Fluent themes (System, Dark, OLED, Light).
 
 ---
 
@@ -95,16 +95,15 @@
 
 ## Installation & Quick Start
 
-1. Download **ZiloreMiniMap Setup** (recommended — registers `zilore://` deep-links) or **Portable ZIP** from [Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
+1. Download **ZiloreMiniMap Setup** (registers 1-click `zilore://` deep-links) or **Portable ZIP** from [Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
 2. Set SCUM Video mode to **Windowed Fullscreen (Borderless)**.
-3. For zero stray `/` in chat, we recommend binding *Copy Location* to **`F11`** in SCUM and in **ZiloreMiniMap → Settings → Hotkeys**.
+3. We recommend binding *Copy Location* to **`F11`** in SCUM and in **ZiloreMiniMap → Settings → Hotkeys**.
 
 <details>
 <summary><strong>⌨️ Essential Hotkeys (click to expand)</strong></summary>
 <br>
 
-- `Alt+M` — toggle independent SCUM full map
-- `F1` — 9-language Hotkeys Guide (`Shift+F1` — full User Guide)
+- `Alt+M` — independent SCUM full map · `F1` — 9-language Hotkeys Guide
 - `Ctrl+F` — instant search for bunkers, POIs, and sectors
 - `K` — distance & bearing ruler · `F` — aviation mode · `V` — voice navigator
 - `Ctrl+Z` / `Ctrl+Y` — undo / redo route edits · `Alt+1…5` — zone layers
@@ -119,12 +118,12 @@
   <a href="https://minimap.zilore.app/en/grand/"><img src="website/img/partner-grand-logo.svg" alt="SCUM GRAND LIGHT" height="36"></a>
 </p>
 
-Original PvE SCUM community server: **`195.18.27.162:7009`** · [Server Shop](https://wargm.ru/server/79269/shop) · [Partner Page](https://minimap.zilore.app/en/grand/).
+Original PvE SCUM server: **`195.18.27.162:7009`** · [Server Shop](https://wargm.ru/server/79269/shop) · [Partner Page](https://minimap.zilore.app/en/grand/).
 
 ---
 
 ## Support & Community
 
 * 🌐 Website: [minimap.zilore.app/en/](https://minimap.zilore.app/en/) · Squad Portal: [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/)
-* 💬 Discord Community: [discord.gg/xbWXKahvS](https://discord.gg/xbWXKahvS) · ✉️ Support: `support@zilore.app`
+* 💬 Discord: [discord.gg/xbWXKahvS](https://discord.gg/xbWXKahvS) · ✉️ Support: `support@zilore.app`
 * © 2026–2027 Zilore · Happy New Year 2027!

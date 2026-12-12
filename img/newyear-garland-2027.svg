@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 28" width="360" height="28" role="img" aria-label="New Year 2027 Animated Garland">
+  <defs>
+    <radialGradient id="gCyan" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.95"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gGold" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gMint" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.95"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gRose" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fda4af" stop-opacity="0.95"/><stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gViol" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#d8b4fe" stop-opacity="0.95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path d="M0,4 Q45,16 90,6 T180,6 T270,6 T360,4" fill="none" stroke="#64748b" stroke-opacity="0.65" stroke-width="1.6"/>
+  <g>
+    <rect x="28" y="8" width="4" height="3" rx="1" fill="#475569"/><circle cx="30" cy="15" r="10" fill="url(#gCyan)"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.0s" repeatCount="indefinite"/></circle><ellipse cx="30" cy="15" rx="3.4" ry="4.6" fill="#38bdf8"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.0s" repeatCount="indefinite"/></ellipse>
+    <rect x="88" y="6" width="4" height="3" rx="1" fill="#475569"/><circle cx="90" cy="13" r="10" fill="url(#gGold)"><animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.3s" repeatCount="indefinite"/></circle><ellipse cx="90" cy="13" rx="3.4" ry="4.6" fill="#fbbf24"><animate attributeName="opacity" values="1;0.65;1" dur="2.3s" repeatCount="indefinite"/></ellipse>
+    <rect x="148" y="9" width="4" height="3" rx="1" fill="#475569"/><circle cx="150" cy="16" r="10" fill="url(#gRose)"><animate attributeName="opacity" values="0.4;0.95;0.4" dur="1.8s" repeatCount="indefinite"/></circle><ellipse cx="150" cy="16" rx="3.4" ry="4.6" fill="#f43f5e"><animate attributeName="opacity" values="0.65;1;0.65" dur="1.8s" repeatCount="indefinite"/></ellipse>
+    <rect x="208" y="7" width="4" height="3" rx="1" fill="#475569"/><circle cx="210" cy="14" r="10" fill="url(#gMint)"><animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.1s" repeatCount="indefinite"/></circle><ellipse cx="210" cy="14" rx="3.4" ry="4.6" fill="#34d399"><animate attributeName="opacity" values="1;0.65;1" dur="2.1s" repeatCount="indefinite"/></ellipse>
+    <rect x="268" y="6" width="4" height="3" rx="1" fill="#475569"/><circle cx="270" cy="13" r="10" fill="url(#gViol)"><animate attributeName="opacity" values="0.35;0.95;0.35" dur="2.4s" repeatCount="indefinite"/></circle><ellipse cx="270" cy="13" rx="3.4" ry="4.6" fill="#a855f7"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" repeatCount="indefinite"/></ellipse>
+    <rect x="328" y="8" width="4" height="3" rx="1" fill="#475569"/><circle cx="330" cy="15" r="10" fill="url(#gGold)"><animate attributeName="opacity" values="0.9;0.35;0.9" dur="1.9s" repeatCount="indefinite"/></circle><ellipse cx="330" cy="15" rx="3.4" ry="4.6" fill="#fde047"><animate attributeName="opacity" values="1;0.65;1" dur="1.9s" repeatCount="indefinite"/></ellipse>
+  </g>
+</svg>

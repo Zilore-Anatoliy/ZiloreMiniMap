@@ -394,7 +394,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 @keyframes ziloreTreeFloat{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-5px,0)}}
 @keyframes ziloreBulbPulse{0%,100%{opacity:.78;filter:brightness(1)}50%{opacity:1;filter:brightness(1.3)}}
 
-.winter-garland{height:14px;background:linear-gradient(180deg,rgba(148,163,184,.38) 0 2px,transparent 2px),radial-gradient(circle 4.5px at 14px 8px,#38bdf8 72%,transparent 100%),radial-gradient(circle 4.5px at 42px 9px,#34d399 72%,transparent 100%),radial-gradient(circle 4.5px at 70px 8px,#fbbf24 72%,transparent 100%),radial-gradient(circle 4.5px at 98px 9px,#f472b6 72%,transparent 100%),radial-gradient(circle 4.5px at 126px 8px,#ef4444 72%,transparent 100%);background-size:140px 14px;background-repeat:repeat-x;animation:ziloreBulbPulse 2.6s ease-in-out infinite}
+.winter-garland{height:24px;background:url("/img/newyear-garland-2027.svg") repeat-x top center/360px 24px;animation:ziloreBulbPulse 3.4s ease-in-out infinite;opacity:.96}
 
 .ny-tree-corner{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));width:86px;height:105px;z-index:9996;pointer-events:none;filter:drop-shadow(0 8px 18px rgba(14,165,233,.28));animation:ziloreTreeFloat 4.6s ease-in-out infinite;will-change:transform}
 .ny-tree-corner img{width:100%;height:100%;display:block;object-fit:contain}
@@ -470,4 +470,53 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 @media (min-width:2400px){
   body{font-size:1.18rem}
   .squad-wrap{max-width:1640px}
+}
+/* === ZiloreMiniMap v0.0.16-r4 Enterprise Functional Design, Subsections & Squad Tabs (Zero-JS) === */
+html{min-height:100dvh}
+.subnav-strip{border-bottom:1px solid var(--border);background:var(--surface,rgba(15,23,42,.58));backdrop-filter:blur(10px);padding:10px 0}
+.subnav-pills{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.subnav-pills a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:700;text-decoration:none;color:var(--muted);border:1px solid var(--border);background:rgba(15,23,42,.38);transition:border-color .16s,color .16s,background .16s}
+.subnav-pills a:hover,.subnav-pills a:focus-visible{color:var(--ink);border-color:#38bdf8;background:rgba(56,189,248,.14)}
+:root:has(#theme-light:checked) .subnav-pills a{background:rgba(241,245,249,.9);color:#334155}
+.feature-subsections{display:grid;gap:22px}
+.feature-subblock{border-radius:20px;padding:18px 20px;border:1px solid var(--border);background:var(--surface,rgba(15,23,42,.42))}
+.feature-subhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.feature-subhead h3{margin:0;font-size:1.08rem;display:flex;align-items:center;gap:8px;color:var(--ink)}
+.feature-subtag{font-size:.74rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(56,189,248,.14);color:#7dd3fc;border:1px solid rgba(56,189,248,.3)}
+:root:has(#theme-light:checked) .feature-subtag{color:#0369a1;background:rgba(2,132,199,.1)}
+.feature-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ny-popup{border:1.5px solid rgba(251,191,36,.68);box-shadow:0 20px 48px rgba(2,6,23,.62),0 0 28px rgba(251,191,36,.18),0 0 22px rgba(56,189,248,.22)}
+.ny-popup-title{background:linear-gradient(90deg,#ffffff,#fef08a,#bae6fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root:has(#theme-light:checked) .ny-popup-title{background:none;color:#0f172a}
+/* Zero-JS Interactive Platform Tabs on /squad/ */
+.squad-tabs-bar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+.squad-tabs-bar label{padding:9px 16px;border-radius:12px;border:1px solid var(--border);background:var(--surface,rgba(15,23,42,.65));color:var(--muted);font-size:.88rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px;transition:border-color .16s,background .16s,color .16s}
+.squad-tabs-bar label:hover{border-color:#38bdf8;color:var(--ink)}
+.squad-tab-panel{display:none;border-radius:18px;padding:20px 22px;border:1px solid var(--border);background:var(--surface,rgba(15,23,42,.74));margin-bottom:20px}
+.squad-tab-panel h2{margin:0 0 10px;font-size:1.15rem}
+.squad-tab-panel ol,.squad-tab-panel ul{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--muted);line-height:1.55}
+.squad-tab-panel code{padding:2px 6px;border-radius:6px;background:rgba(56,189,248,.14);color:var(--ink);font-size:.88em;word-break:break-word}
+:root:has(#sq-tab-discord:checked) .squad-tabs-bar label[for="sq-tab-discord"],
+:root:has(#sq-tab-telegram:checked) .squad-tabs-bar label[for="sq-tab-telegram"],
+:root:has(#sq-tab-p2p:checked) .squad-tabs-bar label[for="sq-tab-p2p"],
+:root:has(#sq-tab-help:checked) .squad-tabs-bar label[for="sq-tab-help"]{background:linear-gradient(135deg,#0ea5e9,#10b981);color:#04111f;border-color:transparent}
+:root:has(#sq-tab-discord:checked) #panel-discord,
+:root:has(#sq-tab-telegram:checked) #panel-telegram,
+:root:has(#sq-tab-p2p:checked) #panel-p2p,
+:root:has(#sq-tab-help:checked) #panel-help{display:block}
+:root:has(#theme-light:checked) .squad-tab-panel{background:#ffffff;border-color:rgba(15,23,42,.12);box-shadow:0 8px 24px rgba(15,23,42,.06)}
+:root:has(#theme-oled:checked) .squad-tab-panel{background:#05070b;border-color:rgba(56,189,248,.22)}
+.squad-reliability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.squad-rel-tile{border-radius:14px;padding:14px 16px;border:1px solid var(--border);background:rgba(56,189,248,.06)}
+.squad-rel-tile strong{display:block;font-size:.96rem;color:var(--ink);margin-bottom:3px}
+.squad-rel-tile span{font-size:.84rem;color:var(--muted);line-height:1.4}
+@media (max-width:860px){
+  .feature-subgrid,.squad-reliability-grid{grid-template-columns:1fr}
+  .subnav-pills{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .subnav-pills a{white-space:nowrap}
+}
+@media (max-width:680px){
+  .squad-tabs-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .squad-tabs-bar label{justify-content:center;min-height:46px}
+  .squad-wrap{padding-bottom:84px}
 }

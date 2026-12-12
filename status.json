@@ -4,8 +4,8 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.16",
-  "patch": "v0.0.16-GA-r1",
-  "generatedUtc": "2026-12-12T17:58:00Z",
+  "patch": "v0.0.16-GA-r4",
+  "generatedUtc": "2026-12-12T21:48:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,
