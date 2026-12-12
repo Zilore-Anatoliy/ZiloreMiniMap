@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-version="v0.0.12" data-build="22012" data-release-date="2026-12-10">
+<html lang="en" data-version="v0.0.13" data-build="22013" data-release-date="2026-12-12">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0010r49" as="style">
+  <link rel="preload" href="/css/style.css?v=0013r4" as="style">
   <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="ZiloreMiniMap tactical minimap overlay for SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0010r49">
+  <link rel="stylesheet" href="/css/style.css?v=0013r4">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -60,6 +60,9 @@
   <input type="radio" name="theme" id="theme-dark" class="sr-only-radio" aria-hidden="true">
   <input type="radio" name="theme" id="theme-oled" class="sr-only-radio" aria-hidden="true">
   <input type="radio" name="theme" id="theme-light" class="sr-only-radio" aria-hidden="true">
+  <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
+  <div class="winter-garland" aria-hidden="true"></div>
+  <div class="winter-snow-layer" aria-hidden="true"></div>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -73,7 +76,7 @@
   <meta itemprop="applicationCategory" content="GameApplication">
   <meta itemprop="applicationSubCategory" content="Tactical Minimap &amp; Offline Navigator">
   <meta itemprop="url" content="https://minimap.zilore.app/en/">
-  <meta itemprop="downloadUrl" content="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/ZiloreMiniMap-Setup-v0.0.12.exe">
+  <meta itemprop="downloadUrl" content="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/ZiloreMiniMap-Setup-v0.0.13.exe">
   <meta itemprop="image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta itemprop="screenshot" content="https://minimap.zilore.app/img/og-preview.png">
   <span itemprop="author" itemscope itemtype="https://schema.org/Organization" hidden>
@@ -97,7 +100,7 @@
           <img class="brand-icon" src="/img/icon-night.png" alt="ZiloreMiniMap Logo" width="34" height="34" decoding="async">
         </picture>
         <span>ZiloreMiniMap</span>
-        <span class="version-tag">v0.0.12</span>
+        <span class="version-tag">v0.0.13</span>
       </a>
 
       <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
@@ -125,6 +128,7 @@
             <label for="theme-oled" title="Pure OLED black">OLED</label>
             <label for="theme-light" title="Light theme">☀</label>
           </div>
+          <label class="snow-toggle" for="snow-off" title="Snow">❄ Snow</label>
           <div class="lang-switch" aria-label="Language switcher">
             <a href="/" hreflang="ru" lang="ru">RU</a>
             <span class="is-active" aria-current="page">EN</span>
@@ -136,7 +140,7 @@
 
     <!-- Mobile 1-Tap Quick-Jump Bar -->
     <nav class="mobile-quickbar" aria-label="Quick navigation">
-      <a class="is-primary" href="#download">⬇ Download v0.0.12</a>
+      <a class="is-primary" href="#download">⬇ Download v0.0.13</a>
       <a href="#changelog">What's New</a>
       <a href="#features">Features</a>
       <a href="#screenshots">Screenshots</a>
@@ -164,10 +168,10 @@
             A silky 60–144+ Hz Windows 11 Fluent overlay with native Segoe UI Variable ClearType typography, offline island road routing, danger-zone avoidance, live squad radar, server clock calibration, climate awareness, and adaptive Day/Night icons — with zero game memory reading and zero DLL injection.
           </p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/ZiloreMiniMap-Setup-v0.0.12.exe" target="_blank" rel="noopener noreferrer external">
-              Download Installer v0.0.12
+            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/ZiloreMiniMap-Setup-v0.0.13.exe" target="_blank" rel="noopener noreferrer external">
+              Download Installer v0.0.13
             </a>
-            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.12" target="_blank" rel="noopener noreferrer external">
+            <a class="btn btn-secondary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">
               All GitHub Release Files
             </a>
           </div>
@@ -210,8 +214,8 @@
     <section class="section" id="changelog">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Latest Release · 2026-12-04</span>
-          <h2 class="section-title">What's New in ZiloreMiniMap v0.0.12</h2>
+          <span class="section-eyebrow">Latest Release · 2026-12-12 · Winter Edition</span>
+          <h2 class="section-title">What's New in ZiloreMiniMap v0.0.13</h2>
           <p class="section-desc">
             Cumulative release focused on in-game smoothness, native Windows 11 typography, and rock-solid stability across all displays.
           </p>
@@ -226,10 +230,13 @@
             <h3 class="card-title">Highlights of the latest update</h3>
             <ul id="release-notes-en" class="changelog-list">
               <!-- RELEASE_NOTES_EN_START -->
-            <li><strong>Map &amp; Minimap:</strong> smoother full-map zoom and panning, cleaner POI clusters and map labels, and crisp Light, Dark, and OLED overlay themes.</li>
-            <li><strong>Navigation &amp; GPS:</strong> fixed coordinate tracking pauses after in-game chat and at high driving speeds, eliminated false airplane mode triggers in fast vehicles, and improved automatic road rerouting.</li>
-            <li><strong>Game Clock, Weather &amp; Vehicles:</strong> refined wristwatch clock calibration, weather and wind tracking, and improved personal vehicle detection via <code>!info</code>.</li>
-            <li><strong>Squad &amp; Interface:</strong> faster squad position, ping, and route sync with reliable reconnection, plus expanded 9-language localization across dialogs and settings.</li>
+          <div class="winter-ribbon">❄ Winter 2026–2027 · Release v0.0.13 · Relay v16.7 · Swiss Exit v16.7 · 1125 Keys × 9 Languages · 135 Gates</div>
+          <ul class="changelog-list">
+            <li><strong>Smart Windows Overlay Behavior:</strong> in Game-Only mode the minimap, Settings, Squad Command Center, onboarding wizard, and placement editors stay normal desktop windows when SCUM is not running and never stick on top after Alt+Tab.</li>
+            <li><strong>Squad Invites for Discord &amp; Telegram:</strong> fixed room creation on self-hosted Relay, upgraded the zero-JS invite portal <a href="/squad/">minimap.zilore.app/squad/</a> with rich Discord &amp; Telegram OpenGraph cards, <code>zilore://</code> deep-links, and Direct P2P / LAN.</li>
+            <li><strong>Zilore Aegis Relay v16.7 &amp; Swiss Exit v16.7:</strong> strictly typed WAL worker (zero <code>eval</code>), non-blocking AmneziaWG 3.1 API, 20-point Swiss Exit audit, and thread-safe domain sync.</li>
+            <li><strong>9-Language Parity &amp; 144 Hz:</strong> full 9-language <code>F1</code> Hotkeys Guide (1125 keys), independent <code>Alt+M</code> full map with free cursor, and 32-stop Route Manager with <code>Ctrl+Z</code> undo.</li>
+          </ul>
           <!-- RELEASE_NOTES_EN_END -->
             </ul>
           </article>
@@ -268,7 +275,7 @@
     <section class="section section-alt" id="features">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow">Features · v0.0.12</span>
+          <span class="section-eyebrow">Features · v0.0.13</span>
           <h2 class="section-title">Everything you need to navigate the island</h2>
           <p class="section-desc">
             Engineered for responsiveness and visual clarity — zero clutter on screen and zero FPS drag in SCUM.
@@ -352,7 +359,7 @@
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">Live Interface · 18 Real Screenshots</span>
-          <h2 class="section-title">ZiloreMiniMap v0.0.12 Screenshots</h2>
+          <h2 class="section-title">ZiloreMiniMap v0.0.13 Screenshots</h2>
           <p class="section-desc">Authentic Windows 11 screenshots: circular HUD minimap, system tray flyout, setup wizard & all 10 Settings Studio tabs. Click any frame to inspect fullscreen — pure CSS, zero JavaScript.</p>
         </div>
 
@@ -571,6 +578,50 @@
               <p class="shot-desc">Built-in searchable 10-chapter documentation covering setup, hotkeys, routing, squad & troubleshooting.</p>
             </div>
           </article>
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-v13-squad">
+              <img src="/img/preview-squad-live.svg" alt="Squad Command Center Live — Discord, Telegram and Relay v16.7" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Expand</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">v0.0.13 · Squad</span>
+              <h3 class="shot-title">Squad Command Center (Live)</h3>
+              <p class="shot-desc">Instant <a href="/squad/">/squad/</a> invite cards for Discord &amp; Telegram, <code>zilore://</code> links, 60 FPS radar, and Relay v16.7.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="map">
+            <a class="shot-link" href="#shot-v13-map">
+              <img src="/img/preview-fullmap-altm.svg" alt="Independent Full Map Alt+M — DirectTerrain 144 Hz" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Expand</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">v0.0.13 · Map</span>
+              <h3 class="shot-title">Full Map Alt+M (144 Hz)</h3>
+              <p class="shot-desc">Free cursor over SCUM, 32-stop routes with <code>Ctrl+Z</code> undo, and smart Windows overlay behavior.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="ui">
+            <a class="shot-link" href="#shot-v13-hotkeys">
+              <img src="/img/preview-hotkeys-f1.svg" alt="9-Language Hotkeys &amp; SCUM Guide F1" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Expand</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">v0.0.13 · 9 Languages</span>
+              <h3 class="shot-title">Hotkeys Guide F1 (1125 Keys)</h3>
+              <p class="shot-desc">Full 9-language UI translation, SCUM <code>Input.ini</code> conflict scanner, and mouse gesture cheat sheet.</p>
+            </div>
+          </article>
+          <article class="shot-card" data-cat="squad">
+            <a class="shot-link" href="#shot-v13-sharehub">
+              <img src="/img/preview-sharehub.svg" alt="ShareHub — Discord, Telegram and Tactical PNG Cards" width="1120" height="630" loading="lazy" decoding="async">
+              <span class="shot-zoom-badge">🔍 Expand</span>
+            </a>
+            <div class="shot-body">
+              <span class="shot-cat">v0.0.13 · ShareHub</span>
+              <h3 class="shot-title">ShareHub (Discord · Telegram · PNG)</h3>
+              <p class="shot-desc">Send live positions, routes, and tactical PNG cards to Discord, Telegram, WhatsApp, and Email with DPAPI token storage.</p>
+            </div>
+          </article>
         </div>
 
         <!-- Zero-JS Pure-CSS Fullscreen Lightbox Modals (18 screens) -->
@@ -725,7 +776,7 @@
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow">Official Downloads</span>
-          <h2 class="section-title">Download ZiloreMiniMap v0.0.12</h2>
+          <h2 class="section-title">Download ZiloreMiniMap v0.0.13</h2>
           <p class="section-desc">
             All official binaries are hosted exclusively on our GitHub Releases page. No separate .NET installation is required.
           </p>
@@ -747,8 +798,8 @@
               Installs cleanly per-user without requiring administrator privileges. Upgrading over an older version preserves all your waypoints, routes, zones, and settings.
             </p>
             <div class="download-actions">
-              <a class="btn btn-primary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/ZiloreMiniMap-Setup-v0.0.12.exe" target="_blank" rel="noopener noreferrer external">
-                Download ZiloreMiniMap-Setup-v0.0.12.exe
+              <a class="btn btn-primary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/ZiloreMiniMap-Setup-v0.0.13.exe" target="_blank" rel="noopener noreferrer external">
+                Download ZiloreMiniMap-Setup-v0.0.13.exe
               </a>
               <span class="download-meta">Windows 10/11 x64 · .NET 10 Self-Contained · SHA-256 + TSA Signed</span>
             </div>
@@ -769,8 +820,8 @@
               Zero installation required: extract into any folder and run <code>ZiloreMiniMap.exe</code>. Ships with signed binaries inside and a detached <code>.p7s</code> signature.
             </p>
             <div class="download-actions">
-              <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/ZiloreMiniMap-Portable-v0.0.12.zip" target="_blank" rel="noopener noreferrer external">
-                Download ZiloreMiniMap-Portable-v0.0.12.zip
+              <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/ZiloreMiniMap-Portable-v0.0.13.zip" target="_blank" rel="noopener noreferrer external">
+                Download ZiloreMiniMap-Portable-v0.0.13.zip
               </a>
               <span class="download-meta">Built-in auto-updater ready · Inner Authenticode + CMS .p7s</span>
             </div>
@@ -790,10 +841,10 @@
         <div class="github-files-bar">
           <h3 class="github-files-title">Direct GitHub Release Files &amp; Documentation</h3>
           <div class="file-pills">
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.12" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.10</a>
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer external">SHA256SUMS.txt</a>
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/update.txt" target="_blank" rel="noopener noreferrer external">update.txt</a>
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.12/update.txt.p7s" target="_blank" rel="noopener noreferrer external">update.txt.p7s</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.10</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer external">SHA256SUMS.txt</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt" target="_blank" rel="noopener noreferrer external">update.txt</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt.p7s" target="_blank" rel="noopener noreferrer external">update.txt.p7s</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest/download/ZiloreCodeSigning.cer" target="_blank" rel="noopener noreferrer external">ZiloreCodeSigning.cer</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer external">CHANGELOG.md</a>
             <a class="file-pill" href="/en/guide/">User Guide</a>
@@ -862,7 +913,7 @@
               SHA-1 Thumbprint: 4472F4A6AA98A20262C9D33E93E6CFBFCF25BE80
             </div>
             <p class="card-text">Verify SHA-256 in Windows PowerShell and match against <code>SHA256SUMS.txt</code>:</p>
-            <pre class="code-block"><code>Get-FileHash .\ZiloreMiniMap-Setup-v0.0.12.exe -Algorithm SHA256</code></pre>
+            <pre class="code-block"><code>Get-FileHash .\ZiloreMiniMap-Setup-v0.0.13.exe -Algorithm SHA256</code></pre>
           </div>
         </div>
       </div>
@@ -1114,7 +1165,7 @@
             <li><a href="#changelog">What's New</a></li>
             <li><a href="#features">Features</a></li>
             <li><a href="#screenshots">Screenshots</a></li>
-            <li><a href="#download">Download v0.0.12</a></li>
+            <li><a href="#download">Download v0.0.13</a></li>
             <li><a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases" target="_blank" rel="noopener noreferrer external">Release History</a></li>
           </ul>
         </div>
@@ -1148,5 +1199,10 @@
       </div>
     </div>
   </footer>
+
+  <div class="lightbox" id="shot-v13-squad" role="dialog" aria-label="Squad Command Center Live"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-squad-live.svg" alt="Squad Command Center Live" width="1120" height="630"><figcaption>Squad Command Center Live · Discord, Telegram, zilore:// &amp; Relay v16.7</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Full Map Alt+M"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Full Map Alt+M" width="1120" height="630"><figcaption>Independent Full Map Alt+M · DirectTerrain 144 Hz &amp; Smart Windows Overlay</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-hotkeys" role="dialog" aria-label="Hotkeys Guide F1"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="Hotkeys Guide F1" width="1120" height="630"><figcaption>Hotkeys &amp; SCUM Guide F1 · 9 Languages (1125 Keys)</figcaption></figure></div>
+  <div class="lightbox" id="shot-v13-sharehub" role="dialog" aria-label="ShareHub"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><figure class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/preview-sharehub.svg" alt="ShareHub" width="1120" height="630"><figcaption>ShareHub · Discord, Telegram, WhatsApp &amp; Tactical PNG Card Export</figcaption></figure></div>
 </body>
 </html>

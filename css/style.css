@@ -327,3 +327,64 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 @media (max-width:600px){.partner-spotlight{padding:18px}.partner-shop-grid,.partner-servers-grid{grid-template-columns:1fr}}
 
 #zmm-compat{margin-top:24px}
+
+/* === ZiloreMiniMap v0.0.13-r4 Tier-1 Winter/New Year Pure-CSS Animations, Squad Portal & Multi-Device/TV === */
+@keyframes ziloreSnowFallA{0%{transform:translate3d(0,-100%,0)}100%{transform:translate3d(28px,100vh,0)}}
+@keyframes ziloreSnowFallB{0%{transform:translate3d(0,-100%,0)}100%{transform:translate3d(-24px,100vh,0)}}
+@keyframes ziloreGarlandGlow{0%,100%{opacity:.55;filter:brightness(.95)}50%{opacity:1;filter:brightness(1.25)}}
+@keyframes ziloreAuroraShift{0%,100%{opacity:.55;transform:translate3d(0,0,0)}50%{opacity:.88;transform:translate3d(0,-8px,0)}}
+
+.winter-garland{position:fixed;top:0;left:0;right:0;height:4px;z-index:10000;pointer-events:none;background:repeating-linear-gradient(90deg,#38bdf8 0 18px,transparent 18px 34px,#34d399 34px 52px,transparent 52px 68px,#fbbf24 68px 86px,transparent 86px 102px,#f472b6 102px 120px,transparent 120px 136px);animation:ziloreGarlandGlow 3.2s ease-in-out infinite;will-change:opacity}
+.winter-snow-layer{position:fixed;inset:0;pointer-events:none;z-index:9998;overflow:hidden}
+.winter-snow-layer::before,.winter-snow-layer::after{content:"";position:absolute;inset:-100% 0 0 0;background-repeat:repeat;will-change:transform}
+.winter-snow-layer::before{background-image:radial-gradient(2.2px 2.2px at 24px 36px,rgba(224,242,254,.78) 50%,transparent 52%),radial-gradient(1.8px 1.8px at 142px 98px,rgba(186,230,253,.65) 50%,transparent 52%),radial-gradient(2.6px 2.6px at 268px 174px,rgba(255,255,255,.72) 50%,transparent 52%),radial-gradient(2px 2px at 340px 58px,rgba(125,211,252,.62) 50%,transparent 52%);background-size:400px 260px;animation:ziloreSnowFallA 15s linear infinite}
+.winter-snow-layer::after{background-image:radial-gradient(1.6px 1.6px at 66px 120px,rgba(255,255,255,.55) 50%,transparent 52%),radial-gradient(2.4px 2.4px at 212px 44px,rgba(224,242,254,.68) 50%,transparent 52%),radial-gradient(1.8px 1.8px at 310px 210px,rgba(186,230,253,.58) 50%,transparent 52%);background-size:360px 280px;animation:ziloreSnowFallB 22s linear infinite;opacity:.75}
+:root:has(#theme-light:checked) .winter-snow-layer::before{background-image:radial-gradient(2.4px 2.4px at 24px 36px,rgba(56,189,248,.48) 50%,transparent 52%),radial-gradient(2px 2px at 142px 98px,rgba(14,165,233,.36) 50%,transparent 52%),radial-gradient(2.6px 2.6px at 268px 174px,rgba(2,132,199,.4) 50%,transparent 52%);background-size:400px 260px}
+:root:has(#snow-off:checked) .winter-snow-layer,:root:has(#snow-off:checked) .winter-garland{display:none!important;animation:none!important}
+:root:has(#snow-off:checked) .snow-toggle{opacity:.58}
+
+.snow-toggle{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface-2,rgba(15,23,42,.55));color:var(--ink);font-size:.78rem;font-weight:700;cursor:pointer;user-select:none;transition:border-color .18s,background .18s;min-height:32px}
+.snow-toggle:hover,.snow-toggle:focus-visible{border-color:#38bdf8;outline:2px solid #38bdf8;outline-offset:2px}
+.winter-ribbon{margin:0 auto 14px;padding:8px 16px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(56,189,248,.16),rgba(16,185,129,.14),rgba(251,191,36,.12));border:1px solid rgba(56,189,248,.38);font-size:.86rem;font-weight:700;color:var(--ink);animation:ziloreAuroraShift 6s ease-in-out infinite}
+
+/* Squad Invite Portal (/squad/) */
+.squad-wrap{max-width:1040px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(48px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left))}
+.squad-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.squad-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.05rem}
+.squad-controls{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.squad-lang-pill{display:inline-flex;border:1px solid var(--border);border-radius:999px;padding:3px;background:var(--surface,rgba(15,23,42,.65))}
+.squad-lang-pill label{padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:700;cursor:pointer;color:var(--muted);min-height:32px;display:inline-flex;align-items:center}
+:root:has(#sq-lang-ru:checked) .squad-lang-pill label[for="sq-lang-ru"],:root:has(#sq-lang-en:checked) .squad-lang-pill label[for="sq-lang-en"]{background:#0ea5e9;color:#04111f}
+:root:has(#sq-lang-ru:checked) .sq-en{display:none!important}
+:root:has(#sq-lang-en:checked) .sq-ru{display:none!important}
+.squad-hero{border-radius:24px;padding:30px 28px;border:1px solid rgba(56,189,248,.36);background:linear-gradient(135deg,rgba(14,165,233,.14),rgba(16,185,129,.08) 55%,rgba(15,23,42,.72));margin-bottom:22px}
+.squad-hero h1{margin:8px 0 10px;font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.15}
+.squad-hero p{margin:0 0 16px;color:var(--muted);max-width:74ch;line-height:1.58}
+.squad-meta-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.squad-pill{padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700;border:1px solid rgba(56,189,248,.35);background:rgba(56,189,248,.12);color:var(--ink)}
+.squad-cta-row{display:flex;flex-wrap:wrap;gap:10px}
+.squad-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0 22px}
+.squad-card{border-radius:18px;padding:20px;border:1px solid var(--border);background:var(--surface,rgba(15,23,42,.72))}
+.squad-card h2{margin:0 0 10px;font-size:1.12rem;display:flex;align-items:center;gap:8px}
+.squad-card ol{margin:0;padding-left:20px;display:grid;gap:8px;color:var(--muted);line-height:1.52}
+.squad-card code{padding:2px 6px;border-radius:6px;background:rgba(56,189,248,.14);color:var(--ink);font-size:.88em;word-break:break-word}
+.squad-security-box{border-radius:16px;padding:16px 20px;border:1px solid rgba(16,185,129,.38);background:rgba(16,185,129,.09);color:var(--ink);font-size:.93rem;line-height:1.55}
+
+/* Smart TV & 4K Focus Visibility + Coarse Touch Ergonomics */
+@media (pointer:coarse){
+  .snow-toggle,.squad-lang-pill label,.squad-cta-row .btn{min-height:46px;padding-left:16px;padding-right:16px}
+}
+@media (max-width:760px){
+  .squad-grid{grid-template-columns:1fr}
+  .squad-hero{padding:22px 18px}
+}
+@media (min-width:1920px){
+  .squad-wrap{max-width:1360px}
+  .squad-hero h1{font-size:2.9rem}
+  .squad-card,.squad-security-box{font-size:1.08rem}
+  a:focus-visible,button:focus-visible,label:focus-visible{outline:3px solid #38bdf8!important;outline-offset:4px!important}
+}
+@media (prefers-reduced-motion:reduce){
+  .winter-snow-layer,.winter-snow-layer::before,.winter-snow-layer::after,.winter-garland,.winter-ribbon{animation:none!important}
+  .winter-snow-layer{display:none!important}
+}
