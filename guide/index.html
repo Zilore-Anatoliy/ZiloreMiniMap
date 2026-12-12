@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/guide/">
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/guide/">
 
-  <link rel="preload" href="/css/style.css?v=0013r4" as="style">
+  <link rel="preload" href="/css/style.css?v=0013r6" as="style">
   <link rel="icon" href="/favicon.ico?v=0010r49" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -41,7 +41,7 @@
   <meta name="twitter:description" content="Подробное иллюстрированное руководство по ZiloreMiniMap для SCUM: установка, HUD, маршруты, авиация, радар отряда, часы сервера, зоны, настройки и клавиши.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
 
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body itemscope itemtype="https://schema.org/TechArticle">
   <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
@@ -51,6 +51,17 @@
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="Поздравление с Новым Годом 2027">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Новогодняя ёлка 2027" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Зима 2026–2027 · v0.0.13</span>
+      <p class="ny-popup-title">С Наступающим Новым Годом 2027!</p>
+      <p class="ny-popup-sub">Желаем стабильных 144 FPS, чистого пинга и побед вашему отряду в SCUM!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Закрыть поздравление" aria-label="Закрыть">✕</label>
+  </aside>
 
   <a class="skip-link" href="#main">Перейти к содержанию</a>
 
@@ -323,7 +334,7 @@
             <figcaption>Настройки Windows 11 (4 живые темы, GPU, автозапуск, бэкап) и окно профиля игрока для админов</figcaption>
           </figure>
           <h3>Студия настроек v3 (GPU WindowChrome · SmoothScrollEngine) и новое правое меню TacticalSidebar</h3>
-          <p>Окно настроек переведено на аппаратный рендер Windows 11 D3D11 <code>WindowChrome</code> с 60–144 Гц скроллом <code>SmoothScrollEngine</code>, адаптивными карточками <code>FluentSettingPrimitives</code>, единым 1 Гц <code>SettingsStudioTicker</code>, контроллером <code>SettingsStudioSession</code> и асинхронным I/O <code>SettingsDiagnosticsIoService</code>. Правое боковое меню <strong>TacticalSidebar v3</strong> объединило командную шапку, компактную 2-строчную телеметрию, мгновенный inline-поиск, пресеты слоёв в 1 клик и список техники <code>!инфо</code>. В <strong>v0.0.10</strong> добавлены VSync-движок HUD (<code>FullMapFrameScheduler</code>), оконный O(1) road-snap и адаптивный GPS, превью-линия маршрута (<code>Shift</code>/<code>Alt</code>), плавный климат и 3-зонный сканер неба <code>WeatherClimateModel</code> с 3-кадровым гистерезисом, МНК-калибровка часов, профили калибров баллистики и виртуализированный <strong>Журнал событий v2</strong> (<code>DiagnosticLogEngine</code>, пауза, 7 модулей, экспорт <code>.log</code>/<code>.json</code> и асинхронный Support ZIP). В <strong>v0.0.10</strong> добавлен <strong>пробный период 3 дня (72 ч.)</strong> (<code>TrialLicensePolicy</code>) для всех разделов по Код-доступу (кроме Админ-панели) с трёхъякорной HWID-HMAC защитой от сброса и перевода часов. В <strong>v0.0.10</strong> оптимизировано качество встроенных нейромоделей Piper VITS (<code>DSP v13</code> с прозрачным деэссером, модельной просодией и демоном без перезапусков) и добавлен <strong>Голосовой помощник SCUM (клавиша <kbd>F4</kbd>)</strong> (<code>ScumVoiceAssistantEngine</code>) по стройке, готовке, лечению болезней/лекарствам и живому общению. В <strong>v0.0.10</strong> обновлён сетевой драйвер отряда: SNI-aware Anti-DPI/ТСПУ v2 (<code>SquadTlsClientHelloInspector</code>), нативный <strong>DoH / DoT / DoQ</strong> (включая собственный <code>Relay v7.0 Aegis</code>), кэш AES-256 и оптимизация SSD/NVMe I/O. В <strong>v0.0.10</strong> внедрена <strong>дисциплина громкости мужского и женского голосов (DSP v14)</strong>, zero-LOH пул аудиокодека/драйвера, защита SSD для кэша TTS и расширенный корпус живого нейроюмора. В <strong>v0.0.10</strong> (Фаза 2) добавлены 4:1 сжатие длинных реплик в <code>.zad4</code> (-75% износа SSD), живой RMS-контроль громкости в <code>TriBusAudioMixer</code>, адаптивный кэш Anti-DPI (<code>SquadAntiDpiStrategyCache</code>) и декореллированный backoff переподключений. В <strong>v0.0.10</strong> (Фаза 3) добавлены игровой голосовой Push-to-Talk (<kbd>Ctrl+Shift+A</kbd> без перехвата фокуса SCUM), парсер DNS Type 65 (<code>HTTPS</code>/ECH/ALPN), горячая подгрузка <code>voice-packs\custom\*.json</code> и контекстный юмор от живой телеметрии. Финальный релиз <strong>v0.0.10 GA</strong> (Фаза 4) завершает оба RoadMap: безопасный <strong>SIMD DSP (<code>Vector&lt;float&gt;</code>)</strong>, адаптивный <strong>Audio-Eco WASAPI</strong>, централизованный <strong>SSD/NVMe I/O Budgeter</strong> и zero-alloc <code>SquadWireCodec.TrySliceNextFrame</code>. В <strong>v0.0.10 GA</strong> (Keys v5.1) добавлены пакетное продление ключей до даты, алерты сроков (7/3/1д), цепочки перевыпуска и экспорт клиентских карточек Telegram/Discord/TXT. В <strong>v0.0.10 GA</strong> (Keys v5.2) добавлены 1-клик публикация Signed CRL в Cloudflare, авто Fan-Out бэкап во все 5 облаков и живой мониторинг облачных квот в шапке. Финальный релиз <strong>v0.0.10 GA</strong> (Keys v5.3) завершает RoadMap: подписанный журнал аудита оператора (hash-chain), опциональная разблокировка сейфа через Windows Hello / CNG TPM и E2E-тест CLI↔MiniMap в CI. В <strong>v0.0.10 GA</strong> (NextGen Фаза 1) выполнен перевод 58 блокировок на нативный .NET 10 <code>System.Threading.Lock</code>, внедрены <code>HardenedHttpClientFactory</code>, SIMD <code>SearchValues</code> и <strong>Gate 17</strong>. В <strong>v0.0.10 GA</strong> (NextGen Фаза 2) добавлены lock-free <code>MemoryMappedFile</code> тайлы, zero-alloc <code>TilePyramidCachePlanner</code>, Pure WPF очистка 10 UI-файлов от <code>System.Drawing</code> и 9-язычная локализация 8 диалогов (<code>338</code> ключей). В <strong>v0.0.10 GA</strong> (NextGen Фаза 3 · <code>Relay v7.2</code> · <code>Keys v5.4</code>) добавлены пул отказоустойчивости Multi-Relay (2–5 VPS), живая телеметрия квоты Relay (<code>SCUMSTAT1</code>) и автономное зеркало Signed CRL на собственном VPS. Финальный релиз <strong>v0.0.10 GA</strong> завершает все 4 RoadMap: E2EE-синхронизация таймеров бункеров и тактических зон отряда, строгая модульность <code>&lt;= 45 КБ</code> и <code>42</code> интеграционных теста (<code>660</code> xUnit · <code>214</code> бенчмарков).</p>
+          <p>Окно настроек работает на аппаратном рендере Windows 11 D3D11 с плавным скроллом 60–144 Гц и единым шрифтом Segoe UI Variable ClearType. В актуальной версии <strong>v0.0.13</strong> доступны 9 языков интерфейса (<strong>1125 ключей</strong>), пробный период 3 дня (72 часа), умный режим поверх окон Windows (оверлей и Настройки не перекрывают рабочий стол без запущенного SCUM), Командный центр отряда Live с приглашениями через <a href="/squad/">/squad/</a> для Discord и Telegram, ссылки <code>zilore://</code>, прямой P2P/LAN, собственный шлюз <strong>Zilore Aegis Relay v16.7</strong> (AmneziaWG 3.1, DoH/DoT/DoQ/DoH3, Swiss Exit v16.7), ShareHub, нейроголос Piper VITS и 135 защитных проверок безопасности.</p>
           <h3>Внешний вид и темы Windows 11</h3>
           <ul>
             <li><strong>4 темы без перезапуска (клавиша <kbd>T</kbd>):</strong> Системная (синхронизируется с Windows), Тёмная, чистая чёрная OLED и Светлая.</li>
@@ -400,7 +411,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom">
-        <span>© 2025–2026 Zilore · Официальное руководство · support@zilore.app</span>
+        <span>© 2026–2027 Zilore · Официальное руководство · support@zilore.app</span>
         <span>Zero-JS Static Security · Без трекеров, cookies и AI-скраперов</span>
       </div>
     </div>

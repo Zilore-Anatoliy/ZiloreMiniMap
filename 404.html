@@ -9,12 +9,23 @@
   <meta name="theme-color" content="#38bdf8">
   <title>404 — ZiloreMiniMap</title>
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body>
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="Поздравление с Новым Годом 2027">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Новогодняя ёлка 2027" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Зима 2026–2027 · v0.0.13</span>
+      <p class="ny-popup-title">С Наступающим Новым Годом 2027!</p>
+      <p class="ny-popup-sub">Желаем стабильных 144 FPS, чистого пинга и побед вашему отряду в SCUM!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Закрыть поздравление" aria-label="Закрыть">✕</label>
+  </aside>
   <a class="skip-link" href="#main">Перейти к содержимому</a>
   <main class="error-page" id="main">
     <section class="error-card">

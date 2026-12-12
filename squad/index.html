@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="ZiloreMiniMap v0.0.13 — Squad Invite · Приглашение в отряд">
   <meta name="twitter:description" content="Encrypted SCUM Squad Invite (TLS 1.3 + E2E AES-256 · 60 FPS Radar). Copy this link into ZiloreMiniMap from Discord or Telegram.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-squad.png">
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body>
   <input type="radio" name="sq-lang" id="sq-lang-ru" class="sr-only-radio" checked aria-hidden="true">
@@ -35,6 +35,17 @@
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="New Year 2027 Greeting">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="New Year 2027 Tree" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ <span class="sq-ru">Зима 2026–2027 · Отряд SCUM</span><span class="sq-en">Winter 2026–2027 · SCUM Squad</span></span>
+      <p class="ny-popup-title"><span class="sq-ru">С Наступающим Новым Годом 2027!</span><span class="sq-en">Happy New Year 2027!</span></p>
+      <p class="ny-popup-sub"><span class="sq-ru">Удачных рейдов и идеального пинга в новом году!</span><span class="sq-en">Wishing your squad smooth raids and low ping in 2027!</span></p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Закрыть / Close" aria-label="Close">✕</label>
+  </aside>
 
   <main class="squad-wrap" id="main">
     <header class="squad-topbar">

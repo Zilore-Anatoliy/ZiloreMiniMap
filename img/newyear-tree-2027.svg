@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" width="180" height="220" role="img" aria-label="New Year 2027 Christmas Tree">
+  <defs>
+    <linearGradient id="tLeaf1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#065f46"/></linearGradient>
+    <linearGradient id="tLeaf2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#064e3b"/></linearGradient>
+    <radialGradient id="starGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="90" cy="206" rx="58" ry="8" fill="#38bdf8" fill-opacity="0.18"/>
+  <rect x="78" y="172" width="24" height="32" rx="4" fill="#78350f"/>
+  <rect x="34" y="182" width="28" height="22" rx="4" fill="#ef4444"/><rect x="46" y="182" width="4" height="22" fill="#fde047"/><rect x="34" y="191" width="28" height="4" fill="#fde047"/>
+  <rect x="118" y="185" width="26" height="19" rx="4" fill="#3b82f6"/><rect x="129" y="185" width="4" height="19" fill="#f472b6"/><rect x="118" y="193" width="26" height="3.5" fill="#f472b6"/>
+  <polygon points="90,94 24,178 156,178" fill="url(#tLeaf2)" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/>
+  <polygon points="90,62 36,138 144,138" fill="url(#tLeaf1)" stroke="#6ee7b7" stroke-opacity="0.38" stroke-width="1.2"/>
+  <polygon points="90,32 50,96 130,96" fill="url(#tLeaf1)" stroke="#a7f3d0" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M52,96 Q70,104 90,98 T128,96" fill="none" stroke="#e0f2fe" stroke-opacity="0.72" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M38,138 Q64,148 90,141 T142,138" fill="none" stroke="#e0f2fe" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M26,178 Q58,187 90,180 T154,178" fill="none" stroke="#e0f2fe" stroke-opacity="0.6" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M64,74 Q90,92 116,78" fill="none" stroke="#fde047" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.88"/>
+  <path d="M48,118 Q90,142 132,122" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="0.9"/>
+  <path d="M36,160 Q90,186 144,162" fill="none" stroke="#f472b6" stroke-width="2.2" stroke-dasharray="5 4" stroke-opacity="0.9"/>
+  <circle cx="90" cy="26" r="22" fill="url(#starGlow)"><animate attributeName="r" values="18;25;18" dur="2.4s" repeatCount="indefinite"/></circle>
+  <polygon points="90,8 95,21 109,21 98,29 102,42 90,34 78,42 82,29 71,21 85,21" fill="#fde047" stroke="#f59e0b" stroke-width="1">
+    <animateTransform attributeName="transform" type="scale" values="1;1.08;1" additive="sum" dur="2.4s" repeatCount="indefinite"/>
+  </polygon>
+  <circle cx="76" cy="76" r="5.5" fill="#ef4444"><animate attributeName="opacity" values="0.7;1;0.7" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="105" cy="82" r="5.5" fill="#38bdf8"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="90" cy="64" r="4.5" fill="#fbbf24"><animate attributeName="opacity" values="0.6;1;0.6" dur="1.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="62" cy="116" r="6.5" fill="#fbbf24"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.0s" begin="0.3s" repeatCount="indefinite"/></circle>
+  <circle cx="92" cy="114" r="6" fill="#f472b6"><animate attributeName="opacity" values="0.6;1;0.6" dur="1.9s" begin="0.7s" repeatCount="indefinite"/></circle>
+  <circle cx="118" cy="122" r="6.5" fill="#38bdf8"><animate attributeName="opacity" values="0.7;1;0.7" dur="2.2s" begin="0.1s" repeatCount="indefinite"/></circle>
+  <circle cx="48" cy="158" r="7" fill="#a855f7"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.3s" begin="0.5s" repeatCount="indefinite"/></circle>
+  <circle cx="78" cy="154" r="6.5" fill="#38bdf8"><animate attributeName="opacity" values="0.7;1;0.7" dur="1.7s" begin="0.2s" repeatCount="indefinite"/></circle>
+  <circle cx="106" cy="160" r="7" fill="#ef4444"><animate attributeName="opacity" values="0.65;1;0.65" dur="2.0s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="132" cy="156" r="6.5" fill="#fde047"><animate attributeName="opacity" values="0.65;1;0.65" dur="1.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+  <circle cx="74" cy="74" r="1.5" fill="#ffffff" opacity="0.85"/><circle cx="60" cy="114" r="1.8" fill="#ffffff" opacity="0.85"/><circle cx="104" cy="158" r="1.8" fill="#ffffff" opacity="0.85"/>
+</svg>

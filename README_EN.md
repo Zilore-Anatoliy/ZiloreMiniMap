@@ -1,11 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
+    <img alt="ZiloreMiniMap v0.0.13 Winter Edition" src="website/img/winter-banner-en-dark.svg" width="100%">
+  </picture>
+</p>
+
 # ZiloreMiniMap — Tactical Minimap, GPS Navigator & Squad Hub for SCUM
 
-[![Version](https://img.shields.io/badge/version-v0.0.12-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
+[![Version](https://img.shields.io/badge/version-v0.0.13-0ea5e9?style=flat-square)](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-10b981?style=flat-square)](https://minimap.zilore.app/en/)
-[![Languages](https://img.shields.io/badge/languages-9%20languages-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
+[![Languages](https://img.shields.io/badge/languages-9%20languages%20·%201125%20keys-f59e0b?style=flat-square)](https://minimap.zilore.app/en/)
+[![Relay](https://img.shields.io/badge/Aegis%20Relay-v16.7-6366f1?style=flat-square)](infra/relay/README.md)
+[![Security](https://img.shields.io/badge/Enterprise%20Gates-136%20PASS-22c55e?style=flat-square)](https://minimap.zilore.app/en/#security)
 [![Website](https://img.shields.io/badge/website-minimap.zilore.app-3b82f6?style=flat-square)](https://minimap.zilore.app/en/)
 
-> [Русский](README.md) | **English** | [Official Website](https://minimap.zilore.app/en/) | [User Guide](https://minimap.zilore.app/en/guide/) | [Discord Community](https://discord.gg/xbWXKahvS)
+> 🎄 **Happy New Year 2027!** · [Русский](README.md) | **English** | [Official Website](https://minimap.zilore.app/en/) | [User Guide](https://minimap.zilore.app/en/guide/) | [Squad Invite Portal (/squad/)](https://minimap.zilore.app/squad/) | [Discord Community](https://discord.gg/xbWXKahvS)
 
 **ZiloreMiniMap** is an external tactical minimap, full-island interactive map, voice GPS navigator, and encrypted squad coordination companion for **SCUM**. It runs cleanly on top of the game without modifying game files or reading game memory.
 
@@ -25,7 +35,7 @@
 
 ## Interface Screenshots
 
-Actual **ZiloreMiniMap v0.0.12** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
+Actual **ZiloreMiniMap v0.0.13** screenshots (Windows 11 Fluent UI, 9 languages). Click any image to view full resolution:
 
 <table>
   <tr>
@@ -74,21 +84,34 @@ Actual **ZiloreMiniMap v0.0.12** screenshots (Windows 11 Fluent UI, 9 languages)
 
 </details>
 
+<details>
+<summary><b>New v0.0.13 Feature Previews (Squad Live · Full Map Alt+M · Hotkeys F1 · ShareHub)</b></summary>
+
+| Squad Command Center (Live) | Full Map Alt+M (144 Hz) |
+| :---: | :---: |
+| ![Squad Live](website/img/preview-squad-live.svg) | ![Full Map Alt+M](website/img/preview-fullmap-altm.svg) |
+
+| Hotkeys Guide F1 (9 Languages) | ShareHub (Discord · Telegram · PNG) |
+| :---: | :---: |
+| ![Hotkeys F1](website/img/preview-hotkeys-f1.svg) | ![ShareHub](website/img/preview-sharehub.svg) |
+
+</details>
+
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.12
-- **Map & Minimap:** smoother full-map zoom and panning, cleaner POI clusters and map labels, and rock-solid overlay display in Light, Dark, and OLED themes.
-- **Navigation & GPS:** fixed coordinate tracking pauses after in-game chat and at high driving speeds, eliminated false airplane mode triggers in fast vehicles, and improved automatic road rerouting.
-- **Time, Weather & Vehicles:** improved wristwatch game-clock calibration, refined weather and wind tracking, and enhanced personal vehicle detection via `!info`.
-- **Squad & Interface:** faster squad position, ping, and route sync with smoother reconnection, plus expanded 9-language localization across Settings, Onboarding, and Squad dialogs.
+### ZiloreMiniMap v0.0.13 (Winter Edition · 2026-12-12)
+- **Smart Windows Overlay Behavior:** in Game-Only mode, the minimap, Settings, Squad Command Center, onboarding wizard, and placement editors stay normal desktop windows when SCUM is not running and never stick on top after `Alt+Tab`.
+- **Squad Invites for Discord & Telegram (`/squad/`):** fixed room creation on self-hosted Relay, upgraded the zero-JS invite portal [minimap.zilore.app/squad/](https://minimap.zilore.app/squad/) with rich OpenGraph cards for Discord & Telegram, `zilore://` deep-links, and Direct P2P / LAN.
+- **Zilore Aegis Relay v16.7 & Swiss Exit v16.7:** strictly typed WAL worker (zero `eval`), non-blocking AmneziaWG 3.1 command queue (zero `execFileSync`), modular TS decomposition, and 20-point Swiss Exit audit.
+- **9 Languages & Architecture:** 100% 9-language `F1` Hotkeys Guide (**1125 keys × 9 languages**), 397 prod C# files ≤ 700 LOC, and **136 defensive gates**.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
 ## Installation & Quick Start
 
-1. Download **`ZiloreMiniMap-Setup-v0.0.10.exe`** (or portable **`ZiloreMiniMap.zip`**) from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) or [minimap.zilore.app/en](https://minimap.zilore.app/en/).
+1. Download **`ZiloreMiniMap-Setup-v0.0.13.exe`** (or portable **`ZiloreMiniMap.zip`**) from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases) or [minimap.zilore.app/en](https://minimap.zilore.app/en/).
 2. Launch `ZiloreMiniMap` and complete the short First-Time Setup wizard (language, theme, and coordinate copy key).
 3. Keep the default coordinate copy shortcut in **SCUM** or assign your preferred key — tracking starts automatically.
 
@@ -106,6 +129,15 @@ Actual **ZiloreMiniMap v0.0.12** screenshots (Windows 11 Fluent UI, 9 languages)
     </td>
   </tr>
 </table>
+
+---
+
+## Server Infrastructure · Zilore Aegis Relay v16.7 (`infra/relay/`)
+
+- **One-Shot Domain Installer (`setup-zilore-all.sh`):** deploys on `relay.zilore.app:443` with automatic **Let's Encrypt** ECDSA SSL, DoH/DoT/DoQ/DoH3, Post-Quantum TLS 1.3 (`X25519MLKEM768`), and a **50-point security audit**.
+- **AmneziaWG 3.1 + Selective Routing:** full Windows 11 Fluent WebUI (EN / RU) key manager with built-in SVG QR codes, per-key GB/TTL quotas, Home Router Wizard (**Keenetic / OpenWrt / MikroTik v7**), and selective AI + Games routing with direct local ISP bypass.
+- **Defense-in-Depth & HA:** eBPF/XDP pre-stack dropper, kernel honeypot 4h auto-ban, Spamhaus/FireHOL/CINS threat feeds, Fail2Ban `recidive`, WebAuthn Passkeys, Telegram/Webhook watchdog alerts, and AES-256-GCM Multi-Node HA cluster.
+- **Server Docs:** [`infra/relay/README.md`](infra/relay/README.md) · [`infra/relay/README-DEPLOY.md`](infra/relay/README-DEPLOY.md) · [`infra/relay/README-SWISS-EXIT.md`](infra/relay/README-SWISS-EXIT.md) · [`infra/relay/ROADMAP.md`](infra/relay/ROADMAP.md)
 
 ---
 

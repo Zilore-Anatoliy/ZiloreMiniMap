@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0013r4" as="style">
+  <link rel="preload" href="/css/style.css?v=0013r6" as="style">
   <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="Тактическая миникарта ZiloreMiniMap для SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -63,6 +63,17 @@
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="Поздравление с Новым Годом 2027">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Новогодняя ёлка 2027" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Зима 2026–2027 · v0.0.13</span>
+      <p class="ny-popup-title">С Наступающим Новым Годом 2027!</p>
+      <p class="ny-popup-sub">Желаем стабильных 144 FPS, чистого пинга и побед вашему отряду в SCUM!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Закрыть поздравление" aria-label="Закрыть">✕</label>
+  </aside>
 
   <a class="skip-link" href="#main">Перейти к содержимому</a>
 
@@ -159,7 +170,7 @@
         <div>
           <div class="hero-badge">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>v0.0.10 build (62957) · 100% EAC-Safe · Windows 10/11 x64</span>
+            <span>v0.0.13 build (22013) · 100% EAC-Safe · Windows 10/11 x64</span>
           </div>
           <h1 class="hero-title">
             Тактическая миникарта и <span class="text-gradient">офлайн-навигатор</span> для SCUM
@@ -224,7 +235,7 @@
         <div class="changelog-grid">
           <article class="card card-highlight">
             <div class="release-meta-row">
-              <span class="pill-badge">Актуально · v0.0.10 build (62957)</span>
+              <span class="pill-badge">Актуально · v0.0.13 build (22013)</span>
               <span class="release-date">2026-12-04</span>
             </div>
             <h3 class="card-title">Основные изменения последнего обновления</h3>
@@ -245,20 +256,16 @@
             <h3 class="card-title">История обновлений</h3>
             <ul class="timeline-list">
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.10 build (62957) <span>04.12.2026</span></div>
-                <p>Нативный шрифт Segoe UI Variable ClearType, окно профиля игрока Windows 11, исправление FPS авто-зума, HiDPI подписей, пул захвата экрана и ускоренный старт.</p>
+                <div class="timeline-ver">v0.0.13 build (22013) <span>12.12.2026</span></div>
+                <p>Зимнее обновление Winter Edition: умный режим поверх окон Windows (не перекрывает рабочий стол без SCUM и не залипает после Alt+Tab), портал приглашений /squad/ для Discord и Telegram, Relay v16.7 &amp; Swiss Exit v16.7, 9-язычный справочник клавиш F1 (1125 ключей) и 135 защитных гейтов.</p>
               </li>
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.4 <span>2026-11</span></div>
-                <p>Полный переход ядра на чистый WPF, ускоренный трекинг длинных маршрутов и голосового штурмана, поддержка winget и улучшенный установщик с мастером очистки.</p>
+                <div class="timeline-ver">v0.0.12 <span>10.12.2026</span></div>
+                <p>Командный центр отряда Live, быстрые ссылки zilore://, прямой режим P2P / LAN, AmneziaWG 3.1, ShareHub (Discord, Telegram, PNG) и оптимизация рендера 144 Гц.</p>
               </li>
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.3 <span>2026-11</span></div>
-                <p>Умная телеметрия отряда, адаптивный ETA, бэкап профиля в 1 клик, шифрование настроек и защита обновлений цифровой подписью.</p>
-              </li>
-              <li class="timeline-item">
-                <div class="timeline-ver">v0.0.1 <span>2026-10</span></div>
-                <p>Первый публичный релиз ZiloreMiniMap: круглый HUD-радар, офлайн-навигатор по дорогам, командный радар, серверные часы и климат.</p>
+                <div class="timeline-ver">v0.0.11 <span>06.12.2026</span></div>
+                <p>Независимая полная карта Alt+M со свободным курсором, 32 точки маршрута с отменой Ctrl+Z, мульти-региональный Geo-SmartDNS, встроенные SVG QR-коды и мастер роутеров.</p>
               </li>
             </ul>
             <div class="btn-stack">
@@ -841,7 +848,7 @@
         <div class="github-files-bar">
           <h3 class="github-files-title">Прямые ссылки на файлы релиза и документацию GitHub</h3>
           <div class="file-pills">
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.10</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.13</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer external">SHA256SUMS.txt</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt" target="_blank" rel="noopener noreferrer external">update.txt</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt.p7s" target="_blank" rel="noopener noreferrer external">update.txt.p7s</a>
@@ -1194,7 +1201,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2025–2026 Zilore · Официальный домен: minimap.zilore.app</span>
+        <span>© 2026–2027 Zilore · Официальный домен: minimap.zilore.app</span>
         <span>Zero-JS Static Security · Без трекеров, cookies и AI-скраперов</span>
       </div>
     </div>

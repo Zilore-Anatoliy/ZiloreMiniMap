@@ -25,7 +25,7 @@
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
 
   <!-- Preload critical render assets -->
-  <link rel="preload" href="/css/style.css?v=0013r4" as="style">
+  <link rel="preload" href="/css/style.css?v=0013r6" as="style">
   <link rel="preload" href="/img/tactical-preview.svg?v=0010r49" as="image" type="image/svg+xml">
 
   <!-- Icons & Manifest -->
@@ -52,7 +52,7 @@
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
   <meta name="twitter:image:alt" content="ZiloreMiniMap tactical minimap overlay for SCUM">
 
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body itemscope itemtype="https://schema.org/SoftwareApplication">
   <!-- Zero-JS 4-Theme State Radios -->
@@ -63,6 +63,17 @@
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="New Year 2027 Greeting">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="New Year 2027 Tree" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Winter 2026–2027 · v0.0.13</span>
+      <p class="ny-popup-title">Happy New Year 2027!</p>
+      <p class="ny-popup-sub">Wishing your SCUM squad silky 144 FPS, low ping, and unforgettable raids!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Dismiss greeting" aria-label="Close">✕</label>
+  </aside>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -159,7 +170,7 @@
         <div>
           <div class="hero-badge">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>v0.0.10 build (62957) · 100% EAC-Safe · Windows 10/11 x64</span>
+            <span>v0.0.13 build (22013) · 100% EAC-Safe · Windows 10/11 x64</span>
           </div>
           <h1 class="hero-title">
             Tactical Minimap &amp; <span class="text-gradient">Offline Navigator</span> for SCUM
@@ -224,7 +235,7 @@
         <div class="changelog-grid">
           <article class="card card-highlight">
             <div class="release-meta-row">
-              <span class="pill-badge">Latest · v0.0.10 build (62957)</span>
+              <span class="pill-badge">Latest · v0.0.13 build (22013)</span>
               <span class="release-date">2026-12-04</span>
             </div>
             <h3 class="card-title">Highlights of the latest update</h3>
@@ -245,20 +256,16 @@
             <h3 class="card-title">Release History</h3>
             <ul class="timeline-list">
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.10 build (62957) <span>2026-12-04</span></div>
-                <p>Native Segoe UI Variable ClearType typography, Windows 11 player profile window, auto-zoom FPS &amp; HiDPI label fixes, shared capture pool, and faster startup.</p>
+                <div class="timeline-ver">v0.0.13 build (22013) <span>2026-12-12</span></div>
+                <p>Winter Edition: smart Windows overlay behavior (never covers desktop apps when SCUM is closed or after Alt+Tab), zero-JS /squad/ invite portal for Discord &amp; Telegram, Relay v16.7 &amp; Swiss Exit v16.7, 9-language F1 Hotkeys Guide (1125 keys), and 135 defensive gates.</p>
               </li>
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.4 <span>2026-11</span></div>
-                <p>Pure WPF dispatcher engine, faster long-route &amp; voice tracking, winget packaging, and upgraded installer with cleanup wizard.</p>
+                <div class="timeline-ver">v0.0.12 <span>2026-12-10</span></div>
+                <p>Live Squad Command Center, zilore:// deep-links, Direct P2P / LAN mode, AmneziaWG 3.1, ShareHub (Discord, Telegram, PNG), and 144 Hz rendering polish.</p>
               </li>
               <li class="timeline-item">
-                <div class="timeline-ver">v0.0.3 <span>2026-11</span></div>
-                <p>Smart squad telemetry, adaptive ETA, 1-click ZIP profile backup, encrypted local settings, and signed auto-updates.</p>
-              </li>
-              <li class="timeline-item">
-                <div class="timeline-ver">v0.0.1 <span>2026-10</span></div>
-                <p>Initial public release of ZiloreMiniMap: circular HUD radar, offline road router, squad radar, server clock, and climate model.</p>
+                <div class="timeline-ver">v0.0.11 <span>2026-12-06</span></div>
+                <p>Independent Alt+M full map with free cursor, 32-stop Route Manager with Ctrl+Z undo, multi-region Geo-SmartDNS, SVG QR codes, and home router wizard.</p>
               </li>
             </ul>
             <div class="btn-stack">
@@ -841,7 +848,7 @@
         <div class="github-files-bar">
           <h3 class="github-files-title">Direct GitHub Release Files &amp; Documentation</h3>
           <div class="file-pills">
-            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.10</a>
+            <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/tag/v0.0.13" target="_blank" rel="noopener noreferrer external">GitHub Releases v0.0.13</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer external">SHA256SUMS.txt</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt" target="_blank" rel="noopener noreferrer external">update.txt</a>
             <a class="file-pill" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.13/update.txt.p7s" target="_blank" rel="noopener noreferrer external">update.txt.p7s</a>
@@ -1194,7 +1201,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2025–2026 Zilore · Official domain: minimap.zilore.app</span>
+        <span>© 2026–2027 Zilore · Official domain: minimap.zilore.app</span>
         <span>Zero-JS Static Security · No trackers, cookies, or AI scrapers</span>
       </div>
     </div>

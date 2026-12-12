@@ -24,7 +24,7 @@
   <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/guide/">
   <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/guide/">
 
-  <link rel="preload" href="/css/style.css?v=0013r4" as="style">
+  <link rel="preload" href="/css/style.css?v=0013r6" as="style">
   <link rel="icon" href="/favicon.ico?v=0010r49" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -41,7 +41,7 @@
   <meta name="twitter:description" content="Complete illustrated user guide for ZiloreMiniMap in SCUM: setup, HUD & tactical map, offline routing, aviation, squad radar, server clock, zones, settings & hotkeys.">
   <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png">
 
-  <link rel="stylesheet" href="/css/style.css?v=0013r4">
+  <link rel="stylesheet" href="/css/style.css?v=0013r6">
 </head>
 <body itemscope itemtype="https://schema.org/TechArticle">
   <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
@@ -51,6 +51,17 @@
   <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
   <div class="winter-garland" aria-hidden="true"></div>
   <div class="winter-snow-layer" aria-hidden="true"></div>
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="86" height="105" decoding="async"></div>
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="New Year 2027 Greeting">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="New Year 2027 Tree" width="54" height="66" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Winter 2026–2027 · v0.0.13</span>
+      <p class="ny-popup-title">Happy New Year 2027!</p>
+      <p class="ny-popup-sub">Wishing your SCUM squad silky 144 FPS, low ping, and unforgettable raids!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Dismiss greeting" aria-label="Close">✕</label>
+  </aside>
 
   <a class="skip-link" href="#main">Skip to guide content</a>
 
@@ -323,7 +334,7 @@
             <figcaption>Windows 11 Settings (4 live themes, GPU, auto-launch, ZIP backup) and Admin Player Profile window</figcaption>
           </figure>
           <h3>Settings Studio v3 (GPU WindowChrome · SmoothScrollEngine) &amp; Modular TacticalSidebar</h3>
-          <p>The Settings window runs on native Windows 11 D3D11 <code>WindowChrome</code> with 60–144 Hz <code>SmoothScrollEngine</code> scrolling, adaptive <code>FluentSettingPrimitives</code> cards, a unified 1 Hz <code>SettingsStudioTicker</code>, encapsulated <code>SettingsStudioSession</code>, and async <code>SettingsDiagnosticsIoService</code> I/O. The rebuilt right-hand <strong>TacticalSidebar v3</strong> combines an integrated top command strip, compact 2-row telemetry, instant inline search, 1-click layer presets, and inline <code>!info</code> vehicle shortcuts. <strong>v0.0.10</strong> adds the unified VSync HUD motion engine (<code>FullMapFrameScheduler</code>), windowed O(1) road map-matching &amp; adaptive GPS polling, <code>Shift</code>/<code>Alt</code> live route preview, smooth Hermite climate &amp; 3-zone sky hysteresis (<code>WeatherClimateModel</code>), weighted OLS clock calibration, ballistic caliber profiles, and the virtualized <strong>Diagnostic Journal v2</strong> (<code>DiagnosticLogEngine</code>, live pause, 7 subsystem chips, <code>.log</code>/<code>.json</code> &amp; async Support ZIP export). <strong>v0.0.10</strong> introduces a <strong>3-Day (72h) Free Trial</strong> (<code>TrialLicensePolicy</code>) for all Code-Access sections (excluding Admin Panel) with tri-anchor HWID-HMAC anti-tamper and dual-clock rollback protection. <strong>v0.0.10</strong> upgrades built-in Piper VITS neural voice quality (<code>DSP v13</code> transparent de-esser, model-calibrated prosody, zero-restart daemon) and adds the <strong>SCUM Tactical Voice Assistant (Key <kbd>F4</kbd>)</strong> (<code>ScumVoiceAssistantEngine</code>) for base building, cooking, medicine/dosage, live sitreps, and voice chat. <strong>v0.0.10</strong> upgrades the Squad Network Driver with SNI-aware Anti-DPI v2 (<code>SquadTlsClientHelloInspector</code>), native <strong>DoH / DoT / DoQ</strong> (including self-hosted <code>Relay v7.0 Aegis</code>), cached AES-256 keys, and SSD/NVMe I/O hardening. <strong>v0.0.10</strong> introduces <strong>Male/Female Voice Level Discipline (DSP v14)</strong>, zero-LOH audio codec/driver pooling, SSD-friendly TTS cache dedup, and an expanded neural humor &amp; banter corpus. <strong>v0.0.10</strong> (Phase 2) adds 4:1 <code>.zad4</code> disk cache compression (-75% SSD wear), real-time RMS loudness guard in <code>TriBusAudioMixer</code>, per-endpoint <code>SquadAntiDpiStrategyCache</code>, and decorrelated reconnect backoff. <strong>v0.0.10</strong> (Phase 3) adds zero-focus-steal in-game Push-to-Talk (<kbd>Ctrl+Shift+A</kbd>), RFC 9460 DNS Type 65 (<code>HTTPS</code>/ECH/ALPN) parsing, hot-reload custom packs, and live telemetry contextual humor. The final <strong>v0.0.10 GA</strong> (Phase 4) release completes both RoadMaps with safe <strong>SIMD DSP (<code>Vector&lt;float&gt;</code>)</strong>, adaptive <strong>Audio-Eco WASAPI</strong>, centralized <strong>SSD/NVMe I/O Budgeter</strong>, and zero-alloc <code>SquadWireCodec.TrySliceNextFrame</code>. <strong>v0.0.10 GA</strong> (Keys v5.1) adds batch key expiry extensions, 7d/3d/1d expiration alerts, renewal chains, and Telegram/Discord/TXT client activation card exports. <strong>v0.0.10 GA</strong> (Keys v5.2) adds 1-click Cloudflare Signed CRL publishing, automatic multi-cloud Fan-Out backups, and live 5-cloud quota monitoring in the header. The final <strong>v0.0.10 GA</strong> (Keys v5.3) release completes the RoadMap with a signed operator audit hash-chain, opt-in Windows Hello / CNG TPM vault unlock, and automated CLI↔MiniMap E2E CI testing. <strong>v0.0.10 GA</strong> (NextGen Phase 1) upgrades 58 locks to native .NET 10 <code>System.Threading.Lock</code>, adds <code>HardenedHttpClientFactory</code>, SIMD <code>SearchValues</code>, and <strong>Gate 17</strong>. <strong>v0.0.10 GA</strong> (NextGen Phase 2) adds lock-free <code>MemoryMappedFile</code> tile streaming, zero-alloc <code>TilePyramidCachePlanner</code>, Pure WPF <code>System.Drawing</code> cleanup across 10 UI files, and 9-language localization for 8 dialogs (<code>338</code> keys). <strong>v0.0.10 GA</strong> (NextGen Phase 3 · <code>Relay v7.2</code> · <code>Keys v5.4</code>) adds a 2–5 VPS Multi-Relay failover pool, live encrypted Relay quota telemetry (<code>SCUMSTAT1</code>), and autonomous Signed CRL mirroring on your own Zilore Relay. The flagship <strong>v0.0.10 GA</strong> release completes all 4 RoadMaps with E2EE squad bunker timer &amp; tactical zone sync, strict <code>&lt;= 45 KB</code> page modularity, and <code>42</code> integration tests (<code>660</code> xUnit · <code>214</code> benchmarks).</p>
+          <p>The Settings window runs on native Windows 11 D3D11 rendering with smooth 60–144 Hz scrolling and Segoe UI Variable ClearType typography. The current <strong>v0.0.13</strong> release includes 9 full UI languages (<strong>1125 keys</strong>), a 3-day (72h) trial, smart Windows overlay behavior (never covers desktop apps when SCUM is not running), Live Squad Command Center with <a href="/squad/">/squad/</a> invite cards for Discord &amp; Telegram, <code>zilore://</code> deep-links, Direct P2P/LAN, self-hosted <strong>Zilore Aegis Relay v16.7</strong> (AmneziaWG 3.1, DoH/DoT/DoQ/DoH3, Swiss Exit v16.7), ShareHub, Piper VITS neural voice, and 135 defensive security gates.</p>
           <h3>Windows 11 Appearance &amp; Themes</h3>
           <ul>
             <li><strong>4 Instant Live Themes (Key <kbd>T</kbd>):</strong> System (matches Windows), Dark, pure black OLED, and Light — zero restarts required.</li>
@@ -400,7 +411,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-bottom">
-        <span>© 2025–2026 Zilore · Official User Guide · support@zilore.app</span>
+        <span>© 2026–2027 Zilore · Official User Guide · support@zilore.app</span>
         <span>Zero-JS Static Security · No trackers, cookies, or AI scrapers</span>
       </div>
     </div>
