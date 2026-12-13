@@ -4,7 +4,7 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.18",
-  "patch": "v0.0.18-GA-r1",
+  "patch": "v0.0.18-GA-r8",
   "releaseStage": "RC1-ReadyFor-v1.0.0",
   "generatedUtc": "2026-12-13T14:20:00Z",
   "privacy": {
@@ -19,7 +19,7 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 150,
+    "defensiveGates": 152,
     "xunitTests": "870+",
     "zeroAllocBenchmarks": 466,
     "zeroEmptyCatch": true,
@@ -37,7 +37,7 @@
   },
   "localization": {
     "languages": 9,
-    "keysPerLanguage": 1421
+    "keysPerLanguage": 1432
   },
   "winterEdition": true,
   "newYear2027": true
