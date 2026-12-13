@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
-  <img alt="ZiloreMiniMap v0.0.16 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.17 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
 </picture>
 
 <img src="website/img/newyear-garland-2027.svg" alt="New Year 2027 Animated Garland" width="100%" height="26">
 
-### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.16 (Winter Edition)
+### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.17 (Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.16.svg" alt="Version v0.0.16"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.17.svg" alt="Version v0.0.17"></a>
   <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="website/img/badges/badge-9-languages.svg" alt="9 Languages">
   <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/en/"><strong>Official Website</strong></a> ·
   <a href="https://minimap.zilore.app/squad/"><strong>Squad Portal /squad/</strong></a> ·
   <a href="https://minimap.zilore.app/en/guide/"><strong>User Guide</strong></a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.16</strong></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.17</strong></a>
 </p>
 
 </div>
@@ -39,20 +39,20 @@
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.16 (Winter Edition · 2026-12-12)
-- **Performance & SSD Optimization:** tripled the road route cache (192 routes), eliminated per-frame squad route GC churn at 60–144 Hz, and reduced background diagnostic disk writes by over 95%.
-- **Rock-Solid Windows 11 Always-On-Top:** fixed `Alt+M` full map dropping behind SCUM when clicked in Game-Only mode, added Smart-mode HUD auto-hide over fullscreen apps, and expanded Start, Widgets & UAC yield.
-- **Accurate SCUM Watch & Vehicle Display:** prevents cross-session clock speed drift and false `01:00` battery misreads; your vehicle edge arrows now display independently of Squad HUD settings with custom names and clean restart state.
-- **Routing, Squad & GPS:** border-safe route stop clamping, live ETA refresh on transport profile switches, automatic GPS self-recovery, embedded 3-field `Alt+M` squad wizard, 1-click death cleanup (local + squad), and Zero-UAC auto-launch.
+### ZiloreMiniMap v0.0.17 (Winter Edition · 2026-12-13)
+- **Studio Female & Male Neural Voices (DSP v16):** recalibrated `ru_RU-irina-medium` and `ru_RU-dmitri-medium` to eliminate grain & formant wobble, paired with natural studio EQ and gentle de-essing.
+- **RAM & SSD Optimization:** 160-tile active map cache budget with 12 s post-close trim, chatter-free `automatic.log` (20–50x fewer SSD writes), and private `VehicleOcr` logging.
+- **Squad Command Center:** live server status banner with 1-click **Reconnect**, smart 90 s backoff when unreachable, and clean `IP:port` probe parsing.
+- **GDPR Zero-Telemetry Disclosure:** official GDPR Privacy Notice placed alongside the EULA in both the Windows installer and the app — zero data collected, strictly local logs.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## Visual Highlights · v0.0.16
+## Visual Highlights · v0.0.17
 
 | 144 Hz, -95% SSD & Win11 Topmost | SCUM Watch, Vehicles & GPS |
 | :---: | :---: |
-| <img src="website/img/preview-v16-perf-topmost.svg" alt="v0.0.16 Performance and Topmost" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="v0.0.16 Watch Clock, Vehicles and GPS" width="440"> |
+| <img src="website/img/preview-v16-perf-topmost.svg" alt="v0.0.17 Performance and Topmost" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="v0.0.17 Watch Clock, Vehicles and GPS" width="440"> |
 | **Embedded 3-Field Squad Wizard (`Alt+M`)** | **1-Click Death Clear & Selective Cleanup** |
 | <img src="website/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard" width="440"> | <img src="website/img/preview-v15-death-cleanup.svg" alt="Death Marker Cleanup" width="440"> |
 
