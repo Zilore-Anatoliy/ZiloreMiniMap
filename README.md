@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-ru-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-ru-light.svg">
-  <img alt="ZiloreMiniMap v0.0.17 — С Наступающим Новым Годом 2027!" src="website/img/winter-banner-ru-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.18 — С Наступающим Новым Годом 2027!" src="website/img/winter-banner-ru-dark.svg" width="100%">
 </picture>
 
 <img src="website/img/newyear-garland-2027.svg" alt="Новогодняя гирлянда 2027" width="100%" height="26">
 
-### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.17 (Winter Edition)
+### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.18 (Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.17.svg" alt="Версия v0.0.17"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.18.svg" alt="Версия v0.0.18"></a>
   <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="website/img/badges/badge-9-languages.svg" alt="9 языков">
   <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/"><strong>Официальный сайт</strong></a> ·
   <a href="https://minimap.zilore.app/squad/"><strong>Портал отряда /squad/</strong></a> ·
   <a href="https://minimap.zilore.app/guide/"><strong>Руководство</strong></a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Скачать v0.0.17</strong></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Скачать v0.0.18</strong></a>
 </p>
 
 </div>
@@ -39,20 +39,22 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.17 (Зимнее обновление · 2026-12-13)
+### ZiloreMiniMap v0.0.18 (Зимнее обновление · Постквантовая защита · 2026-12-13)
 - **Студийное качество женского и мужского нейроголоса (DSP v16):** перекалиброваны модели `ru_RU-irina-medium` и `ru_RU-dmitri-medium` (устранены песок, дрожание формант и проглатывание окончаний), добавлен студийный EQ, естественная теплота и мягкий де-эссер.
-- **Оптимизация RAM и ресурса SSD:** активный бюджет кэша тайлов карты (`160` тайлов + очистка за 12 с после закрытия), полное устранение флуда в `automatic.log` (в 20–50× меньше записей на диск) и приватность `VehicleOcr`.
-- **Командный центр отряда:** верхняя панель статуса сервера с кнопкой **«Переподключить»** в 1 клик, умный бэкофф до 90 с при недоступности Relay и чистый парсинг `IP:порт`.
+- **Постквантовое шифрование отряда (ML-KEM-768):** гибридный обмен ключами FIPS 203 `ML-KEM-768` + `AES-256` с отображением статуса в Командном центре и мягкой совместимостью со старыми ОС.
+- **100% локализация интерфейса (9 языков · 1 421 ключ):** все экраны, панели, Командный центр отряда, мастер `Alt+M` и голосовой помощник полностью переведены на 9 языков с мгновенным переключением.
+- **Оптимизация RAM, ресурса SSD и защита:** активный бюджет кэша тайлов (`160` тайлов + очистка за 12 с), в 20–50× меньше записей в `automatic.log`, усиленная криптозащита целостности и лицензий и 100% неблокирующий UI.
+- **Командный центр отряда:** единый Windows 11 Fluent центр, верхняя панель статуса сервера с кнопкой **«Переподключить»** в 1 клик, умный бэкофф до 90 с и чистый парсинг `IP:порт`.
 - **GDPR и конфиденциальность (Zero Telemetry):** официальный документ GDPR добавлен рядом с EULA в установщике и приложении — ноль сбора данных, все журналы и отчёты строго локально.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## Визуальный обзор v0.0.17
+## Визуальный обзор v0.0.18
 
 | 144 Гц, -95% SSD и режим поверх окон | Часы SCUM, транспорт и GPS |
 | :---: | :---: |
-| <img src="website/img/preview-v16-perf-topmost.svg" alt="Производительность и режим поверх окон v0.0.17" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="Часы SCUM, транспорт и GPS v0.0.17" width="440"> |
+| <img src="website/img/preview-v16-perf-topmost.svg" alt="Производительность и режим поверх окон v0.0.18" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="Часы SCUM, транспорт и GPS v0.0.18" width="440"> |
 | **Встроенный 3-полевой мастер отряда (`Alt+M`)** | **Очистка меток смерти в 1 клик и по пунктам** |
 | <img src="website/img/preview-v15-squad-wizard.svg" alt="3-полевой мастер отряда" width="440"> | <img src="website/img/preview-v15-death-cleanup.svg" alt="Очистка меток смерти" width="440"> |
 

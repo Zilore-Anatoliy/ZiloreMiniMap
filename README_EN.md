@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="website/img/winter-banner-en-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="website/img/winter-banner-en-light.svg">
-  <img alt="ZiloreMiniMap v0.0.17 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.18 — Happy New Year 2027!" src="website/img/winter-banner-en-dark.svg" width="100%">
 </picture>
 
 <img src="website/img/newyear-garland-2027.svg" alt="New Year 2027 Animated Garland" width="100%" height="26">
 
-### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.17 (Winter Edition)
+### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.18 (Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.17.svg" alt="Version v0.0.17"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="website/img/badges/badge-version-v0.0.18.svg" alt="Version v0.0.18"></a>
   <img src="website/img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="website/img/badges/badge-9-languages.svg" alt="9 Languages">
   <img src="website/img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/en/"><strong>Official Website</strong></a> ·
   <a href="https://minimap.zilore.app/squad/"><strong>Squad Portal /squad/</strong></a> ·
   <a href="https://minimap.zilore.app/en/guide/"><strong>User Guide</strong></a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.17</strong></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><strong>Download v0.0.18</strong></a>
 </p>
 
 </div>
@@ -39,20 +39,22 @@
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.17 (Winter Edition · 2026-12-13)
+### ZiloreMiniMap v0.0.18 (Winter Edition · Post-Quantum · 2026-12-13)
 - **Studio Female & Male Neural Voices (DSP v16):** recalibrated `ru_RU-irina-medium` and `ru_RU-dmitri-medium` to eliminate grain & formant wobble, paired with natural studio EQ and gentle de-essing.
-- **RAM & SSD Optimization:** 160-tile active map cache budget with 12 s post-close trim, chatter-free `automatic.log` (20–50x fewer SSD writes), and private `VehicleOcr` logging.
-- **Squad Command Center:** live server status banner with 1-click **Reconnect**, smart 90 s backoff when unreachable, and clean `IP:port` probe parsing.
+- **Post-Quantum Squad Encryption (ML-KEM-768):** hybrid FIPS 203 `ML-KEM-768` + `AES-256` key exchange with live Command Center status and automatic legacy OS fallback.
+- **100% 9-Language Interface (1,421 keys):** every dialog, sidebar, Squad Command Center, embedded `Alt+M` wizard, and voice assistant now supports all 9 languages with instant live switching.
+- **RAM, SSD & Runtime Hardening:** 160-tile active map cache budget with 12 s post-close trim, 20–50x fewer `automatic.log` writes, hardened cryptographic integrity & session protection, and zero UI blocking calls.
+- **Squad Command Center:** unified Windows 11 Fluent hub with live server status banner, 1-click **Reconnect**, smart 90 s backoff when unreachable, and clean `IP:port` probe parsing.
 - **GDPR Zero-Telemetry Disclosure:** official GDPR Privacy Notice placed alongside the EULA in both the Windows installer and the app — zero data collected, strictly local logs.
 <!-- RELEASE_NOTES_END -->
 
 ---
 
-## Visual Highlights · v0.0.17
+## Visual Highlights · v0.0.18
 
 | 144 Hz, -95% SSD & Win11 Topmost | SCUM Watch, Vehicles & GPS |
 | :---: | :---: |
-| <img src="website/img/preview-v16-perf-topmost.svg" alt="v0.0.17 Performance and Topmost" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="v0.0.17 Watch Clock, Vehicles and GPS" width="440"> |
+| <img src="website/img/preview-v16-perf-topmost.svg" alt="v0.0.18 Performance and Topmost" width="440"> | <img src="website/img/preview-v16-routing-gps.svg" alt="v0.0.18 Watch Clock, Vehicles and GPS" width="440"> |
 | **Embedded 3-Field Squad Wizard (`Alt+M`)** | **1-Click Death Clear & Selective Cleanup** |
 | <img src="website/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard" width="440"> | <img src="website/img/preview-v15-death-cleanup.svg" alt="Death Marker Cleanup" width="440"> |
 
