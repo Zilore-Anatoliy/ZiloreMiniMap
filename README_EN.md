@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="img/winter-banner-en-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="img/winter-banner-en-dark.svg">
-  <img alt="ZiloreMiniMap v0.0.19 — Happy New Year 2027!" src="img/winter-banner-en-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.20 — Happy New Year 2027!" src="img/winter-banner-en-dark.svg" width="100%">
 </picture>
 
 <img src="img/newyear-garland-2027.svg" alt="New Year 2027 Animated Garland" width="100%" height="28">
 
-### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.19 (Windows 11 Fluent · Winter Edition)
+### 🎄 Happy New Year 2027! · ZiloreMiniMap v0.0.20 (Windows 11 Fluent · Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="img/badges/badge-version-v0.0.19.svg" alt="Version v0.0.19"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="img/badges/badge-version-v0.0.20.svg" alt="Version v0.0.20"></a>
   <img src="img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="img/badges/badge-9-languages.svg" alt="9 Languages">
   <img src="img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,7 +23,7 @@
   <a href="https://minimap.zilore.app/en/">Official Website</a> ·
   <a href="https://minimap.zilore.app/squad/">Squad Portal (/squad/)</a> ·
   <a href="https://minimap.zilore.app/en/guide/">User Guide</a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest">Download v0.0.19</a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest">Download v0.0.20</a>
 </p>
 
 <p>
@@ -48,7 +48,7 @@ Lightweight **60–144 Hz** external overlay for **SCUM** styled with native **W
 ## What's New
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.19 (Windows 11 Fluent · Winter Edition 2027 · 2026-12-13)
+### ZiloreMiniMap v0.0.20 (Windows 11 Fluent · Winter Edition 2027 · 2026-12-13)
 
 - **Windows 11 Fluent Design (Mica Alt) Overhaul:** refreshed `Dark`, `OLED`, and `Light` palettes with verified **WCAG 2.1 AA** contrast, clean WinUI 3 disabled accent buttons, upgraded segmented tabs, and full-size scrollbars.
 - **Smart Location Search & About Dialog:** 7 instant category chips (`Bunkers`, `Traders`, `Military`, `Airfields`, `Vehicles`, `Sectors`), live distance & bearing from player, duplicate-name disambiguation, and full keyboard navigation.
@@ -58,7 +58,7 @@ Lightweight **60–144 Hz** external overlay for **SCUM** styled with native **W
 
 ---
 
-## Live Screenshots v0.0.19
+## Live Screenshots v0.0.20
 
 <table>
   <tr>
@@ -67,17 +67,17 @@ Lightweight **60–144 Hz** external overlay for **SCUM** styled with native **W
       <sub><b>Full Tactical Map Alt+M over SCUM</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="img/v19/hotkeys-guide-v19.webp" alt="New F1 Hotkeys Guide with live filter v0.0.19" width="460"><br>
-      <sub><b>New F1 Hotkeys Guide with Live Filter (v0.0.19)</b></sub>
+      <img src="img/v19/hotkeys-guide-v19.webp" alt="New F1 Hotkeys Guide with live filter v0.0.20" width="460"><br>
+      <sub><b>New F1 Hotkeys Guide with Live Filter (v0.0.20)</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="img/screenshots/06-settings-general.webp" alt="Windows 11 Mica Alt Settings v0.0.19" width="460"><br>
-      <sub><b>Windows 11 Fluent Settings (Mica Alt) · v0.0.19</b></sub>
+      <img src="img/screenshots/06-settings-general.webp" alt="Windows 11 Mica Alt Settings v0.0.20" width="460"><br>
+      <sub><b>Windows 11 Fluent Settings (Mica Alt) · v0.0.20</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="img/screenshots/13-settings-squad-groups.webp" alt="Squad Groups, Discord/Telegram & 60 FPS Radar v0.0.19" width="460"><br>
+      <img src="img/screenshots/13-settings-squad-groups.webp" alt="Squad Groups, Discord/Telegram & 60 FPS Radar v0.0.20" width="460"><br>
       <sub><b>Squad Live, Discord/Telegram &amp; 60 FPS Radar</b></sub>
     </td>
   </tr>
@@ -85,14 +85,14 @@ Lightweight **60–144 Hz** external overlay for **SCUM** styled with native **W
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="img/screenshots/01-hud-minimap.webp" alt="HUD Minimap v0.0.19" width="210"><br><sub><b>144 Hz HUD Minimap</b></sub></td>
-    <td align="center" width="33%"><img src="img/screenshots/02-tray-flyout.webp" alt="Windows 11 Tray Flyout v0.0.19" width="230"><br><sub><b>Windows 11 Tray Flyout</b></sub></td>
-    <td align="center" width="33%"><img src="img/v19/hotkeys-routes-v19.webp" alt="Route Gestures & Context Menu v0.0.19" width="280"><br><sub><b>Route Gestures &amp; Context Guide</b></sub></td>
+    <td align="center" width="33%"><img src="img/screenshots/01-hud-minimap.webp" alt="HUD Minimap v0.0.20" width="210"><br><sub><b>144 Hz HUD Minimap</b></sub></td>
+    <td align="center" width="33%"><img src="img/screenshots/02-tray-flyout.webp" alt="Windows 11 Tray Flyout v0.0.20" width="230"><br><sub><b>Windows 11 Tray Flyout</b></sub></td>
+    <td align="center" width="33%"><img src="img/v19/hotkeys-routes-v19.webp" alt="Route Gestures & Context Menu v0.0.20" width="280"><br><sub><b>Route Gestures &amp; Context Guide</b></sub></td>
   </tr>
 </table>
 
 <details>
-<summary><strong>📸 View all 18 UI screenshots &amp; v0.0.19 feature cards</strong></summary>
+<summary><strong>📸 View all 18 UI screenshots &amp; v0.0.20 feature cards</strong></summary>
 <br>
 
 | | | |
@@ -110,7 +110,7 @@ Lightweight **60–144 Hz** external overlay for **SCUM** styled with native **W
 
 ## Core Modules
 
-| Module | What's Inside `v0.0.19` |
+| Module | What's Inside `v0.0.20` |
 | :--- | :--- |
 | **🧭 HUD & `Alt+M` Map** | Circle/square `60–144 Hz` minimap, GPU mode, smart auto-hide above Start/UAC, 1-click **Deaths (N)** clear, live **Nearby Landmarks** card, Zero-UAC autostart with SCUM. |
 | **🛣️ Navigator, Search & Voice** | Offline road routes up to 32 stops (`3×` LRU cache, `Ctrl+Z`, `ZLR-ROUTE2`), smart search with 7 chips & distance, aviation mode, offline **Piper VITS** voices, 2-frame SCUM clock & `!info` vehicles. |
@@ -131,7 +131,7 @@ Zero-JS Invite Portal: **[minimap.zilore.app/squad/](https://minimap.zilore.app/
 
 ## 30-Second Setup
 
-1. Download **`ZiloreMiniMap-Setup-v0.0.19.exe`** (Windows installer with `zilore://` & SHA-256 + TSA signature) or Portable ZIP from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
+1. Download **`ZiloreMiniMap-Setup-v0.0.20.exe`** (Windows installer with `zilore://` & SHA-256 + TSA signature) or Portable ZIP from [GitHub Releases](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
 2. In SCUM video settings select **Windowed Fullscreen (Borderless)**.
 3. Launch ZiloreMiniMap — press **`Alt+M`** for the tactical map and **`F1`** for the hotkey guide.
 
