@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-version="v0.0.19" data-build="38240" data-release-date="2026-12-13">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; object-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; connect-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests;">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="index, follow, noai, noimageai, noarchive">
+  <meta name="GPTBot" content="noindex, nofollow">
+  <meta name="CCBot" content="noindex, nofollow">
+  <meta name="ClaudeBot" content="noindex, nofollow">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+  <title>ZiloreMiniMap v0.0.19 — Tactical Minimap, GPS & Squad for SCUM</title>
+  <meta name="description" content="ZiloreMiniMap v0.0.19 for SCUM — 144 Hz Windows 11 Fluent tactical minimap, offline road GPS, ML-KEM-768 squad radar & 9 languages. 100% EAC-Safe.">
+  <meta name="theme-color" content="#0d111a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
+
+  <link rel="canonical" href="https://minimap.zilore.app/en/">
+  <link rel="alternate" hreflang="ru" href="https://minimap.zilore.app/">
+  <link rel="alternate" hreflang="en" href="https://minimap.zilore.app/en/">
+  <link rel="alternate" hreflang="x-default" href="https://minimap.zilore.app/">
+
+  <link rel="preload" href="/css/style.css?v=0019r2" as="style">
+  <link rel="icon" href="/favicon.ico?v=0019r2" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest?v=0019r2">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZiloreMiniMap">
+  <meta property="og:title" content="ZiloreMiniMap v0.0.19 — Tactical Minimap & GPS for SCUM">
+  <meta property="og:description" content="Windows 11 Fluent (Mica Alt), 60–144 Hz, offline road GPS, ML-KEM-768 squad (Discord/Telegram), 9 languages & 100% EAC-Safe.">
+  <meta property="og:url" content="https://minimap.zilore.app/en/">
+  <meta property="og:image" content="https://minimap.zilore.app/img/og-preview.png?v=0019r2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZiloreMiniMap v0.0.19 — Tactical Minimap & GPS for SCUM">
+  <meta name="twitter:description" content="Windows 11 Fluent (Mica Alt), 60–144 Hz, offline road GPS, ML-KEM-768 squad (Discord/Telegram), 9 languages & 100% EAC-Safe.">
+  <meta name="twitter:image" content="https://minimap.zilore.app/img/og-preview.png?v=0019r2">
+
+  <link rel="stylesheet" href="/css/style.css?v=0019r2">
+</head>
+<body itemscope itemtype="https://schema.org/SoftwareApplication">
+  <!-- Zero-JS Theme, Snow &amp; New Year 2027 Pop-Up Controls -->
+  <input type="radio" name="theme" id="theme-auto" class="sr-only-radio" checked aria-hidden="true">
+  <input type="radio" name="theme" id="theme-dark" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-oled" class="sr-only-radio" aria-hidden="true">
+  <input type="radio" name="theme" id="theme-light" class="sr-only-radio" aria-hidden="true">
+  <input type="checkbox" id="snow-off" class="sr-only-radio" aria-hidden="true">
+  <input type="checkbox" id="ny-popup-close" class="sr-only-radio" aria-hidden="true">
+
+  <div class="winter-garland" aria-hidden="true"></div>
+  <div class="winter-snow-layer" aria-hidden="true"></div>
+  <div class="ny-tree-corner" aria-hidden="true"><img src="/img/newyear-tree-2027.svg" alt="" width="90" height="110" decoding="async"></div>
+
+  <aside class="ny-popup" role="status" aria-live="polite" aria-label="Happy New Year 2027!">
+    <img class="ny-popup-tree" src="/img/newyear-tree-2027.svg" alt="Happy New Year 2027!" width="56" height="68" decoding="async">
+    <div class="ny-popup-body">
+      <span class="ny-popup-badge">❄ Winter 2026–2027 · v0.0.19</span>
+      <p class="ny-popup-title">Happy New Year 2027!</p>
+      <p class="ny-popup-sub">Wishing your squad 144 FPS, low ping & victorious raids in SCUM!</p>
+    </div>
+    <label class="ny-popup-close" for="ny-popup-close" title="Close greeting" aria-label="Close greeting">✕</label>
+  </aside>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <meta itemprop="name" content="ZiloreMiniMap">
+  <meta itemprop="softwareVersion" content="0.0.19">
+  <meta itemprop="dateModified" content="2026-12-13">
+  <meta itemprop="inLanguage" content="en">
+  <meta itemprop="operatingSystem" content="Windows 10, Windows 11 (x64)">
+  <meta itemprop="applicationCategory" content="GameApplication">
+  <meta itemprop="url" content="https://minimap.zilore.app/en/">
+  <meta itemprop="downloadUrl" content="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.19/ZiloreMiniMap-Setup-v0.0.19.exe">
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="ZiloreMiniMap">
+        <picture>
+          <source srcset="/img/icon-day.webp" type="image/webp" media="(prefers-color-scheme: light)">
+          <source srcset="/img/icon-night.webp" type="image/webp">
+          <img class="brand-icon" src="/img/icon-night.png" alt="ZiloreMiniMap" width="34" height="34" decoding="async">
+        </picture>
+        <span>ZiloreMiniMap</span>
+        <span class="version-tag">v0.0.19</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu"><span></span><span></span><span></span></label>
+
+      <nav class="nav-panel" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#changelog">What's New</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="/squad/">Squad</a></li>
+          <li><a href="#download">Download</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="/en/guide/">Guide</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="theme-switch" role="group" aria-label="Theme">
+            <label for="theme-auto">Auto</label>
+            <label for="theme-dark">🌙</label>
+            <label for="theme-oled">OLED</label>
+            <label for="theme-light">☀</label>
+          </div>
+          <label class="snow-toggle" for="snow-off">❄ Snow</label>
+          <div class="lang-switch"><a href="/" hreflang="ru" lang="ru">RU</a><span class="is-active" aria-current="page">EN</span></div>
+          <a class="btn btn-primary btn-sm" href="#download">Download</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="winter-ribbon">❄ Winter Edition 2026–2027 · Windows 11 Fluent · 100% EAC-Safe</div>
+          <h1 class="hero-title">Tactical Minimap, Road GPS &amp; Squad for <span>SCUM</span></h1>
+          <p class="hero-lead">Lightweight 60–144 Hz external overlay in native Windows 11 Fluent (Mica Alt): offline road GPS, smart location search, ML-KEM-768 squad radar, 9 languages, and zero game interference.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.19/ZiloreMiniMap-Setup-v0.0.19.exe">⬇ Download Installer v0.0.19</a>
+            <a class="btn btn-secondary" href="/squad/">Squad Portal /squad/</a>
+          </div>
+          <ul class="hero-trust">
+            <li><span class="check-mark" aria-hidden="true">✓</span> SHA-256 + TSA Signed</li>
+            <li><span class="check-mark" aria-hidden="true">✓</span> No .NET Install Needed</li>
+            <li><span class="check-mark" aria-hidden="true">✓</span> 100% EAC-Safe · Free</li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <img src="/img/v19/fullmap-altm-v19.webp" alt="ZiloreMiniMap v0.0.19 — Tactical Minimap & GPS for SCUM" width="1023" height="575" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Subsections Quick Nav -->
+    <nav class="subnav-strip" aria-label="Subsections">
+      <div class="container subnav-pills">
+        <a href="#changelog">❄ New in v0.0.19</a>
+        <a href="#feat-hud">🧭 HUD & Alt+M</a>
+        <a href="#feat-squad">👥 Squad & Discord/TG</a>
+        <a href="#feat-nav">🛣️ Routes & GPS</a>
+        <a href="#feat-win11">🎨 Windows 11 & 9 Langs</a>
+        <a href="#screenshots">📸 v0.0.19 Screenshots</a>
+        <a href="/squad/">🔗 /squad/ Portal</a>
+        <a href="#download">⬇ Download</a>
+      </div>
+    </nav>
+
+    <!-- Compact Metrics Strip -->
+    <section class="metrics" aria-label="Key metrics">
+      <div class="container metrics-grid">
+        <div class="metric-card"><span class="metric-value">60–144+ Hz</span><span class="metric-label">Native WPF render, 2K/4K GPU mode & 0 B/op</span></div>
+        <div class="metric-card"><span class="metric-value">100% EAC-Safe</span><span class="metric-label">Zero game memory reads & zero DLL injection</span></div>
+        <div class="metric-card"><span class="metric-value">ML-KEM-768</span><span class="metric-label">Post-quantum squad · 887+ xUnit · 156 gates</span></div>
+        <div class="metric-card"><span class="metric-value">9 Languages</span><span class="metric-label">1,468 UI keys · 4 Windows 11 Mica Alt themes</span></div>
+      </div>
+    </section>
+
+    <!-- What's New (Clean valid HTML5 container!) -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Latest Release · 2026-12-13 · Winter 2027</span>
+          <h2 class="section-title">What's New in ZiloreMiniMap v0.0.19</h2>
+        </div>
+
+        <div class="changelog-grid">
+          <article class="card card-highlight">
+            <div class="release-meta-row">
+              <span class="pill-badge">Latest · v0.0.19 build (38240)</span>
+              <span class="release-date">2026-12-13</span>
+            </div>
+            <div id="release-notes-en" class="release-notes-wrap">
+              <!-- RELEASE_NOTES_EN_START -->
+              <div class="winter-ribbon">❄ Winter 2026–2027 · Release v0.0.19 · Windows 11 Fluent (Mica Alt) &amp; ML-KEM-768</div>
+              <ul class="changelog-list">
+                <li><strong>Windows 11 Fluent (Mica Alt) Redesign:</strong> upgraded <code>Dark / OLED / Light</code> palettes (WCAG 2.1 AA), clean disabled accent buttons, and full-size scrollbars.</li>
+                <li><strong>Smart Search &amp; F1 Hotkeys Guide:</strong> 7 instant category chips, live distance &amp; bearing, live shortcut filter, and Nearby Landmarks card in <code>Alt+M</code>.</li>
+                <li><strong>ML-KEM-768 Squad (Discord &amp; Telegram):</strong> hybrid post-quantum encryption, 3-field wizard in <code>Alt+M</code>, 60 FPS radar, and <code>squad-network.log</code> diagnostics.</li>
+                <li><strong>100% 9-Language Parity (1,468 keys):</strong> zero raw keys, zero duplicate icons, and crisp layout across all dialogs.</li>
+              </ul>
+              <!-- RELEASE_NOTES_EN_END -->
+            </div>
+          </article>
+
+          <aside class="card" aria-label="Release history">
+            <h3 class="card-title">Release Timeline</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item"><div class="timeline-ver">v0.0.19 build (38240) <span>13.12.2026</span></div><p>Windows 11 Mica Alt redesign, smart search, live F1 filter & Nearby Landmarks.</p></li>
+              <li class="timeline-item"><div class="timeline-ver">v0.0.18 <span>13.12.2026</span></div><p>ML-KEM-768 post-quantum squad, 9 languages, SCUM server isolation & 60%/TKL copy key.</p></li>
+              <li class="timeline-item"><div class="timeline-ver">v0.0.17 <span>13.12.2026</span></div><p>DSP v16 neural voice (Piper VITS ONNX), -95% SSD writes & 160-tile map cache.</p></li>
+            </ul>
+            <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Full CHANGELOG.md</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features (4 Focused Subsections — Zero Text Bloat) -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">v0.0.19 Architecture · 4 Modules</span>
+          <h2 class="section-title">Core Capabilities</h2>
+        </div>
+
+        <div class="feature-subsections">
+          <div class="feature-subblock" id="feat-hud">
+            <div class="feature-subhead"><h3>🧭 HUD Minimap & Full Map Alt+M</h3><span class="feature-subtag">144 Hz · Topmost</span></div>
+            <div class="feature-subgrid">
+              <article class="card"><h4 class="card-title">Zero-Lag Overlay</h4><ul class="card-list"><li>Circle or square 60–144 Hz minimap + 2K/4K GPU</li><li>Smart auto-hide above Start, UAC & fullscreen apps</li><li>Live Nearby Landmarks 1-click GPS card on Alt+M sidebar</li></ul></article>
+              <article class="card"><h4 class="card-title">Death Pins & Zero-UAC Autostart</h4><ul class="card-list"><li>1-click Deaths (N) clear (local & incoming squad pins)</li><li>Selective marker cleanup dialog by category</li><li>Zero-UAC autostart synced with SCUM launch</li></ul></article>
+            </div>
+          </div>
+
+          <div class="feature-subblock" id="feat-squad">
+            <div class="feature-subhead"><h3>👥 Squad Live · Discord & Telegram</h3><span class="feature-subtag">ML-KEM-768 · 60 FPS</span></div>
+            <div class="feature-subgrid">
+              <article class="card"><h4 class="card-title">3-Field Wizard in Alt+M</h4><ul class="card-list"><li>Callsign → Paste from Discord/Telegram → Connect</li><li>Zero-JS portal <a href="/squad/">/squad/</a> &amp; 1-click <code>zilore://</code></li><li><65 ms tactical pings, shared routes & ShareHub</li></ul></article>
+              <article class="card"><h4 class="card-title">Relay + Direct P2P / LAN</h4><ul class="card-list"><li>Hybrid post-quantum ML-KEM-768 + AES-256 + TLS 1.3</li><li>Cross-server SCUM isolation & zero-config LAN discovery</li><li>Built-in probes & <code>squad-network.log</code></li></ul></article>
+            </div>
+          </div>
+
+          <div class="feature-subblock" id="feat-nav">
+            <div class="feature-subhead"><h3>🛣️ Offline GPS, Search, Clock & Voice</h3><span class="feature-subtag">Piper VITS · -95% SSD</span></div>
+            <div class="feature-subgrid">
+              <article class="card"><h4 class="card-title">Road Routes & Smart Search</h4><ul class="card-list"><li>Up to 32 stops, 3× cache, Ctrl+Z & <code>ZLR-ROUTE2</code></li><li>New search with 7 category chips, distance & bearing</li><li>Aviation mode & offline Piper VITS ONNX voices</li></ul></article>
+              <article class="card"><h4 class="card-title">SCUM Clock & !info Vehicles</h4><ul class="card-list"><li>2-frame wristwatch sync with drift protection</li><li>Independent edge arrows for all your vehicles</li><li>60%/TKL keyboard guard & -95% SSD wear</li></ul></article>
+            </div>
+          </div>
+
+          <div class="feature-subblock" id="feat-win11">
+            <div class="feature-subhead"><h3>🎨 Windows 11 Fluent, 9 Langs & Admin</h3><span class="feature-subtag">1 468 keys · 4 themes</span></div>
+            <div class="feature-subgrid">
+              <article class="card"><h4 class="card-title">Windows 11 UI & Localization</h4><ul class="card-list"><li>4 themes (Auto, Dark, OLED, Light) passing WCAG AA</li><li>New F1 guide with live search & 2-column layout</li><li>1-click ZIP profile backup & Multi-Cloud sync</li></ul></article>
+              <article class="card"><h4 class="card-title">Zones, POI & Admin Tools</h4><ul class="card-list"><li>.tsv zone import, Alt+1–5 layers & POI drawer</li><li>Offline Zilore AI assistant & survival tracker</li><li>Admin console, player database & Spawn Cart</li></ul></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots: 6 Live Flagship v0.0.19 Shots + Collapsible Full Gallery -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Real v0.0.19 Captures · Windows 11 Fluent</span>
+          <h2 class="section-title">Interface Screenshots</h2>
+        </div>
+
+        <div class="v19-showcase-grid">
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-v19-altm"><img src="/img/v19/fullmap-altm-v19.webp" alt="Full Tactical Map Alt+M over SCUM" width="1023" height="575" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>Full Tactical Map Alt+M over SCUM</h3><p>Live route, target telemetry card, nearby landmarks & squad dock in-game.</p></div></article>
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-v19-hkg"><img src="/img/v19/hotkeys-guide-v19.webp" alt="New F1 Hotkeys Guide (v0.0.19)" width="860" height="688" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>New F1 Hotkeys Guide (v0.0.19)</h3><p>Live hotkey search filter, 2-column keycap grid & 1-click jump to settings.</p></div></article>
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-hud"><img src="/img/screenshots/01-hud-minimap.webp" alt="60–144 Hz HUD Minimap" width="240" height="344" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>60–144 Hz HUD Minimap</h3><p>Circle or square minimap with compass, sector & SCUM clock.</p></div></article>
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-tray"><img src="/img/screenshots/02-tray-flyout.webp" alt="Windows 11 Tray Flyout" width="355" height="719" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>Windows 11 Tray Flyout</h3><p>Instant theme switch, opacity slider, SCUM-only mode & squad hub.</p></div></article>
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-set-gen"><img src="/img/screenshots/06-settings-general.webp" alt="Windows 11 Mica Alt Settings" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>Windows 11 Mica Alt Settings</h3><p>Crisp typography, live settings search & 9 languages (1,468 keys).</p></div></article>
+          <article class="v19-shot-card"><a class="shot-link" href="#shot-set-sq1"><img src="/img/screenshots/13-settings-squad-groups.webp" alt="Squad Live · Discord & Telegram" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="v19-shot-meta"><h3>Squad Live · Discord & Telegram</h3><p>60 FPS radar, shared pins, ML-KEM-768 & 1-click invite links.</p></div></article>
+        </div>
+
+        <details class="more-shots-wrap">
+          <summary>📸 View full gallery (25 v0.0.19 screenshots & diagrams)</summary>
+          <input type="radio" name="gal-filter" id="gal-all" class="sr-only-radio" checked>
+          <input type="radio" name="gal-filter" id="gal-hud" class="sr-only-radio">
+          <input type="radio" name="gal-filter" id="gal-map" class="sr-only-radio">
+          <input type="radio" name="gal-filter" id="gal-audio" class="sr-only-radio">
+          <input type="radio" name="gal-filter" id="gal-squad" class="sr-only-radio">
+          <input type="radio" name="gal-filter" id="gal-ui" class="sr-only-radio">
+
+          <div class="gallery-tabs" id="screenshots-grid" role="tablist" aria-label="Screenshot filter">
+            <label for="gal-all">All (25)</label>
+            <label for="gal-hud">HUD & Setup (4)</label>
+            <label for="gal-map">Map, GPS & Keys (8)</label>
+            <label for="gal-audio">Voice & Vehicles (3)</label>
+            <label for="gal-squad">Squad & ShareHub (4)</label>
+            <label for="gal-ui">Cloud, Logs & Guide (6)</label>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-v19-routes"><img src="/img/v19/hotkeys-routes-v19.webp" alt="Routes & Context Guide (v0.0.19)" width="860" height="688" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Routes & Context Guide (v0.0.19)</h3></div></article>
+            <article class="shot-card" data-cat="hud"><a class="shot-link" href="#shot-v16-perf"><img src="/img/preview-v16-perf-topmost.svg" alt="144 Hz, -95% SSD & Topmost" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">144 Hz, -95% SSD & Topmost</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-v16-gps"><img src="/img/preview-v16-routing-gps.svg" alt="SCUM Clock, Vehicles & GPS" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">SCUM Clock, Vehicles & GPS</h3></div></article>
+            <article class="shot-card" data-cat="squad"><a class="shot-link" href="#shot-v15-squad"><img src="/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard in Alt+M" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">3-Field Squad Wizard in Alt+M</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-v15-cleanup"><img src="/img/preview-v15-death-cleanup.svg" alt="Deaths (N) & Selective Cleanup" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Deaths (N) & Selective Cleanup</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-v15-target"><img src="/img/preview-v15-target-vehicles.svg" alt="Target Card, !info & Clock" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Target Card, !info & Clock</h3></div></article>
+            <article class="shot-card" data-cat="hud"><a class="shot-link" href="#shot-v15-auto"><img src="/img/preview-v15-autolaunch.svg" alt="Zero-UAC Autostart with SCUM" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Zero-UAC Autostart with SCUM</h3></div></article>
+            <article class="shot-card" data-cat="squad"><a class="shot-link" href="#shot-v13-squad"><img src="/img/preview-squad-live.svg" alt="Live Squad Command Center" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Live Squad Command Center</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-v13-map"><img src="/img/preview-fullmap-altm.svg" alt="Alt+M Tactical Map Overview" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Alt+M Tactical Map Overview</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-v13-hk"><img src="/img/preview-hotkeys-f1.svg" alt="F1 Hotkey Matrix" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">F1 Hotkey Matrix</h3></div></article>
+            <article class="shot-card" data-cat="squad"><a class="shot-link" href="#shot-v13-share"><img src="/img/preview-sharehub.svg" alt="ShareHub (Discord / Telegram / PNG)" width="1120" height="630" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">ShareHub (Discord / Telegram / PNG)</h3></div></article>
+            <article class="shot-card" data-cat="hud"><a class="shot-link" href="#shot-onb1"><img src="/img/screenshots/03-onboarding-step1.webp" alt="Onboarding Wizard — Step 1" width="1120" height="730" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Onboarding Wizard — Step 1</h3></div></article>
+            <article class="shot-card" data-cat="hud"><a class="shot-link" href="#shot-onb2"><img src="/img/screenshots/04-onboarding-step2.webp" alt="Onboarding Wizard — Step 2" width="1120" height="730" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Onboarding Wizard — Step 2</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-eula"><img src="/img/screenshots/05-eula-security.webp" alt="EULA & GDPR Privacy" width="740" height="600" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">EULA & GDPR Privacy</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-set-app"><img src="/img/screenshots/07-settings-appearance.webp" alt="Settings: Appearance & HUD" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Appearance & HUD</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-set-gps"><img src="/img/screenshots/08-settings-gps.webp" alt="Settings: Precision GPS" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Precision GPS</h3></div></article>
+            <article class="shot-card" data-cat="audio"><a class="shot-link" href="#shot-set-aud1"><img src="/img/screenshots/09-settings-audio-tts.webp" alt="Settings: Audio Nav & TTS" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Audio Nav & TTS</h3></div></article>
+            <article class="shot-card" data-cat="audio"><a class="shot-link" href="#shot-set-aud2"><img src="/img/screenshots/10-settings-audio-packs.webp" alt="Settings: Piper VITS Voice Packs" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Piper VITS Voice Packs</h3></div></article>
+            <article class="shot-card" data-cat="audio"><a class="shot-link" href="#shot-set-tv"><img src="/img/screenshots/11-settings-transport-voice.webp" alt="Settings: Transport Voice" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Transport Voice</h3></div></article>
+            <article class="shot-card" data-cat="map"><a class="shot-link" href="#shot-set-hk"><img src="/img/screenshots/12-settings-hotkeys.webp" alt="Settings: Hotkeys & 60%/TKL" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Hotkeys & 60%/TKL</h3></div></article>
+            <article class="shot-card" data-cat="squad"><a class="shot-link" href="#shot-set-sq2"><img src="/img/screenshots/14-settings-squad-relay.webp" alt="Settings: Relay, P2P & ML-KEM-768" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Relay, P2P & ML-KEM-768</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-set-cld"><img src="/img/screenshots/15-settings-tools-cloud.webp" alt="Settings: Multi-Cloud & ZIP Backup" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Multi-Cloud & ZIP Backup</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-set-adm"><img src="/img/screenshots/16-settings-tools-admin.webp" alt="Settings: Admin & About" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Admin & About</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-set-log"><img src="/img/screenshots/17-settings-logs-security.webp" alt="Settings: Live Logs & Diagnostics" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Live Logs & Diagnostics</h3></div></article>
+            <article class="shot-card" data-cat="ui"><a class="shot-link" href="#shot-set-gd"><img src="/img/screenshots/18-settings-user-guide.webp" alt="Settings: Built-in User Guide" width="1120" height="810" loading="lazy" decoding="async"><span class="shot-zoom-badge">🔍</span></a><div class="shot-body"><h3 class="shot-title">Settings: Built-in User Guide</h3></div></article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Download Hub -->
+    <section class="section section-alt" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Windows 10 / 11 x64 · .NET 10 Self-Contained</span>
+          <h2 class="section-title">Download ZiloreMiniMap v0.0.19</h2>
+        </div>
+
+        <div class="download-grid">
+          <article class="card card-highlight">
+            <h3 class="card-title">Windows Installer (Setup)</h3>
+            <p class="card-desc">Recommended: SHA-256 + TSA signed, registers zilore:// for Discord/Telegram, Zero-UAC autostart.</p>
+            <a class="btn btn-primary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.19/ZiloreMiniMap-Setup-v0.0.19.exe">⬇ ZiloreMiniMap-Setup-v0.0.19.exe</a>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">Portable Archive (ZIP)</h3>
+            <p class="card-desc">Unpack anywhere and run directly. Signed with CMS .p7s and verified via SHA256SUMS.txt.</p>
+            <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/download/v0.0.19/ZiloreMiniMap-Portable-v0.0.19.zip">📦 ZiloreMiniMap-Portable-v0.0.19.zip</a>
+          </article>
+        </div>
+
+        <div class="steps-row">
+          <div class="step-item"><span class="step-num">1</span><h3>Enable Borderless in SCUM</h3><p>Video → Windowed Fullscreen.</p></div>
+          <div class="step-item"><span class="step-num">2</span><h3>Launch ZiloreMiniMap</h3><p>Pick language & theme in 10s.</p></div>
+          <div class="step-item"><span class="step-num">3</span><h3>Press Alt+M or F1</h3><p>Map, routes, search & squad ready.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section class="section" id="security">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Zero-Trust · 100% EAC-Safe</span>
+          <h2 class="section-title">Security & Authenticity</h2>
+        </div>
+        <div class="security-grid">
+          <article class="card">
+            <h3 class="card-title">🛡️ Why ZiloreMiniMap is 100% EAC-Safe</h3>
+            <ul class="card-list">
+              <li>Never reads SCUM memory and never injects DLLs.</li>
+              <li>Every build passes 887+ xUnit tests, 156 security gates & 466 zero-alloc benchmarks.</li>
+              <li>Zero-JS website with zero trackers & cookies (Mozilla Observatory A+).</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3 class="card-title">🔐 Verify Official Releases</h3>
+            <ul class="card-list">
+              <li>Download exclusively from GitHub Releases & <code>minimap.zilore.app</code>.</li>
+              <li>Verify SHA-256 via <code>SHA256SUMS.txt</code> &amp; Authenticode + CMS .p7s signatures.</li>
+              <li>Security disclosures: <a href="/.well-known/security.txt">security.txt</a> · <a href="/status.json">status.json</a>.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Is ZiloreMiniMap safe on EAC servers?</summary><p>Yes. It runs strictly as an external WPF overlay without reading game memory or touching SCUM files.</p></details>
+          <details class="faq-item"><summary>How do I join a squad from Discord or Telegram?</summary><p>Open <a href="/squad/">/squad/</a> or press Alt+M → Squad → Paste. Both #join=... and zilore:// links work locally.</p></details>
+          <details class="faq-item"><summary>How do I enable offline neural voice navigation?</summary><p>Open Settings → Audio Navigation → Install Neural Voice (Piper VITS ONNX) — runs 100% offline.</p></details>
+          <details class="faq-item"><summary>Why is the overlay not visible over SCUM?</summary><p>Switch SCUM to Windowed Fullscreen (Borderless); exclusive fullscreen blocks external overlays.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Spotlight: SCUM GRAND LIGHT -->
+    <section class="section" id="partner-grand" aria-labelledby="partner-grand-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Featured Partner Server · Project GRAND</span>
+          <h2 class="section-title" id="partner-grand-title">SCUM GRAND LIGHT — Official PVE Server</h2>
+        </div>
+        <div class="partner-spotlight">
+          <div class="partner-copy">
+            <h3 class="card-title">GRAND LIGHT [PVE, Custom Loot x5, Skills x10, Mods]</h3>
+            <p class="card-desc">Direct Connect: <code>195.18.27.162:7009</code> · Balanced PVE, custom server zones & full ZiloreMiniMap compatibility.</p>
+            <div class="hero-cta">
+              <a class="btn btn-grand" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">WARGM Shop</a>
+              <a class="btn btn-secondary" href="/en/grand/">Server Info</a>
+            </div>
+          </div>
+          <a class="partner-banner-wrap" href="https://wargm.ru/server/79269/shop" target="_blank" rel="noopener noreferrer sponsored external">
+            <img src="/img/partner-grand-banner.svg" alt="SCUM GRAND LIGHT" width="640" height="220" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="section section-alt" id="support">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Community & Support</span>
+          <h2 class="section-title">Support & Community</h2>
+        </div>
+        <div class="support-grid">
+          <article class="card">
+            <h3 class="card-title">Discord — SCUM GRAND</h3>
+            <p class="card-desc">Updates, squad matchmaking, setup help & release discussions.</p>
+            <a class="btn btn-secondary btn-full" href="https://discord.gg/xbWXKahvS" target="_blank" rel="noopener noreferrer">Join Discord</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Feedback & Bug Reports</h3>
+            <p class="card-desc">support@zilore.app · GitHub Issues</p>
+            <a class="btn btn-secondary btn-full" href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>
+          </article>
+          <article class="card card-highlight">
+            <h3 class="card-title">Support Development</h3>
+            <p class="card-desc">Voluntary support for ZiloreMiniMap development via YooMoney.</p>
+            <div class="btn-stack">
+              <a class="btn btn-primary btn-full" href="https://yoomoney.ru/to/410013990138306" target="_blank" rel="noopener noreferrer external">♥ YooMoney (Support)</a>
+              <a class="btn btn-secondary btn-full" href="https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1L9M7T5OKEO.261102&amp;" target="_blank" rel="noopener noreferrer external">QuickPay Widget</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>ZiloreMiniMap v0.0.19</strong>
+        <p class="footer-note">© 2026–2027 Zilore · 100% EAC-Safe · Zero-JS · support@zilore.app</p>
+      </div>
+      <div class="footer-col">
+        <strong>Navigation</strong>
+        <a href="#changelog">What's New</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#download">Download</a>
+      </div>
+      <div class="footer-col">
+        <strong>Resources</strong>
+        <a href="/squad/">Squad Portal</a>
+        <a href="/en/guide/">Guide</a>
+        <a href="/en/grand/">GRAND LIGHT</a>
+        <a href="/status.json">status.json</a>
+      </div>
+      <div class="footer-col">
+        <strong>GitHub</strong>
+        <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap" target="_blank" rel="noopener noreferrer">Repository</a>
+        <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="/.well-known/security.txt">security.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-quickbar" aria-label="Quick mobile navigation">
+    <a class="is-primary" href="#download">⬇ v0.0.19</a>
+    <a href="#features">Features</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="/squad/">/squad/</a>
+    <a href="/en/guide/">Guide</a>
+  </nav>
+
+  <!-- Zero-JS Lightboxes -->
+  <div class="lightbox" id="shot-v19-altm" role="dialog" aria-label="Full Tactical Map Alt+M over SCUM"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/v19/fullmap-altm-v19.webp" alt="Full Tactical Map Alt+M over SCUM" width="1023" height="575" loading="lazy" decoding="async"><p class="lightbox-cap">Full Tactical Map Alt+M over SCUM — Live route, target telemetry card, nearby landmarks & squad dock in-game.</p></div></div>
+  <div class="lightbox" id="shot-v19-hkg" role="dialog" aria-label="New F1 Hotkeys Guide (v0.0.19)"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/v19/hotkeys-guide-v19.webp" alt="New F1 Hotkeys Guide (v0.0.19)" width="860" height="688" loading="lazy" decoding="async"><p class="lightbox-cap">New F1 Hotkeys Guide (v0.0.19) — Live hotkey search filter, 2-column keycap grid & 1-click jump to settings.</p></div></div>
+  <div class="lightbox" id="shot-hud" role="dialog" aria-label="60–144 Hz HUD Minimap"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/screenshots/01-hud-minimap.webp" alt="60–144 Hz HUD Minimap" width="240" height="344" loading="lazy" decoding="async"><p class="lightbox-cap">60–144 Hz HUD Minimap — Circle or square minimap with compass, sector & SCUM clock.</p></div></div>
+  <div class="lightbox" id="shot-tray" role="dialog" aria-label="Windows 11 Tray Flyout"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/screenshots/02-tray-flyout.webp" alt="Windows 11 Tray Flyout" width="355" height="719" loading="lazy" decoding="async"><p class="lightbox-cap">Windows 11 Tray Flyout — Instant theme switch, opacity slider, SCUM-only mode & squad hub.</p></div></div>
+  <div class="lightbox" id="shot-set-gen" role="dialog" aria-label="Windows 11 Mica Alt Settings"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/screenshots/06-settings-general.webp" alt="Windows 11 Mica Alt Settings" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Windows 11 Mica Alt Settings — Crisp typography, live settings search & 9 languages (1,468 keys).</p></div></div>
+  <div class="lightbox" id="shot-set-sq1" role="dialog" aria-label="Squad Live · Discord & Telegram"><a class="lightbox-backdrop" href="#screenshots" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots" aria-label="Close">✕</a><img src="/img/screenshots/13-settings-squad-groups.webp" alt="Squad Live · Discord & Telegram" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Squad Live · Discord & Telegram — 60 FPS radar, shared pins, ML-KEM-768 & 1-click invite links.</p></div></div>
+  <div class="lightbox" id="shot-v19-routes" role="dialog" aria-label="Routes & Context Guide (v0.0.19)"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/v19/hotkeys-routes-v19.webp" alt="Routes & Context Guide (v0.0.19)" width="860" height="688" loading="lazy" decoding="async"><p class="lightbox-cap">Routes & Context Guide (v0.0.19)</p></div></div>
+  <div class="lightbox" id="shot-v16-perf" role="dialog" aria-label="144 Hz, -95% SSD & Topmost"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v16-perf-topmost.svg" alt="144 Hz, -95% SSD & Topmost" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">144 Hz, -95% SSD & Topmost</p></div></div>
+  <div class="lightbox" id="shot-v16-gps" role="dialog" aria-label="SCUM Clock, Vehicles & GPS"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v16-routing-gps.svg" alt="SCUM Clock, Vehicles & GPS" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">SCUM Clock, Vehicles & GPS</p></div></div>
+  <div class="lightbox" id="shot-v15-squad" role="dialog" aria-label="3-Field Squad Wizard in Alt+M"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v15-squad-wizard.svg" alt="3-Field Squad Wizard in Alt+M" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">3-Field Squad Wizard in Alt+M</p></div></div>
+  <div class="lightbox" id="shot-v15-cleanup" role="dialog" aria-label="Deaths (N) & Selective Cleanup"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v15-death-cleanup.svg" alt="Deaths (N) & Selective Cleanup" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">Deaths (N) & Selective Cleanup</p></div></div>
+  <div class="lightbox" id="shot-v15-target" role="dialog" aria-label="Target Card, !info & Clock"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v15-target-vehicles.svg" alt="Target Card, !info & Clock" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">Target Card, !info & Clock</p></div></div>
+  <div class="lightbox" id="shot-v15-auto" role="dialog" aria-label="Zero-UAC Autostart with SCUM"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-v15-autolaunch.svg" alt="Zero-UAC Autostart with SCUM" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">Zero-UAC Autostart with SCUM</p></div></div>
+  <div class="lightbox" id="shot-v13-squad" role="dialog" aria-label="Live Squad Command Center"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-squad-live.svg" alt="Live Squad Command Center" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">Live Squad Command Center</p></div></div>
+  <div class="lightbox" id="shot-v13-map" role="dialog" aria-label="Alt+M Tactical Map Overview"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-fullmap-altm.svg" alt="Alt+M Tactical Map Overview" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">Alt+M Tactical Map Overview</p></div></div>
+  <div class="lightbox" id="shot-v13-hk" role="dialog" aria-label="F1 Hotkey Matrix"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-hotkeys-f1.svg" alt="F1 Hotkey Matrix" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">F1 Hotkey Matrix</p></div></div>
+  <div class="lightbox" id="shot-v13-share" role="dialog" aria-label="ShareHub (Discord / Telegram / PNG)"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/preview-sharehub.svg" alt="ShareHub (Discord / Telegram / PNG)" width="1120" height="630" loading="lazy" decoding="async"><p class="lightbox-cap">ShareHub (Discord / Telegram / PNG)</p></div></div>
+  <div class="lightbox" id="shot-onb1" role="dialog" aria-label="Onboarding Wizard — Step 1"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/03-onboarding-step1.webp" alt="Onboarding Wizard — Step 1" width="1120" height="730" loading="lazy" decoding="async"><p class="lightbox-cap">Onboarding Wizard — Step 1</p></div></div>
+  <div class="lightbox" id="shot-onb2" role="dialog" aria-label="Onboarding Wizard — Step 2"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/04-onboarding-step2.webp" alt="Onboarding Wizard — Step 2" width="1120" height="730" loading="lazy" decoding="async"><p class="lightbox-cap">Onboarding Wizard — Step 2</p></div></div>
+  <div class="lightbox" id="shot-eula" role="dialog" aria-label="EULA & GDPR Privacy"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/05-eula-security.webp" alt="EULA & GDPR Privacy" width="740" height="600" loading="lazy" decoding="async"><p class="lightbox-cap">EULA & GDPR Privacy</p></div></div>
+  <div class="lightbox" id="shot-set-app" role="dialog" aria-label="Settings: Appearance & HUD"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/07-settings-appearance.webp" alt="Settings: Appearance & HUD" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Appearance & HUD</p></div></div>
+  <div class="lightbox" id="shot-set-gps" role="dialog" aria-label="Settings: Precision GPS"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/08-settings-gps.webp" alt="Settings: Precision GPS" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Precision GPS</p></div></div>
+  <div class="lightbox" id="shot-set-aud1" role="dialog" aria-label="Settings: Audio Nav & TTS"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/09-settings-audio-tts.webp" alt="Settings: Audio Nav & TTS" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Audio Nav & TTS</p></div></div>
+  <div class="lightbox" id="shot-set-aud2" role="dialog" aria-label="Settings: Piper VITS Voice Packs"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/10-settings-audio-packs.webp" alt="Settings: Piper VITS Voice Packs" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Piper VITS Voice Packs</p></div></div>
+  <div class="lightbox" id="shot-set-tv" role="dialog" aria-label="Settings: Transport Voice"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/11-settings-transport-voice.webp" alt="Settings: Transport Voice" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Transport Voice</p></div></div>
+  <div class="lightbox" id="shot-set-hk" role="dialog" aria-label="Settings: Hotkeys & 60%/TKL"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/12-settings-hotkeys.webp" alt="Settings: Hotkeys & 60%/TKL" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Hotkeys & 60%/TKL</p></div></div>
+  <div class="lightbox" id="shot-set-sq2" role="dialog" aria-label="Settings: Relay, P2P & ML-KEM-768"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/14-settings-squad-relay.webp" alt="Settings: Relay, P2P & ML-KEM-768" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Relay, P2P & ML-KEM-768</p></div></div>
+  <div class="lightbox" id="shot-set-cld" role="dialog" aria-label="Settings: Multi-Cloud & ZIP Backup"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/15-settings-tools-cloud.webp" alt="Settings: Multi-Cloud & ZIP Backup" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Multi-Cloud & ZIP Backup</p></div></div>
+  <div class="lightbox" id="shot-set-adm" role="dialog" aria-label="Settings: Admin & About"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/16-settings-tools-admin.webp" alt="Settings: Admin & About" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Admin & About</p></div></div>
+  <div class="lightbox" id="shot-set-log" role="dialog" aria-label="Settings: Live Logs & Diagnostics"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/17-settings-logs-security.webp" alt="Settings: Live Logs & Diagnostics" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Live Logs & Diagnostics</p></div></div>
+  <div class="lightbox" id="shot-set-gd" role="dialog" aria-label="Settings: Built-in User Guide"><a class="lightbox-backdrop" href="#screenshots-grid" aria-label="Close"></a><div class="lightbox-box"><a class="lightbox-close" href="#screenshots-grid" aria-label="Close">✕</a><img src="/img/screenshots/18-settings-user-guide.webp" alt="Settings: Built-in User Guide" width="1120" height="810" loading="lazy" decoding="async"><p class="lightbox-cap">Settings: Built-in User Guide</p></div></div>
+</body>
+</html>
