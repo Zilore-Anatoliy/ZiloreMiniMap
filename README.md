@@ -3,15 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="img/winter-banner-ru-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="img/winter-banner-ru-dark.svg">
-  <img alt="ZiloreMiniMap v0.0.21 — С Наступающим Новым Годом 2027!" src="img/winter-banner-ru-dark.svg" width="100%">
+  <img alt="ZiloreMiniMap v0.0.22 — С Наступающим Новым Годом 2027!" src="img/winter-banner-ru-dark.svg" width="100%">
 </picture>
 
 <img src="img/newyear-garland-2027.svg" alt="Новогодняя гирлянда 2027" width="100%" height="28">
 
-### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.21 (Windows 11 Fluent · Winter Edition)
+### 🎄 С Наступающим Новым Годом 2027! · ZiloreMiniMap v0.0.22 (Windows 11 Fluent · Winter Edition)
 
 <p>
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="img/badges/badge-version-v0.0.21.svg" alt="Версия v0.0.21"></a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest"><img src="img/badges/badge-version-v0.0.22.svg" alt="Версия v0.0.22"></a>
   <img src="img/badges/badge-windows-x64.svg" alt="Windows 10/11 x64">
   <img src="img/badges/badge-9-languages.svg" alt="9 языков">
   <img src="img/badges/badge-EAC--Safe.svg" alt="100% EAC-Safe">
@@ -23,11 +23,11 @@
   <a href="https://minimap.zilore.app/">Официальный сайт</a> ·
   <a href="https://minimap.zilore.app/squad/">Портал отряда (/squad/)</a> ·
   <a href="https://minimap.zilore.app/guide/">Руководство</a> ·
-  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest">Скачать v0.0.21</a>
+  <a href="https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest">Скачать v0.0.22</a>
 </p>
 
 <p>
-  <a href="#что-нового">Новое в v0.0.21</a> ·
+  <a href="#что-нового">Новое в v0.0.22</a> ·
   <a href="#живые-скриншоты-v0019">Скриншоты</a> ·
   <a href="#ключевые-модули">Возможности</a> ·
   <a href="#отряд-discord-и-telegram">Отряд (Discord/TG)</a> ·
@@ -48,7 +48,7 @@
 ## Что нового
 
 <!-- RELEASE_NOTES_START -->
-### ZiloreMiniMap v0.0.21 (Windows 11 Fluent · Зимнее обновление 2027 · 2026-12-13)
+### ZiloreMiniMap v0.0.22 (Windows 11 Fluent · Зимнее обновление 2027 · 2026-12-13)
 
 - **Новый дизайн Windows 11 Fluent (Mica Alt):** обновлённая тональная палитра (`Dark`, `OLED`, `Light`) с контрастом **WCAG 2.1 AA**, чистые состояния отключённых кнопок, обновлённые вкладки и полноразмерные скроллбары.
 - **Умный поиск локаций и «О программе»:** 7 быстрых чипов-фильтров (`Бункеры`, `Торговцы`, `Военные`, `Аэродромы`, `Транспорт`, `Секторы`), живое расстояние и направление от игрока, различение одноимённых точек и полное управление с клавиатуры.
@@ -58,7 +58,7 @@
 
 ---
 
-## Живые скриншоты v0.0.21
+## Живые скриншоты v0.0.22
 
 <table>
   <tr>
@@ -67,17 +67,17 @@
       <sub><b>Полная тактическая карта Alt+M поверх SCUM</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="img/v19/hotkeys-guide-v19.webp" alt="Новый справочник клавиш F1 с живым фильтром v0.0.21" width="460"><br>
-      <sub><b>Новый справочник клавиш F1 с живым фильтром (v0.0.21)</b></sub>
+      <img src="img/v19/hotkeys-guide-v19.webp" alt="Новый справочник клавиш F1 с живым фильтром v0.0.22" width="460"><br>
+      <sub><b>Новый справочник клавиш F1 с живым фильтром (v0.0.22)</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="img/screenshots/06-settings-general.webp" alt="Настройки Windows 11 Mica Alt v0.0.21" width="460"><br>
-      <sub><b>Настройки Windows 11 Fluent (Mica Alt) · v0.0.21</b></sub>
+      <img src="img/screenshots/06-settings-general.webp" alt="Настройки Windows 11 Mica Alt v0.0.22" width="460"><br>
+      <sub><b>Настройки Windows 11 Fluent (Mica Alt) · v0.0.22</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="img/screenshots/13-settings-squad-groups.webp" alt="Отряд, Discord/Telegram и радар 60 FPS v0.0.21" width="460"><br>
+      <img src="img/screenshots/13-settings-squad-groups.webp" alt="Отряд, Discord/Telegram и радар 60 FPS v0.0.22" width="460"><br>
       <sub><b>Отряд Live, Discord/Telegram и 60 FPS радар</b></sub>
     </td>
   </tr>
@@ -85,14 +85,14 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="img/screenshots/01-hud-minimap.webp" alt="HUD-миникарта v0.0.21" width="210"><br><sub><b>HUD-миникарта 144 Гц</b></sub></td>
-    <td align="center" width="33%"><img src="img/screenshots/02-tray-flyout.webp" alt="Панель системного трея v0.0.21" width="230"><br><sub><b>Панель трея Windows 11</b></sub></td>
-    <td align="center" width="33%"><img src="img/v19/hotkeys-routes-v19.webp" alt="Жесты маршрутов и ПКМ v0.0.21" width="280"><br><sub><b>Справочник маршрутов и ПКМ</b></sub></td>
+    <td align="center" width="33%"><img src="img/screenshots/01-hud-minimap.webp" alt="HUD-миникарта v0.0.22" width="210"><br><sub><b>HUD-миникарта 144 Гц</b></sub></td>
+    <td align="center" width="33%"><img src="img/screenshots/02-tray-flyout.webp" alt="Панель системного трея v0.0.22" width="230"><br><sub><b>Панель трея Windows 11</b></sub></td>
+    <td align="center" width="33%"><img src="img/v19/hotkeys-routes-v19.webp" alt="Жесты маршрутов и ПКМ v0.0.22" width="280"><br><sub><b>Справочник маршрутов и ПКМ</b></sub></td>
   </tr>
 </table>
 
 <details>
-<summary><strong>📸 Показать все 18 экранов интерфейса и инженерные карточки v0.0.21</strong></summary>
+<summary><strong>📸 Показать все 18 экранов интерфейса и инженерные карточки v0.0.22</strong></summary>
 <br>
 
 | | | |
@@ -110,7 +110,7 @@
 
 ## Ключевые модули
 
-| Модуль | Что умеет в `v0.0.21` |
+| Модуль | Что умеет в `v0.0.22` |
 | :--- | :--- |
 | **🧭 HUD и карта `Alt+M`** | Круглая/квадратная миникарта `60–144 Гц`, GPU-ускорение, автоскрытие над Пуск/UAC, кнопка **«Смерти (N)»** в 1 клик, карточка **«Ближайшие ориентиры»**, Zero-UAC автостарт с SCUM. |
 | **🛣️ Навигатор, Поиск и Голос** | Офлайн-маршруты до 32 точек (`3×` LRU-кэш, `Ctrl+Z`, `ZLR-ROUTE2`), умный поиск с 7 чипами и дистанцией, авиарежим, офлайн-нейроголоса **Piper VITS**, 2-кадровые часы SCUM и транспорт `!инфо`. |
@@ -131,11 +131,11 @@
 
 ## Установка за 30 секунд
 
-1. Скачайте **`ZiloreMiniMap-Setup-v0.0.21.exe`** (установщик с `zilore://` и подписью SHA-256 + TSA) или портативный ZIP на [странице релизов](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
+1. Скачайте **`ZiloreMiniMap-Setup-v0.0.22.exe`** (установщик с `zilore://` и подписью SHA-256 + TSA) или портативный ZIP на [странице релизов](https://github.com/Zilore-Anatoliy/ZiloreMiniMap/releases/latest).
 2. В настройках видео SCUM выберите **«Окно без рамки» (Borderless)**.
 3. Запустите ZiloreMiniMap — нажмите **`Alt+M`** для полной карты, **`F1`** для справочника клавиш.
 
-> **100% EAC-Safe & Zero-Trust:** приложение подписано цифровой подписью (`SHA-256 + DigiCert TSA + CMS .p7s`), проходит **165 защитных гейтов**, **902+ xUnit-тестов** и **466 zero-alloc бенчмарков**.
+> **100% EAC-Safe & Zero-Trust:** приложение подписано цифровой подписью (`SHA-256 + DigiCert TSA + CMS .p7s`), проходит **166 защитных гейтов**, **908+ xUnit-тестов** и **466 zero-alloc бенчмарков**.
 
 ---
 

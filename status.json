@@ -3,8 +3,8 @@
   "service": "ZiloreMiniMap",
   "domain": "minimap.zilore.app",
   "status": "operational",
-  "version": "0.0.21",
-  "patch": "v0.0.21-r8",
+  "version": "0.0.22",
+  "patch": "v0.0.22-r4",
   "releaseStage": "RC1-ReadyFor-v1.0.0",
   "generatedUtc": "2026-12-14T04:10:00Z",
   "privacy": {
@@ -19,8 +19,8 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 165,
-    "xunitTests": "902+",
+    "defensiveGates": 166,
+    "xunitTests": "908+",
     "zeroAllocBenchmarks": 466,
     "zeroEmptyCatch": true,
     "zeroBlockingDispatcherInvoke": true
@@ -37,7 +37,7 @@
   },
   "localization": {
     "languages": 9,
-    "keysPerLanguage": 1468
+    "keysPerLanguage": 1494
   },
   "winterEdition": true,
   "newYear2027": true
