@@ -4,7 +4,7 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.21",
-  "patch": "v0.0.21-r4",
+  "patch": "v0.0.21-r5",
   "releaseStage": "RC1-ReadyFor-v1.0.0",
   "generatedUtc": "2026-12-14T04:10:00Z",
   "privacy": {
@@ -19,8 +19,8 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 164,
-    "xunitTests": "901+",
+    "defensiveGates": 165,
+    "xunitTests": "902+",
     "zeroAllocBenchmarks": 466,
     "zeroEmptyCatch": true,
     "zeroBlockingDispatcherInvoke": true

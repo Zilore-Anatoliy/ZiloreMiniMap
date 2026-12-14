@@ -135,7 +135,7 @@ Zero-JS Invite Portal: **[minimap.zilore.app/squad/](https://minimap.zilore.app/
 2. In SCUM video settings select **Windowed Fullscreen (Borderless)**.
 3. Launch ZiloreMiniMap — press **`Alt+M`** for the tactical map and **`F1`** for the hotkey guide.
 
-> **100% EAC-Safe & Zero-Trust:** digitally signed (`SHA-256 + DigiCert TSA + CMS .p7s`) and verified by **164 security gates**, **901+ xUnit tests**, and **466 zero-alloc benchmarks**.
+> **100% EAC-Safe & Zero-Trust:** digitally signed (`SHA-256 + DigiCert TSA + CMS .p7s`) and verified by **165 security gates**, **902+ xUnit tests**, and **466 zero-alloc benchmarks**.
 
 ---
 
