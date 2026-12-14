@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ZiloreMiniMap v0.0.20 — С Наступающим Новым Годом 2027!">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="ZiloreMiniMap v0.0.21 — С Наступающим Новым Годом 2027!">
   <defs>
     <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eef5ff"/><stop offset="100%" stop-color="#ffffff"/></linearGradient>
     <linearGradient id="treeG" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#065f46"/></linearGradient>
@@ -22,9 +22,9 @@
   <!-- Left Content Stack -->
   <g transform="translate(56, 62)">
     <rect x="0" y="0" width="336" height="30" rx="15" fill="#ffffff" stroke="#0284c7" stroke-opacity="0.45" stroke-width="1"/>
-    <text x="16" y="20" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#0067c0">❄ ЗИМНЕЕ ОБНОВЛЕНИЕ 2026–2027 · v0.0.20</text>
+    <text x="16" y="20" font-family="Segoe UI,system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#0067c0">❄ ЗИМНЕЕ ОБНОВЛЕНИЕ 2026–2027 · v0.0.21</text>
 
-    <text x="0" y="84" font-family="Segoe UI,system-ui,sans-serif" font-size="46" font-weight="800" fill="#0f172a" letter-spacing="-0.8">ZiloreMiniMap <tspan fill="#0067c0">v0.0.20</tspan></text>
+    <text x="0" y="84" font-family="Segoe UI,system-ui,sans-serif" font-size="46" font-weight="800" fill="#0f172a" letter-spacing="-0.8">ZiloreMiniMap <tspan fill="#0067c0">v0.0.21</tspan></text>
     <text x="0" y="118" font-family="Segoe UI,system-ui,sans-serif" font-size="17.5" font-weight="600" fill="#475569">Тактическая миникарта 144 Гц · Windows 11 Fluent · Отряд ML-KEM-768 · 9 языков</text>
     <text x="0" y="146" font-family="Segoe UI,system-ui,sans-serif" font-size="14.5" font-weight="600" fill="#475569">100% EAC-Safe · Умный поиск · Справочник F1 · Discord &amp; Telegram</text>
 
