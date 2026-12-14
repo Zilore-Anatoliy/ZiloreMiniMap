@@ -4,8 +4,8 @@
 
 | Version | Supported |
 | --- | --- |
-| `v0.0.22` (Current GA) | Yes |
-| `< v0.0.22` | No (please upgrade) |
+| `v0.0.23` (Current GA) | Yes |
+| `< v0.0.23` | No (please upgrade) |
 
 ## Security Architecture & Guarantees
 
