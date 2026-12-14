@@ -4,7 +4,7 @@
   "domain": "minimap.zilore.app",
   "status": "operational",
   "version": "0.0.24",
-  "patch": "v0.0.24-r4",
+  "patch": "v0.0.24-r5",
   "releaseStage": "RC1-ReadyFor-v1.0.0",
   "generatedUtc": "2026-12-14T04:10:00Z",
   "privacy": {
