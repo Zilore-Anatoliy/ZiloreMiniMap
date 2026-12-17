@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630" role="img" aria-label="Interactive Hotkeys Guide (F1)">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#070c16"/><stop offset="100%" stop-color="#0f182c"/></linearGradient>
+    <radialGradient id="pGlow" cx="82%" cy="18%" r="48%"><stop offset="0%" stop-color="#fbbf24" stop-opacity="0.24"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1120" height="630" rx="22" fill="url(#pBg)" stroke="#fbbf24" stroke-opacity="0.34" stroke-width="2"/>
+  <rect width="1120" height="630" rx="22" fill="url(#pGlow)"/>
+  <!-- Fluent Window Titlebar -->
+  <rect x="32" y="28" width="1056" height="54" rx="14" fill="#0d1526" stroke="#94a3b8" stroke-opacity="0.18"/>
+  <circle cx="62" cy="55" r="7" fill="#38bdf8"/><circle cx="84" cy="55" r="7" fill="#fbbf24"/><circle cx="106" cy="55" r="7" fill="#22c55e"/>
+  <text x="134" y="61" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="18" font-weight="800">ZiloreMiniMap v0.0.24 · Windows 11 Fluent 2</text>
+  <rect x="850" y="40" width="218" height="30" rx="15" fill="#fbbf24" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.5"/>
+  <text x="959" y="60" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI,system-ui,sans-serif" font-size="14" font-weight="800">SCUM Safe</text>
+  <!-- Title -->
+  <text x="64" y="138" fill="#f8fafc" font-family="Segoe UI,system-ui,sans-serif" font-size="36" font-weight="900">Interactive Hotkeys Guide (F1)</text>
+  <text x="64" y="170" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="18">Winter 2027 · 60–144 FPS · 100% EAC-Safe · Zero-Alloc Architecture</text>
+  <rect x="64" y="198" width="992" height="66" rx="14" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <circle cx="96" cy="231" r="8" fill="#fbbf24"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="120" y="228" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="21" font-weight="800">1-Click Input.ini Conflict Scanner</text>
+  <text x="120" y="250" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="15">Reads SCUM Input.ini and resolves overlapping key chords safely</text>
+  <rect x="64" y="280" width="992" height="66" rx="14" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <circle cx="96" cy="313" r="8" fill="#38bdf8"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></circle>
+  <text x="120" y="310" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="21" font-weight="800">Instant Search &amp; 2-Column Layout</text>
+  <text x="120" y="332" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="15">Find any map, route, squad, or voice shortcut in milliseconds</text>
+  <rect x="64" y="362" width="992" height="66" rx="14" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <circle cx="96" cy="395" r="8" fill="#22c55e"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.0s" repeatCount="indefinite"/></circle>
+  <text x="120" y="392" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="21" font-weight="800">Keyboard Presets (Full / TKL / Left-Handed)</text>
+  <text x="120" y="414" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="15">Tailored layouts for 60%, TKL &amp; left-handed gaming setups</text>
+  <rect x="64" y="444" width="992" height="66" rx="14" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.22"/>
+  <circle cx="96" cy="477" r="8" fill="#c084fc"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.4s" repeatCount="indefinite"/></circle>
+  <text x="120" y="474" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="21" font-weight="800">Chat-Safe Input Guard</text>
+  <text x="120" y="496" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="15">Never triggers map shortcuts while typing in SCUM in-game chat</text>
+  <!-- Footer Status Bar -->
+  <rect x="64" y="546" width="992" height="48" rx="12" fill="#0d1526" stroke="#94a3b8" stroke-opacity="0.2"/>
+  <text x="88" y="576" fill="#7dd3fc" font-family="Cascadia Code,Consolas,monospace" font-size="15" font-weight="700">F1 Hotkeys Guide · Input.ini Sync</text>
+  <text x="1032" y="576" text-anchor="end" fill="#fde047" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700">Zero Conflicts</text>
+</svg>
