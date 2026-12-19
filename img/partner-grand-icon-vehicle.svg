@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Vehicles and Aircraft">
+  <defs><linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0e2238"/><stop offset="100%" stop-color="#0a1322"/></linearGradient></defs>
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#ic)" stroke="#38bdf8" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M11 28l3-9a3 3 0 0 1 2.8-2h14.4a3 3 0 0 1 2.8 2l3 9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round"/><rect x="10" y="26" width="28" height="7" rx="2.5" fill="none" stroke="#7dd3fc" stroke-width="2.2"/><circle cx="16" cy="34" r="3" fill="#38bdf8"/><circle cx="32" cy="34" r="3" fill="#38bdf8"/>
+</svg>
