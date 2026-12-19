@@ -8,7 +8,7 @@
   <!-- Fluent Window Titlebar -->
   <rect x="32" y="28" width="1056" height="54" rx="14" fill="#0d1526" stroke="#94a3b8" stroke-opacity="0.18"/>
   <circle cx="62" cy="55" r="7" fill="#38bdf8"/><circle cx="84" cy="55" r="7" fill="#fbbf24"/><circle cx="106" cy="55" r="7" fill="#22c55e"/>
-  <text x="134" y="61" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="18" font-weight="800">ZiloreMiniMap v0.0.24 · Windows 11 Fluent 2</text>
+  <text x="134" y="61" fill="#f1f5fb" font-family="Segoe UI,system-ui,sans-serif" font-size="18" font-weight="800">ZiloreMiniMap v0.0.25 · Windows 11 Fluent 2</text>
   <rect x="850" y="40" width="218" height="30" rx="15" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.5"/>
   <text x="959" y="60" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI,system-ui,sans-serif" font-size="14" font-weight="800">100% EAC-Safe</text>
   <!-- Title -->
@@ -32,6 +32,6 @@
   <text x="120" y="496" fill="#9fb0c7" font-family="Segoe UI,system-ui,sans-serif" font-size="15">3 1-Click Presets · 9 Languages (1,518 keys) · Windows 11 Mica Alt</text>
   <!-- Footer Status Bar -->
   <rect x="64" y="546" width="992" height="48" rx="12" fill="#0d1526" stroke="#94a3b8" stroke-opacity="0.2"/>
-  <text x="88" y="576" fill="#7dd3fc" font-family="Cascadia Code,Consolas,monospace" font-size="15" font-weight="700">ZiloreMiniMap v0.0.24 · 100% EAC-Safe</text>
+  <text x="88" y="576" fill="#7dd3fc" font-family="Cascadia Code,Consolas,monospace" font-size="15" font-weight="700">ZiloreMiniMap v0.0.25 · 100% EAC-Safe</text>
   <text x="1032" y="576" text-anchor="end" fill="#fde047" font-family="Segoe UI,system-ui,sans-serif" font-size="15" font-weight="700">❄ Winter 2026–2027</text>
 </svg>
