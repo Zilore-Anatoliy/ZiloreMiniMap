@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" width="220" height="150" role="img" aria-label="New Year 2027 Festive Gifts">
+  <defs>
+    <linearGradient id="giftRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f43f5e"/><stop offset="100%" stop-color="#be123c"/></linearGradient>
+    <linearGradient id="giftRedLid" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fb7185"/><stop offset="100%" stop-color="#e11d48"/></linearGradient>
+    <linearGradient id="giftIce" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0369a1"/></linearGradient>
+    <linearGradient id="giftIceLid" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7dd3fc"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    <linearGradient id="giftPine" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#047857"/></linearGradient>
+    <linearGradient id="giftPineLid" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+    <linearGradient id="ribGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef08a"/><stop offset="55%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+    <linearGradient id="ribSilver" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#e0f2fe"/><stop offset="100%" stop-color="#94a3b8"/></linearGradient>
+    <radialGradient id="giftGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Frosted Snow Base -->
+  <ellipse cx="110" cy="138" rx="96" ry="10" fill="#38bdf8" fill-opacity="0.24"/>
+  <ellipse cx="110" cy="136" rx="78" ry="6" fill="#e0f2fe" fill-opacity="0.45"/>
+
+  <!-- Left Tall Ice-Blue Gift Box -->
+  <g>
+    <rect x="20" y="64" width="60" height="70" rx="7" fill="url(#giftIce)" stroke="#bae6fd" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="16" y="54" width="68" height="15" rx="5" fill="url(#giftIceLid)"/>
+    <rect x="45" y="54" width="10" height="80" fill="url(#ribSilver)"/>
+    <rect x="20" y="92" width="60" height="8" fill="url(#ribSilver)" fill-opacity="0.9"/>
+    <path d="M50,54 C35,34 25,46 42,54 Z" fill="url(#ribSilver)"/>
+    <path d="M50,54 C65,34 75,46 58,54 Z" fill="url(#ribSilver)"/>
+    <circle cx="50" cy="53" r="4.5" fill="#ffffff"/>
+  </g>
+
+  <!-- Right Emerald Gift Box -->
+  <g>
+    <rect x="142" y="76" width="58" height="58" rx="7" fill="url(#giftPine)" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="138" y="67" width="66" height="14" rx="5" fill="url(#giftPineLid)"/>
+    <rect x="166" y="67" width="10" height="67" fill="url(#ribGold)"/>
+    <rect x="142" y="99" width="58" height="8" fill="url(#ribGold)" fill-opacity="0.92"/>
+    <path d="M171,67 C157,49 149,60 164,67 Z" fill="url(#ribGold)"/>
+    <path d="M171,67 C185,49 193,60 178,67 Z" fill="url(#ribGold)"/>
+    <circle cx="171" cy="66" r="4.2" fill="#fef08a"/>
+  </g>
+
+  <!-- Center Hero Crimson Gift Box -->
+  <g>
+    <rect x="68" y="62" width="84" height="74" rx="8" fill="url(#giftRed)" stroke="#fecdd3" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="63" y="50" width="94" height="17" rx="5" fill="url(#giftRedLid)"/>
+    <rect x="104" y="50" width="12" height="86" fill="url(#ribGold)"/>
+    <rect x="68" y="92" width="84" height="10" fill="url(#ribGold)"/>
+    <path d="M110,50 C90,22 74,38 99,50 Z" fill="url(#ribGold)"/>
+    <path d="M110,50 C130,22 146,38 121,50 Z" fill="url(#ribGold)"/>
+    <circle cx="110" cy="49" r="5.5" fill="#fef9c3"/>
+  </g>
+
+  <!-- Twinkling Holiday Sparkles -->
+  <g>
+    <circle cx="110" cy="24" r="14" fill="url(#giftGlow)"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <path d="M110,14 L112,21 L119,23 L112,25 L110,32 L108,25 L101,23 L108,21 Z" fill="#fef9c3"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></path>
+    <path d="M36,28 L37.5,33 L42.5,34.5 L37.5,36 L36,41 L34.5,36 L29.5,34.5 L34.5,33 Z" fill="#bae6fd"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></path>
+    <path d="M186,34 L187.5,39 L192.5,40.5 L187.5,42 L186,47 L184.5,42 L179.5,40.5 L184.5,39 Z" fill="#fde047"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/></path>
+  </g>
+</svg>

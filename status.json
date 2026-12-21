@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "service": "ZiloreMiniMap",
+  "domain": "minimap.zilore.app",
+  "status": "operational",
+  "version": "0.0.25",
+  "patch": "v0.0.25-r19",
+  "releaseStage": "RC1-ReadyFor-v1.0.0",
+  "generatedUtc": "2026-12-20T07:45:00Z",
+  "privacy": {
+    "zeroJs": true,
+    "trackers": 0,
+    "cookies": 0,
+    "aiScrapersBlocked": true,
+    "gdprZeroTelemetry": true
+  },
+  "security": {
+    "eacSafe": true,
+    "authenticodeSha256Tsa": true,
+    "cmsP7sSigned": true,
+    "observatoryTarget": "A+",
+    "defensiveGates": 193,
+    "xunitTests": "936+",
+    "zeroAllocBenchmarks": 466,
+    "zeroEmptyCatch": true,
+    "zeroBlockingDispatcherInvoke": true
+  },
+  "relay": {
+    "protocol": "HTTPS/1.1 101 Stealth + Direct P2P",
+    "ports": [
+      443,
+      8443
+    ],
+    "encryption": "Hybrid Post-Quantum ML-KEM-768 (FIPS 203) + AES-256 + Strict SHA-256 Pinning",
+    "antiDpi": true,
+    "state": "operational"
+  },
+  "localization": {
+    "languages": 9,
+    "keysPerLanguage": 1518
+  },
+  "winterEdition": true,
+  "newYear2027": true
+}
