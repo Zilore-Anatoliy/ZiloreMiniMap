@@ -270,7 +270,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .winter-garland{
   position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:32px;z-index:10000;pointer-events:none;contain:strict;
-  background:url("/img/newyear-garland-2027.svg?v=0026r2") repeat-x top center/440px 32px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r4") repeat-x top center/440px 32px;
   animation:ziloreBulbPulse 3.8s ease-in-out infinite,ziloreGarlandGlow 6.6s ease-in-out infinite;
 }
 .winter-snow-layer{position:fixed;inset:0;pointer-events:none;z-index:9997;overflow:hidden;contain:strict}
@@ -319,9 +319,10 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .ny-tree-corner img{width:100%;height:100%;display:block;object-fit:contain}
 .ny-gifts-corner{
-  position:fixed;left:calc(max(14px,env(safe-area-inset-left)) + 86px);bottom:max(12px,env(safe-area-inset-bottom));
-  width:92px;height:62px;z-index:9996;pointer-events:none;
-  filter:drop-shadow(0 8px 18px rgba(2,8,20,.5));
+  position:fixed;left:calc(max(14px,env(safe-area-inset-left)) + 98px);bottom:max(10px,env(safe-area-inset-bottom));
+  width:90px;height:62px;z-index:9996;pointer-events:none;
+  filter:drop-shadow(0 8px 18px rgba(2,8,20,.48));
+  animation:ziloreTreeFloat 5.2s ease-in-out .6s infinite;
 }
 .ny-gifts-corner img{width:100%;height:100%;display:block;object-fit:contain}
 
@@ -560,7 +561,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 .cmp-mid{color:var(--gold-hi);font-weight:700}
 .cmp-no{color:var(--danger);font-weight:700}
 
-.tier-pill-row{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 16px}
+.tier-pill-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin:6px 0 16px}
 .tier-pill{
   display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;
   font:700 .78rem var(--mono);background:var(--surface-2);border:1px solid var(--border-hi);color:var(--ink);
@@ -595,7 +596,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .ny-holiday-card::before{
   content:"";position:absolute;top:0;left:0;right:0;height:28px;pointer-events:none;opacity:.95;
-  background:url("/img/newyear-garland-2027.svg?v=0026r2") repeat-x top center/380px 28px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r4") repeat-x top center/380px 28px;
 }
 .ny-holiday-hero{
   display:grid;grid-template-columns:124px minmax(0,1fr) 186px;gap:22px;align-items:center;
@@ -616,6 +617,75 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 .ny-gift-tile h3{margin:0;font-size:1rem;font-weight:800;color:var(--ink)}
 .ny-gift-tile p{margin:0;font-size:.88rem;color:var(--ink-muted);line-height:1.5}
 .ny-gift-tile .btn{margin-top:auto}
+
+/* ── Corporate New Year 2027 Countdown & Live Bot Pricing Cards ──────────── */
+.ny-countdown-wrap{
+  margin:14px auto 22px;padding:16px 18px;border-radius:16px;max-width:640px;
+  background:color-mix(in srgb,var(--surface-2) 84%,transparent);
+  border:1px solid color-mix(in srgb,var(--gold) 36%,var(--border));
+  box-shadow:inset 0 1px 0 var(--rim);
+}
+.ny-countdown-head{
+  display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;
+  font-size:.82rem;font-weight:750;color:var(--gold-hi);letter-spacing:.03em;text-transform:uppercase;margin-bottom:10px;
+}
+.ny-countdown-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ny-cd-cell{
+  border-radius:12px;padding:10px 8px;text-align:center;
+  background:color-mix(in srgb,var(--bg-alt) 82%,transparent);
+  border:1px solid color-mix(in srgb,var(--accent) 26%,var(--border));
+  display:grid;gap:2px;
+}
+.ny-cd-num{font-size:clamp(1.35rem,2.4vw,1.9rem);font-weight:850;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.ny-cd-lbl{font-size:.72rem;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.04em}
+.bot-promo-banner{
+  margin:0 0 12px;padding:9px 13px;border-radius:11px;font-size:.84rem;font-weight:700;
+  color:var(--ink);background:color-mix(in srgb,var(--gold) 14%,var(--surface-2));
+  border:1px solid color-mix(in srgb,var(--gold) 36%,var(--border));
+}
+.tier-pill{display:flex;flex-direction:column;gap:4px;padding:11px 13px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border);transition:border-color .16s ease}
+.tier-pill.is-promo{border-color:color-mix(in srgb,var(--gold) 48%,var(--accent));background:color-mix(in srgb,var(--gold) 8%,var(--surface-2))}
+.tier-pill-title{font-size:.82rem;font-weight:750;color:var(--ink-muted)}
+.tier-pill-price{display:inline-flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:1.08rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.tier-pill-old{font-size:.82rem;color:var(--ink-muted);opacity:.78;text-decoration:line-through}
+.tier-pill-disc{padding:1px 6px;border-radius:999px;font-size:.68rem;font-weight:800;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--gold-hi);border:1px solid color-mix(in srgb,var(--gold) 42%,transparent)}
+.tier-pill-stock{font-size:.72rem;font-weight:700;display:inline-flex;align-items:center;gap:5px}
+.tier-pill-stock.is-in{color:var(--live)}
+.tier-pill-stock.is-wait{color:var(--gold)}
+.pill-badge.is-live{background:color-mix(in srgb,var(--live) 16%,transparent);border-color:color-mix(in srgb,var(--live) 40%,transparent);color:var(--live)}
+
+/* ── Clickable 1-Click Tier Deep-Links & Interactive Display/HUD Calculator ─ */
+a.tier-pill{text-decoration:none;cursor:pointer;position:relative}
+a.tier-pill:hover,a.tier-pill:focus-visible{transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow-sm)}
+.tier-pill-cta{margin-top:4px;font-size:.74rem;font-weight:750;color:var(--accent-hi);display:inline-flex;align-items:center;gap:4px}
+.hud-calc-card{
+  margin-top:24px;border-radius:18px;padding:22px 24px;background:var(--surface);
+  border:1px solid var(--border);box-shadow:var(--shadow-sm);display:grid;gap:14px;
+}
+.hud-calc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hud-calc-head h3{margin:0;font-size:1.05rem;font-weight:800;color:var(--ink)}
+.hud-calc-tabs{display:inline-flex;flex-wrap:wrap;gap:6px;background:var(--surface-2);padding:4px;border-radius:11px;border:1px solid var(--border)}
+.hud-calc-tabs label{padding:6px 12px;border-radius:8px;font-size:.8rem;font-weight:750;color:var(--ink-muted);cursor:pointer;user-select:none;transition:background .15s ease,color .15s ease}
+.hud-calc-tabs label:hover{color:var(--ink)}
+#hud-res-1080:checked ~ .hud-calc-head .hud-calc-tabs label[for="hud-res-1080"],
+#hud-res-1440:checked ~ .hud-calc-head .hud-calc-tabs label[for="hud-res-1440"],
+#hud-res-4k:checked ~ .hud-calc-head .hud-calc-tabs label[for="hud-res-4k"],
+#hud-res-uw:checked ~ .hud-calc-head .hud-calc-tabs label[for="hud-res-uw"]{background:var(--accent);color:var(--accent-ink)}
+.hud-calc-panel{display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#hud-res-1080:checked ~ .hud-panel-1080,
+#hud-res-1440:checked ~ .hud-panel-1440,
+#hud-res-4k:checked ~ .hud-panel-4k,
+#hud-res-uw:checked ~ .hud-panel-uw{display:grid}
+.hud-stat{border-radius:12px;padding:12px 14px;background:var(--surface-2);border:1px solid var(--border);display:grid;gap:3px}
+.hud-stat strong{font-size:1.02rem;font-weight:850;color:var(--ink);font-variant-numeric:tabular-nums}
+.hud-stat span{font-size:.78rem;color:var(--ink-muted)}
+.hud-theme-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--border);font-size:.82rem;color:var(--ink-muted)}
+.hud-theme-pills{display:inline-flex;gap:6px;flex-wrap:wrap}
+.hud-theme-pills label{padding:4px 10px;border-radius:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--ink);font-weight:700;font-size:.76rem;cursor:pointer}
+.hud-theme-pills label:hover{border-color:var(--accent)}
+@media (max-width:720px){.hud-calc-panel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
 
 /* ── Changelog, Release Notes & Timeline ─────────────────────────────────── */
 .changelog-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:20px;align-items:start}
@@ -928,6 +998,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
   .squad-tabs-bar label{justify-content:center;min-height:44px}
 }
 @media (max-width:480px){
+  .ny-countdown-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hero{padding:32px 0 26px}
   .section{padding:38px 0}
   .metrics-grid{grid-template-columns:1fr}

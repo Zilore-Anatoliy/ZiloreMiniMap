@@ -1,0 +1,31 @@
+/* ============================================================================
+ * ZiloreMiniMap — Modular Seasonal Theme Layer: Winter 2026–2027
+ * To disable or swap seasonal theme after holidays: remove this single <link>
+ * or replace with season-spring.css / season-base.css without editing style.css.
+ * ============================================================================ */
+:root{
+  --season-active:"winter-2027";
+  --season-accent-gold:#fbbf24;
+  --season-accent-ice:#7dd3fc;
+}
+.ny-holiday-card{
+  box-shadow:var(--shadow),0 0 42px color-mix(in srgb,var(--season-accent-gold) 12%,transparent),inset 0 1px 0 var(--rim);
+}
+.ny-countdown-wrap{
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 0%,color-mix(in srgb,var(--season-accent-gold) 12%,transparent),transparent 72%),
+    color-mix(in srgb,var(--surface-2) 88%,transparent);
+}
+.ny-cd-cell{
+  transition:transform .2s var(--ease-out),border-color .2s ease;
+}
+.ny-cd-cell:hover{
+  transform:translateY(-1px);
+  border-color:color-mix(in srgb,var(--season-accent-gold) 52%,var(--accent));
+}
+.tier-pill.is-promo{
+  box-shadow:0 6px 18px color-mix(in srgb,var(--season-accent-gold) 14%,transparent);
+}
+@media (prefers-reduced-motion:reduce){
+  .ny-cd-cell{transition:none!important}
+}
