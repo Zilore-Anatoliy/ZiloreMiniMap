@@ -220,9 +220,6 @@
         syncBadge.className = 'pill-badge is-live';
       }
     }
-    setStatusNode('st-bot', data.maintenanceMode ? 'warn' : 'ok', data.maintenanceMode
-      ? (lang === 'en' ? 'Maintenance' : 'Техработы')
-      : (lang === 'en' ? 'Online · Live Catalog' : 'Онлайн · Живой каталог'));
   }
 
   function syncBotPrices() {
@@ -243,49 +240,8 @@
       .catch(function () { /* Graceful static fallback already rendered in HTML */ })
       .finally(function () { if (timeoutId) window.clearTimeout(timeoutId); });
   }
-
-
-  /* 5. Live Infrastructure Status Sync (/status.json + live bot catalog result) */
-  function setStatusNode(idPrefix, stateKind, labelText) {
-    var dot = document.getElementById(idPrefix + '-dot');
-    var txt = document.getElementById(idPrefix + '-state');
-    if (dot) {
-      dot.className = 'status-dot' + (stateKind === 'warn' ? ' is-warn' : (stateKind === 'down' ? ' is-down' : ''));
-    }
-    if (txt && labelText) txt.textContent = labelText;
-  }
-
-  function syncInfraStatus() {
-    var strip = document.getElementById('live-status-strip');
-    if (!strip || typeof window.fetch !== 'function') return;
-    var ctrl = typeof window.AbortController === 'function' ? new window.AbortController() : null;
-    var tid = ctrl ? window.setTimeout(function () { ctrl.abort(); }, 3000) : 0;
-    var opts = { method: 'GET', credentials: 'omit', cache: 'no-cache' };
-    if (ctrl) opts.signal = ctrl.signal;
-
-    window.fetch('/status.json', opts)
-      .then(function (r) { return r && r.ok ? r.json() : null; })
-      .then(function (st) {
-        if (!st) return;
-        var relayOk = !st.relay || st.relay.state === 'operational';
-        setStatusNode('st-relay', relayOk ? 'ok' : 'warn', relayOk
-          ? (lang === 'en' ? 'Operational · PQ-TLS 1.3' : 'Работает · PQ-TLS 1.3')
-          : (lang === 'en' ? 'Degraded' : 'Ограничен'));
-        setStatusNode('st-dns', st.status === 'operational' ? 'ok' : 'warn', st.status === 'operational'
-          ? (lang === 'en' ? 'Operational · DoH/DoT/DoQ' : 'Работает · DoH/DoT/DoQ')
-          : (lang === 'en' ? 'Maintenance' : 'Обслуживание'));
-        var meta = document.getElementById('live-status-meta');
-        if (meta) {
-          meta.textContent = 'ZiloreMiniMap v' + String(st.version || '0.0.26') + ' · 100% EAC-Safe';
-        }
-      })
-      .catch(function () { /* Static operational fallback remains visible */ })
-      .finally(function () { if (tid) window.clearTimeout(tid); });
-  }
-
   initPreferences();
   initNavigationUx();
   initCountdown();
-  syncInfraStatus();
   syncBotPrices();
 })();

@@ -270,7 +270,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .winter-garland{
   position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:32px;z-index:10000;pointer-events:none;contain:strict;
-  background:url("/img/newyear-garland-2027.svg?v=0026r6") repeat-x top center/440px 32px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r7") repeat-x top center/440px 32px;
   animation:ziloreBulbPulse 3.8s ease-in-out infinite,ziloreGarlandGlow 6.6s ease-in-out infinite;
 }
 .winter-snow-layer{position:fixed;inset:0;pointer-events:none;z-index:9997;overflow:hidden;contain:strict}
@@ -596,7 +596,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .ny-holiday-card::before{
   content:"";position:absolute;top:0;left:0;right:0;height:28px;pointer-events:none;opacity:.95;
-  background:url("/img/newyear-garland-2027.svg?v=0026r6") repeat-x top center/380px 28px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r7") repeat-x top center/380px 28px;
 }
 .ny-holiday-hero{
   display:grid;grid-template-columns:124px minmax(0,1fr) 186px;gap:22px;align-items:center;
@@ -685,31 +685,7 @@ a.tier-pill:hover,a.tier-pill:focus-visible{transform:translateY(-2px);border-co
 .hud-theme-pills label:hover{border-color:var(--accent)}
 @media (max-width:720px){.hud-calc-panel{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* ── Live Infrastructure Status Strip & Release SHA-256 Pills (Phase 11) ─── */
-.live-status-strip{
-  margin-top:22px;padding:16px 20px;border-radius:16px;
-  background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm);
-  display:grid;gap:12px;
-}
-.live-status-head{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
-  font-size:.86rem;font-weight:800;color:var(--ink);
-}
-.live-status-meta{font-size:.76rem;font-weight:700;color:var(--ink-muted);font-family:var(--mono)}
-.live-status-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.status-node{
-  padding:10px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--border);
-  display:flex;align-items:center;gap:10px;min-width:0;
-}
-.status-dot{
-  width:10px;height:10px;border-radius:999px;flex:0 0 10px;
-  background:var(--live);box-shadow:0 0 10px color-mix(in srgb,var(--live) 58%,transparent);
-}
-.status-dot.is-warn{background:var(--gold);box-shadow:0 0 10px color-mix(in srgb,var(--gold) 58%,transparent)}
-.status-dot.is-down{background:var(--danger);box-shadow:0 0 10px color-mix(in srgb,var(--danger) 58%,transparent)}
-.status-node-body{display:grid;gap:1px;min-width:0}
-.status-node-name{font-size:.82rem;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.status-node-state{font-size:.73rem;font-weight:700;color:var(--ink-muted);font-variant-numeric:tabular-nums}
+/* ── Release SHA-256 Checksum Pills ──────────────────────────────────────── */
 .hash-pill{
   margin-top:10px;padding:7px 10px;border-radius:9px;
   background:var(--surface-2);border:1px solid var(--border);
@@ -718,8 +694,6 @@ a.tier-pill:hover,a.tier-pill:focus-visible{transform:translateY(-2px);border-co
   word-break:break-all;font-variant-numeric:tabular-nums;
 }
 .hash-pill strong{color:var(--ink);font-weight:800}
-@media (max-width:980px){.live-status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.live-status-grid{grid-template-columns:1fr}}
 
 
 
