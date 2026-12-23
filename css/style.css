@@ -270,7 +270,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .winter-garland{
   position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:32px;z-index:10000;pointer-events:none;contain:strict;
-  background:url("/img/newyear-garland-2027.svg?v=0026r5") repeat-x top center/440px 32px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r6") repeat-x top center/440px 32px;
   animation:ziloreBulbPulse 3.8s ease-in-out infinite,ziloreGarlandGlow 6.6s ease-in-out infinite;
 }
 .winter-snow-layer{position:fixed;inset:0;pointer-events:none;z-index:9997;overflow:hidden;contain:strict}
@@ -596,7 +596,7 @@ section[id],article[id],div[id]{scroll-margin-top:84px}
 }
 .ny-holiday-card::before{
   content:"";position:absolute;top:0;left:0;right:0;height:28px;pointer-events:none;opacity:.95;
-  background:url("/img/newyear-garland-2027.svg?v=0026r5") repeat-x top center/380px 28px;
+  background:url("/img/newyear-garland-2027.svg?v=0026r6") repeat-x top center/380px 28px;
 }
 .ny-holiday-hero{
   display:grid;grid-template-columns:124px minmax(0,1fr) 186px;gap:22px;align-items:center;
@@ -725,7 +725,8 @@ a.tier-pill:hover,a.tier-pill:focus-visible{transform:translateY(-2px);border-co
 
 
 /* ── Changelog, Release Notes & Timeline ─────────────────────────────────── */
-.changelog-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:20px;align-items:start}
+.changelog-grid{display:grid;grid-template-columns:1fr;gap:20px;align-items:start}
+.changelog-actions{margin-top:16px;display:flex;justify-content:flex-end}
 .release-meta-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .pill-badge{
   display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:.76rem;font-weight:800;

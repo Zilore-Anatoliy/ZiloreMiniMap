@@ -275,8 +275,8 @@
           ? (lang === 'en' ? 'Operational · DoH/DoT/DoQ' : 'Работает · DoH/DoT/DoQ')
           : (lang === 'en' ? 'Maintenance' : 'Обслуживание'));
         var meta = document.getElementById('live-status-meta');
-        if (meta && st.security && typeof st.security.defensiveGates === 'number') {
-          meta.textContent = 'v' + String(st.version || '0.0.26') + ' · ' + st.security.defensiveGates + (lang === 'en' ? ' gates · ' : ' гейтов · ') + String(st.security.xunitTests || '960+') + ' xUnit';
+        if (meta) {
+          meta.textContent = 'ZiloreMiniMap v' + String(st.version || '0.0.26') + ' · 100% EAC-Safe';
         }
       })
       .catch(function () { /* Static operational fallback remains visible */ })
