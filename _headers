@@ -1,4 +1,4 @@
-# ZiloreMiniMap Tier-1 Enterprise Edge Security Headers (Cloudflare Pages / Netlify · v0.0.26-r11)
+# ZiloreMiniMap Tier-1 Enterprise Edge Security Headers (Cloudflare Pages / Netlify · v0.0.26-r12)
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
   Content-Security-Policy: default-src 'none'; script-src 'self'; object-src 'none'; media-src 'none'; worker-src 'none'; child-src 'none'; connect-src 'self' https://pay.zilore.app; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
