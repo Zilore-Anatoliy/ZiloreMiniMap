@@ -1,5 +1,5 @@
 # ZiloreMiniMap Official Site (https://minimap.zilore.app)
-# Tier-1 Enterprise Bot, Scraper & AI-Crawler Policy (v0.0.25 · RFC 9309 Deduplicated)
+# Tier-1 Enterprise Bot, Scraper & AI-Crawler Policy (v0.0.26 · RFC 9309 Deduplicated)
 
 # --- Block AI Training & Content Scrapers ---
 User-agent: GPTBot

@@ -1,10 +1,10 @@
-# Актуальные скриншоты ZiloreMiniMap v0.0.25 Build (64517)
+# Актуальные скриншоты ZiloreMiniMap v0.0.26 Build (64517)
 
-В каталоге размещены 18 базовых скриншотов интерфейса (`img/screenshots/`), 3 обзора (`img/v19/`) и 6 новых живых экранов `v0.0.25` (`img/v25/`), нарезанных с реальной записи интерфейса Windows 11 и оптимизированных в WebP (method 6) для мгновенной загрузки на `minimap.zilore.app`, `README.md` и `README_EN.md`.
+В каталоге размещены 18 базовых скриншотов интерфейса (`img/screenshots/`), 3 обзора (`img/v19/`) и 6 новых живых экранов `v0.0.26` (`img/v25/`), нарезанных с реальной записи интерфейса Windows 11 и оптимизированных в WebP (method 6) для мгновенной загрузки на `minimap.zilore.app`, `README.md` и `README_EN.md`.
 
 ## Базовая галерея (`website/img/screenshots/`, 18 WebP)
 - `01-hud-minimap.webp` (240x344) — Круглая HUD-миникарта и карточка статуса
-- `02-tray-flyout.webp` (356x520) — Fluent-меню системного трея Windows 11 (`v0.0.25`)
+- `02-tray-flyout.webp` (356x520) — Fluent-меню системного трея Windows 11 (`v0.0.26`)
 - `03-onboarding-step1.webp` (1120x730) — Мастер первичной настройки — Старт
 - `04-onboarding-step2.webp` (1120x730) — Мастер настройки — Клавиши и проверка
 - `05-eula-security.webp` (740x600) — Соглашение EULA и политика EAC-Safe
@@ -29,4 +29,4 @@
 - `../v25/group-routes-hub-v25.webp` (790x840) — Инструменты группы — Маршруты и профили карты
 - `../v25/poi-filter-drawer-v25.webp` (430x630) — Фильтр категорий POI (142 категории)
 - `../v25/settings-friends-v25.webp` (1120x810) — Раздел «Друзья проекта» и Discord автора
-- `../v25/about-v25.webp` (660x680) — Окно «О программе ZiloreMiniMap v0.0.25 Build (64517)»
+- `../v25/about-v25.webp` (660x680) — Окно «О программе ZiloreMiniMap v0.0.26 Build (64517)»

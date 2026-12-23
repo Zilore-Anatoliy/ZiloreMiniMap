@@ -1,11 +1,19 @@
 {
+  "id": "/",
   "name": "ZiloreMiniMap — Tactical Minimap & GPS for SCUM",
   "short_name": "ZiloreMiniMap",
+  "description": "Zero-JS official portal for ZiloreMiniMap — 60-144 Hz SCUM tactical minimap, offline road router & post-quantum live squad.",
+  "lang": "ru",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0b111a",
-  "theme_color": "#0b111a",
+  "background_color": "#070c16",
+  "theme_color": "#070c16",
   "icons": [
-    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" }
+    {
+      "src": "/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }
