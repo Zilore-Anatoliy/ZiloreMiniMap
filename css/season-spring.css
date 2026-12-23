@@ -1,0 +1,35 @@
+/* ============================================================================
+ * ZiloreMiniMap — Modular Seasonal Theme Layer: Spring Corporate Accent
+ * Clean emerald/sky corporate aesthetic without winter overlays.
+ * ============================================================================ */
+:root{
+  --season-active:"spring-corporate";
+  --accent:#10b981;
+  --accent-hi:#34d399;
+  --border-hi:rgba(16,185,129,.46);
+}
+.winter-garland,
+.ny-aurora,
+.ny-sparkles,
+.winter-snow-layer,
+.ny-snow-deep,
+.ny-tree-corner,
+.ny-gifts-corner,
+.ny-popup,
+.ny-fireworks-bg,
+#newyear-2027,
+.snow-toggle,
+.subnav-pills a[href="#newyear-2027"],
+.hero-cta a[href="#newyear-2027"]{
+  display:none!important;
+  animation:none!important;
+}
+.site-header{
+  padding-top:env(safe-area-inset-top,0px);
+}
+.back-to-top{
+  bottom:max(22px,env(safe-area-inset-bottom));
+}
+@media (max-width:720px){
+  .back-to-top{bottom:calc(74px + env(safe-area-inset-bottom))}
+}

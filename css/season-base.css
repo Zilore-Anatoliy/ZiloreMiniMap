@@ -1,0 +1,33 @@
+/* ============================================================================
+ * ZiloreMiniMap — Modular Seasonal Theme Layer: Clean Corporate Base (Non-Holiday)
+ * Swap <link href="/css/season-winter.css"> -> <link href="/css/season-base.css">
+ * after the holidays to switch to clean corporate mode with zero HTML edits.
+ * ============================================================================ */
+:root{
+  --season-active:"base-corporate";
+}
+.winter-garland,
+.ny-aurora,
+.ny-sparkles,
+.winter-snow-layer,
+.ny-snow-deep,
+.ny-tree-corner,
+.ny-gifts-corner,
+.ny-popup,
+.ny-fireworks-bg,
+#newyear-2027,
+.snow-toggle,
+.subnav-pills a[href="#newyear-2027"],
+.hero-cta a[href="#newyear-2027"]{
+  display:none!important;
+  animation:none!important;
+}
+.site-header{
+  padding-top:env(safe-area-inset-top,0px);
+}
+.back-to-top{
+  bottom:max(22px,env(safe-area-inset-bottom));
+}
+@media (max-width:720px){
+  .back-to-top{bottom:calc(74px + env(safe-area-inset-bottom))}
+}
