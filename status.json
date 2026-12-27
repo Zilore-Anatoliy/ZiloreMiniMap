@@ -3,10 +3,10 @@
   "service": "ZiloreMiniMap",
   "domain": "minimap.zilore.app",
   "status": "operational",
-  "version": "0.0.26",
-  "patch": "v0.0.26-r18",
-  "releaseStage": "RC1-ReadyFor-v1.0.0",
-  "generatedUtc": "2026-12-23T12:45:00Z",
+  "version": "0.0.27",
+  "patch": "v0.0.27-r1",
+  "releaseStage": "GA-Enterprise",
+  "generatedUtc": "2026-12-27T17:50:00Z",
   "privacy": {
     "zeroJs": true,
     "trackers": 0,
@@ -19,25 +19,26 @@
     "authenticodeSha256Tsa": true,
     "cmsP7sSigned": true,
     "observatoryTarget": "A+",
-    "defensiveGates": 223,
-    "xunitTests": "963+",
+    "defensiveGates": 276,
+    "xunitTests": "1023+",
     "zeroAllocBenchmarks": 466,
     "zeroEmptyCatch": true,
     "zeroBlockingDispatcherInvoke": true
   },
   "relay": {
-    "protocol": "HTTPS/1.1 101 Stealth + Direct P2P",
+    "protocol": "HTTPS/1.1 101 Stealth + Direct P2P (ZHP5/ZUD5)",
     "ports": [
       443,
       8443
     ],
     "encryption": "Hybrid Post-Quantum ML-KEM-768 (FIPS 203) + AES-256 + Strict SHA-256 Pinning",
     "antiDpi": true,
+    "unlimitedTraffic": true,
     "state": "operational"
   },
   "localization": {
     "languages": 9,
-    "keysPerLanguage": 1518
+    "keysPerLanguage": 1534
   },
   "winterEdition": true,
   "newYear2027": true

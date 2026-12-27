@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="ZiloreMiniMap v0.0.26 ❄ Happy New Year 2027!">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="ZiloreMiniMap v0.0.27 ❄ Happy New Year 2027!">
   <defs>
     <linearGradient id="wbBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eef5ff"/><stop offset="100%" stop-color="#ffffff"/></linearGradient>
     <radialGradient id="wbAur1" cx="24%" cy="18%" r="55%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
@@ -25,10 +25,10 @@
   <!-- Corporate Typography -->
   <rect x="64" y="64" width="380" height="34" rx="17" fill="#0284c7" fill-opacity="0.14" stroke="#0284c7" stroke-opacity="0.42"/>
   <text x="84" y="86" fill="#92400e" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="14" font-weight="800">❄ Happy New Year 2027!</text>
-  <text x="64" y="164" fill="url(#wbTitle)" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="56" font-weight="900">ZiloreMiniMap v0.0.26</text>
+  <text x="64" y="164" fill="url(#wbTitle)" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="56" font-weight="900">ZiloreMiniMap v0.0.27</text>
   <text x="64" y="210" fill="#334155" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="22" font-weight="600">Tactical Minimap · GPS · ML-KEM-768 Squad · Windows 11</text>
   <rect x="64" y="248" width="560" height="44" rx="12" fill="#ffffff" fill-opacity="0.88" stroke="#0284c7" stroke-opacity="0.35"/>
-  <text x="86" y="276" fill="#0f172a" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="17" font-weight="700">v0.0.26 · 100% EAC-Safe · 9 Languages · Live Bot Sync</text>
+  <text x="86" y="276" fill="#0f172a" font-family="Segoe UI,system-ui,-apple-system,sans-serif" font-size="17" font-weight="700">v0.0.27 · 100% EAC-Safe · 9 Languages · Live Bot Sync</text>
   <!-- Detailed 4-Tier Nordic Tree & Wrapped Gifts (treeG) -->
   <g id="treeG" transform="translate(1010,50)">
     <ellipse cx="95" cy="256" rx="88" ry="11" fill="#38bdf8" fill-opacity="0.24"/>

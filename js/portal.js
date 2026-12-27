@@ -1,4 +1,4 @@
-/* ZiloreMiniMap Portal Runtime v0.0.26 — Strict CSP (Safe DOM API, Zero Trackers) */
+/* ZiloreMiniMap Portal Runtime v0.0.27 — Strict CSP (Safe DOM API, Zero Trackers) */
 (function () {
   'use strict';
 
@@ -22,7 +22,7 @@
     return f5;
   }
 
-  /* 1. Theme & Holiday Mode Persistence */
+  /* 1. Theme, Holiday Snow & Popup Persistence */
   function initPreferences() {
     var savedTheme = safeStorageGet('zilore_theme');
     if (savedTheme && /^theme-(?:auto|dark|oled|light)$/.test(savedTheme)) {
@@ -41,9 +41,14 @@
       if (safeStorageGet('zilore_snow_off') === '1') snowOff.checked = true;
       snowOff.addEventListener('change', function () { safeStorageSet('zilore_snow_off', snowOff.checked ? '1' : '0'); });
     }
+    var nyClose = document.getElementById('ny-popup-close');
+    if (nyClose) {
+      if (safeStorageGet('zilore_ny_closed_2027') === '1') nyClose.checked = true;
+      nyClose.addEventListener('change', function () { safeStorageSet('zilore_ny_closed_2027', nyClose.checked ? '1' : '0'); });
+    }
   }
 
-  /* 2. Keyboard Accessibility (Esc closes Lightbox & Mobile Nav, Arrows browse screenshots) */
+  /* 2. Keyboard Accessibility (Esc closes Lightbox/Nav/Popup, Left/Right Arrows browse Lightbox) */
   function initNavigationUx() {
     var navToggle = document.getElementById('nav-toggle');
     if (navToggle) {
@@ -52,11 +57,36 @@
         navLinks[i].addEventListener('click', function () { navToggle.checked = false; });
       }
     }
+    var lightboxes = document.querySelectorAll('.lightbox[id^="shot-"]');
+    var shotIds = [];
+    for (var j = 0; j < lightboxes.length; j++) {
+      if (lightboxes[j].id) shotIds.push(lightboxes[j].id);
+    }
+
     document.addEventListener('keydown', function (e) {
+      var hash = window.location.hash || '';
+      var isLightbox = hash.indexOf('#shot-') === 0;
       if (e.key === 'Escape') {
         if (navToggle && navToggle.checked) navToggle.checked = false;
-        if (window.location.hash && window.location.hash.indexOf('#shot-') === 0) {
-          window.location.hash = '#screenshots-grid';
+        var nyClose = document.getElementById('ny-popup-close');
+        if (nyClose && !nyClose.checked) {
+          nyClose.checked = true;
+          safeStorageSet('zilore_ny_closed_2027', '1');
+        }
+        if (isLightbox) {
+          var activeBox = document.getElementById(hash.slice(1));
+          var closeLink = activeBox ? activeBox.querySelector('.lightbox-close') : null;
+          window.location.hash = (closeLink && closeLink.getAttribute('href')) || '#screenshots-grid';
+        }
+      } else if (isLightbox && shotIds.length > 1 && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+        var curId = hash.slice(1);
+        var idx = shotIds.indexOf(curId);
+        if (idx >= 0) {
+          e.preventDefault();
+          var nextIdx = e.key === 'ArrowRight'
+            ? (idx + 1) % shotIds.length
+            : (idx - 1 + shotIds.length) % shotIds.length;
+          window.location.hash = '#' + shotIds[nextIdx];
         }
       }
     });
@@ -240,6 +270,7 @@
       .catch(function () { /* Graceful static fallback already rendered in HTML */ })
       .finally(function () { if (timeoutId) window.clearTimeout(timeoutId); });
   }
+
   initPreferences();
   initNavigationUx();
   initCountdown();
